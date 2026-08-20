@@ -1,0 +1,411 @@
+﻿year,start_year,degree,institution_type,students
+1984/85,1984,Bachelor,Academic College,1848
+1984/85,1984,Bachelor,College of Education,1033
+1984/85,1984,Bachelor,Open University,12034
+1984/85,1984,Bachelor,University,44355
+1984/85,1984,Diploma,University,820
+1984/85,1984,Doctorate,University,3215
+1984/85,1984,Master,University,12765
+1985/86,1985,Bachelor,Academic College,1909
+1985/86,1985,Bachelor,College of Education,3967
+1985/86,1985,Bachelor,Open University,11914
+1985/86,1985,Bachelor,University,44945
+1985/86,1985,Diploma,University,875
+1985/86,1985,Doctorate,University,3375
+1985/86,1985,Master,University,13165
+1986/87,1986,Bachelor,Academic College,1879
+1986/87,1986,Bachelor,College of Education,4058
+1986/87,1986,Bachelor,Open University,13504
+1986/87,1986,Bachelor,University,45480
+1986/87,1986,Diploma,University,950
+1986/87,1986,Doctorate,University,3410
+1986/87,1986,Master,University,13660
+1987/88,1987,Bachelor,Academic College,2648
+1987/88,1987,Bachelor,College of Education,5143
+1987/88,1987,Bachelor,Open University,10853
+1987/88,1987,Bachelor,University,45730
+1987/88,1987,Diploma,University,770
+1987/88,1987,Doctorate,University,3625
+1987/88,1987,Master,University,14065
+1988/89,1988,Bachelor,Academic College,3329
+1988/89,1988,Bachelor,College of Education,4767
+1988/89,1988,Bachelor,Open University,11872
+1988/89,1988,Bachelor,University,45880
+1988/89,1988,Diploma,University,870
+1988/89,1988,Doctorate,University,3820
+1988/89,1988,Master,University,14510
+1989/90,1989,Bachelor,Academic College,3540
+1989/90,1989,Bachelor,College of Education,4746
+1989/90,1989,Bachelor,Open University,13007
+1989/90,1989,Bachelor,University,46960
+1989/90,1989,Diploma,University,800
+1989/90,1989,Doctorate,University,3910
+1989/90,1989,Master,University,16100
+1990/91,1990,Bachelor,Academic College,4269
+1990/91,1990,Bachelor,College of Education,5289
+1990/91,1990,Bachelor,Open University,15761
+1990/91,1990,Bachelor,University,48750
+1990/91,1990,Diploma,University,940
+1990/91,1990,Doctorate,University,4360
+1990/91,1990,Master,University,17140
+1991/92,1991,Bachelor,Academic College,5129
+1991/92,1991,Bachelor,College of Education,7182
+1991/92,1991,Bachelor,Open University,17929
+1991/92,1991,Bachelor,University,53950
+1991/92,1991,Diploma,University,1150
+1991/92,1991,Doctorate,University,4680
+1991/92,1991,Master,University,18860
+1992/93,1992,Bachelor,Academic College,6550
+1992/93,1992,Bachelor,Academic Track under University Auspices,2245
+1992/93,1992,Bachelor,College of Education,7438
+1992/93,1992,Bachelor,Open University,19039
+1992/93,1992,Bachelor,University,57197
+1992/93,1992,Diploma,University,1100
+1992/93,1992,Doctorate,University,4930
+1992/93,1992,Master,University,20330
+1993/94,1993,Bachelor,Academic College,8647
+1993/94,1993,Bachelor,Academic Track under University Auspices,3229
+1993/94,1993,Bachelor,College of Education,8201
+1993/94,1993,Bachelor,Open University,19747
+1993/94,1993,Bachelor,University,59951
+1993/94,1993,Diploma,University,1160
+1993/94,1993,Doctorate,University,5160
+1993/94,1993,Master,University,21980
+1994/95,1994,Bachelor,Academic College,9440
+1994/95,1994,Bachelor,Academic Track under University Auspices,3890
+1994/95,1994,Bachelor,College of Education,10127
+1994/95,1994,Bachelor,Open University,23636
+1994/95,1994,Bachelor,University,62860
+1994/95,1994,Diploma,University,1520
+1994/95,1994,Doctorate,University,5430
+1994/95,1994,Master,University,23550
+1995/96,1995,Bachelor,Academic College,13041
+1995/96,1995,Bachelor,Academic Track under University Auspices,5387
+1995/96,1995,Bachelor,College of Education,10538
+1995/96,1995,Bachelor,Open University,27342
+1995/96,1995,Bachelor,University,63563
+1995/96,1995,Diploma,University,1560
+1995/96,1995,Doctorate,University,5470
+1995/96,1995,Master,University,25720
+1996/97,1996,Bachelor,Academic College,18020
+1996/97,1996,Bachelor,Academic Track under University Auspices,6110
+1996/97,1996,Bachelor,College of Education,12966
+1996/97,1996,Bachelor,Open University,28478
+1996/97,1996,Bachelor,University,64190
+1996/97,1996,Diploma,University,1310
+1996/97,1996,Doctorate,University,5810
+1996/97,1996,Master,Open University,120
+1996/97,1996,Master,University,27480
+1997/98,1997,Bachelor,Academic College,23350
+1997/98,1997,Bachelor,Academic Track under University Auspices,6970
+1997/98,1997,Bachelor,College of Education,18073
+1997/98,1997,Bachelor,Open University,30473
+1997/98,1997,Bachelor,University,65570
+1997/98,1997,Diploma,University,1450
+1997/98,1997,Doctorate,University,6070
+1997/98,1997,Master,Open University,161
+1997/98,1997,Master,University,29070
+1998/99,1998,Bachelor,Academic College,28366
+1998/99,1998,Bachelor,Academic Track under University Auspices,7294
+1998/99,1998,Bachelor,College of Education,18151
+1998/99,1998,Bachelor,Open University,32336
+1998/99,1998,Bachelor,University,66536
+1998/99,1998,Diploma,University,1600
+1998/99,1998,Doctorate,University,6320
+1998/99,1998,Master,Academic College,413
+1998/99,1998,Master,Open University,152
+1998/99,1998,Master,University,29580
+1999/00,1999,Bachelor,Academic College,33369
+1999/00,1999,Bachelor,Academic Track under University Auspices,7279
+1999/00,1999,Bachelor,College of Education,19317
+1999/00,1999,Bachelor,Open University,32661
+1999/00,1999,Bachelor,University,66931
+1999/00,1999,Diploma,University,1690
+1999/00,1999,Doctorate,University,6650
+1999/00,1999,Master,Academic College,459
+1999/00,1999,Master,Open University,426
+1999/00,1999,Master,University,30460
+2000/01,2000,Bachelor,Academic College,37325
+2000/01,2000,Bachelor,Academic Track under University Auspices,7374
+2000/01,2000,Bachelor,College of Education,19646
+2000/01,2000,Bachelor,Open University,34762
+2000/01,2000,Bachelor,University,66716
+2000/01,2000,Diploma,University,1550
+2000/01,2000,Doctorate,University,7025
+2000/01,2000,Master,Academic College,585
+2000/01,2000,Master,Open University,453
+2000/01,2000,Master,University,31085
+2001/02,2001,Bachelor,Academic College,42371
+2001/02,2001,Bachelor,Academic Track under University Auspices,7887
+2001/02,2001,Bachelor,College of Education,19998
+2001/02,2001,Bachelor,Open University,36110
+2001/02,2001,Bachelor,University,67543
+2001/02,2001,Diploma,University,1490
+2001/02,2001,Doctorate,University,7425
+2001/02,2001,Master,Academic College,846
+2001/02,2001,Master,Open University,600
+2001/02,2001,Master,University,33165
+2002/03,2002,Bachelor,Academic College,47046
+2002/03,2002,Bachelor,Academic Track under University Auspices,8199
+2002/03,2002,Bachelor,College of Education,20701
+2002/03,2002,Bachelor,Open University,37413
+2002/03,2002,Bachelor,University,68496
+2002/03,2002,Diploma,University,1500
+2002/03,2002,Doctorate,University,7980
+2002/03,2002,Master,Academic College,1280
+2002/03,2002,Master,Open University,1208
+2002/03,2002,Master,University,34695
+2003/04,2003,Bachelor,Academic College,51057
+2003/04,2003,Bachelor,Academic Track under University Auspices,8511
+2003/04,2003,Bachelor,College of Education,21714
+2003/04,2003,Bachelor,Open University,36499
+2003/04,2003,Bachelor,University,70204
+2003/04,2003,Diploma,University,1530
+2003/04,2003,Doctorate,University,8720
+2003/04,2003,Master,Academic College,2662
+2003/04,2003,Master,College of Education,163
+2003/04,2003,Master,Open University,1854
+2003/04,2003,Master,University,35840
+2004/05,2004,Bachelor,Academic College,54987
+2004/05,2004,Bachelor,Academic Track under University Auspices,8540
+2004/05,2004,Bachelor,College of Education,22458
+2004/05,2004,Bachelor,Open University,36953
+2004/05,2004,Bachelor,University,69910
+2004/05,2004,Diploma,University,1350
+2004/05,2004,Doctorate,University,9340
+2004/05,2004,Master,Academic College,3211
+2004/05,2004,Master,College of Education,479
+2004/05,2004,Master,Open University,2303
+2004/05,2004,Master,University,35290
+2005/06,2005,Bachelor,Academic College,60825
+2005/06,2005,Bachelor,Academic Track under University Auspices,8143
+2005/06,2005,Bachelor,College of Education,21069
+2005/06,2005,Bachelor,Open University,38628
+2005/06,2005,Bachelor,University,68672
+2005/06,2005,Diploma,University,1340
+2005/06,2005,Doctorate,University,9835
+2005/06,2005,Master,Academic College,3710
+2005/06,2005,Master,College of Education,585
+2005/06,2005,Master,Open University,2479
+2005/06,2005,Master,University,35020
+2006/07,2006,Bachelor,Academic College,65926
+2006/07,2006,Bachelor,Academic Track under University Auspices,8460
+2006/07,2006,Bachelor,College of Education,21215
+2006/07,2006,Bachelor,Open University,40006
+2006/07,2006,Bachelor,University,67925
+2006/07,2006,Diploma,University,1260
+2006/07,2006,Doctorate,University,9995
+2006/07,2006,Master,Academic College,4120
+2006/07,2006,Master,College of Education,994
+2006/07,2006,Master,Open University,2597
+2006/07,2006,Master,University,33940
+2007/08,2007,Bachelor,Academic College,71178
+2007/08,2007,Bachelor,Academic Track under University Auspices,8588
+2007/08,2007,Bachelor,College of Education,20950
+2007/08,2007,Bachelor,Open University,41800
+2007/08,2007,Bachelor,University,67294
+2007/08,2007,Diploma,University,1210
+2007/08,2007,Doctorate,University,10300
+2007/08,2007,Master,Academic College,5540
+2007/08,2007,Master,College of Education,1402
+2007/08,2007,Master,Open University,2516
+2007/08,2007,Master,University,34005
+2008/09,2008,Bachelor,Academic College,77526
+2008/09,2008,Bachelor,Academic Track under University Auspices,8694
+2008/09,2008,Bachelor,College of Education,18898
+2008/09,2008,Bachelor,Open University,43280
+2008/09,2008,Bachelor,University,66743
+2008/09,2008,Diploma,University,984
+2008/09,2008,Doctorate,University,10272
+2008/09,2008,Master,Academic College,7261
+2008/09,2008,Master,College of Education,1587
+2008/09,2008,Master,Open University,2640
+2008/09,2008,Master,University,34336
+2009/10,2009,Bachelor,Academic College,83371
+2009/10,2009,Bachelor,Academic Track under University Auspices,8526
+2009/10,2009,Bachelor,College of Education,20100
+2009/10,2009,Bachelor,Open University,43070
+2009/10,2009,Bachelor,University,66742
+2009/10,2009,Diploma,University,1204
+2009/10,2009,Doctorate,University,10567
+2009/10,2009,Master,Academic College,8198
+2009/10,2009,Master,College of Education,2116
+2009/10,2009,Master,Open University,3030
+2009/10,2009,Master,University,36923
+2010/11,2010,Bachelor,Academic College,87409
+2010/11,2010,Bachelor,Academic Track under University Auspices,8506
+2010/11,2010,Bachelor,College of Education,20826
+2010/11,2010,Bachelor,Open University,42855
+2010/11,2010,Bachelor,University,66417
+2010/11,2010,Diploma,University,1207
+2010/11,2010,Doctorate,University,10590
+2010/11,2010,Master,Academic College,9324
+2010/11,2010,Master,College of Education,3101
+2010/11,2010,Master,Open University,3213
+2010/11,2010,Master,University,38340
+2011/12,2011,Bachelor,Academic College,91665
+2011/12,2011,Bachelor,Academic Track under University Auspices,8292
+2011/12,2011,Bachelor,College of Education,21953
+2011/12,2011,Bachelor,Open University,41441
+2011/12,2011,Bachelor,University,66344
+2011/12,2011,Diploma,University,1251
+2011/12,2011,Doctorate,University,10615
+2011/12,2011,Master,Academic College,10156
+2011/12,2011,Master,College of Education,3440
+2011/12,2011,Master,Open University,3243
+2011/12,2011,Master,University,39072
+2012/13,2012,Bachelor,Academic College,94515
+2012/13,2012,Bachelor,Academic Track under University Auspices,7869
+2012/13,2012,Bachelor,College of Education,22295
+2012/13,2012,Bachelor,Open University,42760
+2012/13,2012,Bachelor,University,66131
+2012/13,2012,Diploma,University,1214
+2012/13,2012,Doctorate,University,10655
+2012/13,2012,Master,Academic College,11365
+2012/13,2012,Master,College of Education,4013
+2012/13,2012,Master,Open University,3414
+2012/13,2012,Master,University,39088
+2013/14,2013,Bachelor,Academic College,96245
+2013/14,2013,Bachelor,Academic Track under University Auspices,7191
+2013/14,2013,Bachelor,College of Education,23812
+2013/14,2013,Bachelor,Open University,44011
+2013/14,2013,Bachelor,University,65460
+2013/14,2013,Diploma,University,1423
+2013/14,2013,Doctorate,University,10719
+2013/14,2013,Master,Academic College,11220
+2013/14,2013,Master,College of Education,4663
+2013/14,2013,Master,Open University,3371
+2013/14,2013,Master,University,38855
+2014/15,2014,Bachelor,Academic College,96328
+2014/15,2014,Bachelor,Academic Track under University Auspices,6052
+2014/15,2014,Bachelor,College of Education,24578
+2014/15,2014,Bachelor,Open University,43611
+2014/15,2014,Bachelor,University,64733
+2014/15,2014,Diploma,University,1409
+2014/15,2014,Doctorate,University,10878
+2014/15,2014,Master,Academic College,12432
+2014/15,2014,Master,College of Education,6077
+2014/15,2014,Master,Open University,3097
+2014/15,2014,Master,University,38091
+2015/16,2015,Bachelor,Academic College,87944
+2015/16,2015,Bachelor,Academic Track under University Auspices,4236
+2015/16,2015,Bachelor,College of Education,25062
+2015/16,2015,Bachelor,Open University,42726
+2015/16,2015,Bachelor,University,74374
+2015/16,2015,Diploma,University,1419
+2015/16,2015,Doctorate,University,10894
+2015/16,2015,Master,Academic College,12977
+2015/16,2015,Master,College of Education,6548
+2015/16,2015,Master,Open University,2910
+2015/16,2015,Master,University,38778
+2016/17,2016,Bachelor,Academic College,88918
+2016/17,2016,Bachelor,Academic Track under University Auspices,2264
+2016/17,2016,Bachelor,College of Education,25678
+2016/17,2016,Bachelor,Open University,41267
+2016/17,2016,Bachelor,University,74381
+2016/17,2016,Diploma,University,1308
+2016/17,2016,Doctorate,University,11000
+2016/17,2016,Master,Academic College,13956
+2016/17,2016,Master,College of Education,7152
+2016/17,2016,Master,Open University,2812
+2016/17,2016,Master,University,39038
+2017/18,2017,Bachelor,Academic College,90120
+2017/18,2017,Bachelor,Academic Track under University Auspices,602
+2017/18,2017,Bachelor,College of Education,24978
+2017/18,2017,Bachelor,Open University,41049
+2017/18,2017,Bachelor,University,74146
+2017/18,2017,Diploma,University,1040
+2017/18,2017,Doctorate,University,11349
+2017/18,2017,Master,Academic College,14463
+2017/18,2017,Master,College of Education,7625
+2017/18,2017,Master,Open University,2301
+2017/18,2017,Master,University,38268
+2018/19,2018,Bachelor,Academic College,92044
+2018/19,2018,Bachelor,Academic Track under University Auspices,109
+2018/19,2018,Bachelor,College of Education,24219
+2018/19,2018,Bachelor,Open University,41715
+2018/19,2018,Bachelor,University,74276
+2018/19,2018,Diploma,University,1055
+2018/19,2018,Doctorate,University,11719
+2018/19,2018,Master,Academic College,15089
+2018/19,2018,Master,College of Education,7777
+2018/19,2018,Master,Open University,2187
+2018/19,2018,Master,University,38148
+2019/20,2019,Bachelor,Academic College,94742
+2019/20,2019,Bachelor,Academic Track under University Auspices,48
+2019/20,2019,Bachelor,College of Education,23253
+2019/20,2019,Bachelor,Open University,42580
+2019/20,2019,Bachelor,University,76230
+2019/20,2019,Diploma,University,944
+2019/20,2019,Doctorate,Academic College,5
+2019/20,2019,Doctorate,Open University,0
+2019/20,2019,Doctorate,University,11641
+2019/20,2019,Master,Academic College,14515
+2019/20,2019,Master,College of Education,7926
+2019/20,2019,Master,Open University,2174
+2019/20,2019,Master,University,38603
+2020/21,2020,Bachelor,Academic College,104252
+2020/21,2020,Bachelor,Academic Track under University Auspices,0
+2020/21,2020,Bachelor,College of Education,22579
+2020/21,2020,Bachelor,Open University,46171
+2020/21,2020,Bachelor,University,81630
+2020/21,2020,Diploma,University,958
+2020/21,2020,Doctorate,Academic College,28
+2020/21,2020,Doctorate,Open University,0
+2020/21,2020,Doctorate,University,11829
+2020/21,2020,Master,Academic College,17753
+2020/21,2020,Master,College of Education,9044
+2020/21,2020,Master,Open University,2496
+2020/21,2020,Master,University,39590
+2021/22,2021,Bachelor,Academic College,100959
+2021/22,2021,Bachelor,Academic Track under University Auspices,0
+2021/22,2021,Bachelor,College of Education,21714
+2021/22,2021,Bachelor,Open University,44839
+2021/22,2021,Bachelor,University,88661
+2021/22,2021,Diploma,University,784
+2021/22,2021,Doctorate,Academic College,0
+2021/22,2021,Doctorate,Open University,0
+2021/22,2021,Doctorate,University,11727
+2021/22,2021,Master,Academic College,17161
+2021/22,2021,Master,College of Education,9302
+2021/22,2021,Master,Open University,2500
+2021/22,2021,Master,University,39582
+2022/23,2022,Bachelor,Academic College,101705
+2022/23,2022,Bachelor,Academic Track under University Auspices,0
+2022/23,2022,Bachelor,College of Education,21171
+2022/23,2022,Bachelor,Open University,42873
+2022/23,2022,Bachelor,University,88325
+2022/23,2022,Diploma,University,625
+2022/23,2022,Doctorate,Academic College,0
+2022/23,2022,Doctorate,Open University,0
+2022/23,2022,Doctorate,University,11786
+2022/23,2022,Master,Academic College,15734
+2022/23,2022,Master,College of Education,8967
+2022/23,2022,Master,Open University,2394
+2022/23,2022,Master,University,38219
+2023/24,2023,Bachelor,Academic College,102245
+2023/24,2023,Bachelor,Academic Track under University Auspices,0
+2023/24,2023,Bachelor,College of Education,21430
+2023/24,2023,Bachelor,Open University,40642
+2023/24,2023,Bachelor,University,89541
+2023/24,2023,Diploma,University,726
+2023/24,2023,Doctorate,Academic College,0
+2023/24,2023,Doctorate,Open University,19
+2023/24,2023,Doctorate,University,11955
+2023/24,2023,Master,Academic College,16904
+2023/24,2023,Master,College of Education,9364
+2023/24,2023,Master,Open University,2369
+2023/24,2023,Master,University,38581
+2024/25,2024,Bachelor,Academic College,99526
+2024/25,2024,Bachelor,Academic Track under University Auspices,0
+2024/25,2024,Bachelor,College of Education,22328
+2024/25,2024,Bachelor,Open University,41651
+2024/25,2024,Bachelor,University,90031
+2024/25,2024,Diploma,University,691
+2024/25,2024,Doctorate,Academic College,0
+2024/25,2024,Doctorate,Open University,14
+2024/25,2024,Doctorate,University,12184
+2024/25,2024,Master,Academic College,17179
+2024/25,2024,Master,College of Education,9169
+2024/25,2024,Master,Open University,2379
+2024/25,2024,Master,University,39131

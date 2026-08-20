@@ -1,0 +1,136 @@
+start_year,institution_type,graduates,excludes_open_university
+1979,Academic College,122.0,True
+1979,College of Education,75.0,True
+1979,University,6740.0,True
+1980,Academic College,200.0,True
+1980,College of Education,77.0,True
+1980,University,7000.0,True
+1981,Academic College,265.0,True
+1981,College of Education,184.0,True
+1981,University,7412.0,True
+1982,Academic College,214.0,True
+1982,College of Education,181.0,True
+1982,University,7124.0,True
+1983,Academic College,335.0,True
+1983,College of Education,165.0,True
+1983,University,7746.0,True
+1984,Academic College,318.0,True
+1984,College of Education,139.0,True
+1984,University,8113.0,True
+1985,Academic College,381.0,True
+1985,College of Education,240.0,True
+1985,University,8919.0,True
+1986,Academic College,351.0,True
+1986,College of Education,311.0,True
+1986,University,8845.0,True
+1987,Academic College,335.0,True
+1987,College of Education,319.0,True
+1987,University,9213.0,True
+1988,Academic College,529.0,True
+1988,College of Education,512.0,True
+1988,University,9805.0,True
+1989,Academic College,598.0,True
+1989,College of Education,609.0,True
+1989,University,10192.0,True
+1990,Academic College,646.0,True
+1990,College of Education,786.0,True
+1990,University,9995.0,True
+1991,Academic College,720.0,True
+1991,College of Education,889.0,True
+1991,University,10506.0,True
+1992,Academic College,911.0,True
+1992,College of Education,1025.0,True
+1992,University,11144.0,True
+1993,Academic College,1249.0,True
+1993,College of Education,1409.0,True
+1993,University,11595.0,True
+1994,Academic College,1285.0,True
+1994,College of Education,2144.0,True
+1994,University,13154.0,True
+1995,Academic College,1495.0,True
+1995,College of Education,2456.0,True
+1995,University,15138.0,True
+1996,Academic College,1877.0,True
+1996,College of Education,2884.0,True
+1996,University,16478.0,True
+1997,Academic College,3262.0,True
+1997,College of Education,3701.0,True
+1997,University,16235.0,True
+1998,Academic College,4406.0,True
+1998,College of Education,3519.0,True
+1998,University,16094.0,True
+1999,Academic College,6242.0,True
+1999,College of Education,4368.0,True
+1999,University,17298.0,True
+2000,Academic College,6843.0,True
+2000,College of Education,4697.0,True
+2000,University,17268.0,True
+2001,Academic College,7935.0,True
+2001,College of Education,4420.0,True
+2001,University,18019.0,True
+2002,Academic College,8826.0,True
+2002,College of Education,4822.0,True
+2002,University,18176.0,True
+2003,Academic College,9412.0,True
+2003,College of Education,5404.0,True
+2003,University,17989.0,True
+2004,Academic College,10856.0,True
+2004,College of Education,5913.0,True
+2004,University,17827.0,True
+2005,Academic College,11403.0,True
+2005,College of Education,5748.0,True
+2005,University,19014.0,True
+2006,Academic College,12206.0,True
+2006,College of Education,5433.0,True
+2006,University,19527.0,True
+2007,Academic College,12830.0,True
+2007,College of Education,5469.0,True
+2007,University,18793.0,True
+2008,Academic College,15253.0,True
+2008,College of Education,4506.0,True
+2008,University,18439.0,True
+2009,Academic College,15988.0,True
+2009,College of Education,5013.0,True
+2009,University,19070.0,True
+2010,Academic College,17705.0,True
+2010,College of Education,5183.0,True
+2010,University,18878.0,True
+2011,Academic College,19601.0,True
+2011,College of Education,5857.0,True
+2011,University,18809.0,True
+2012,Academic College,21044.0,True
+2012,College of Education,5312.0,True
+2012,University,18744.0,True
+2013,Academic College,21751.0,True
+2013,College of Education,6559.0,True
+2013,University,19124.0,True
+2014,Academic College,22056.0,True
+2014,College of Education,6242.0,True
+2014,University,18237.0,True
+2015,Academic College,20593.0,True
+2015,College of Education,6444.0,True
+2015,University,20388.0,True
+2016,Academic College,20329.0,True
+2016,College of Education,6932.0,True
+2016,University,20774.0,True
+2017,Academic College,20804.0,True
+2017,College of Education,7801.0,True
+2017,University,19719.0,True
+2018,Academic College,21940.0,True
+2018,College of Education,7460.0,True
+2018,University,18685.0,True
+2019,Academic College,21281.0,True
+2019,College of Education,7332.0,True
+2019,University,18455.0,True
+2020,Academic College,23657.0,True
+2020,College of Education,7027.0,True
+2020,University,17941.0,True
+2021,Academic College,22634.0,True
+2021,College of Education,7509.0,True
+2021,University,20529.0,True
+2022,Academic College,22843.0,True
+2022,College of Education,6954.0,True
+2022,University,20210.0,True
+2023,Academic College,24748.0,True
+2023,College of Education,6339.0,True
+2023,University,22795.0,True

@@ -1,0 +1,485 @@
+﻿year,start_year,institution_type,field_he,field_en,applicants,accepted_first,competition,field_key,field_group,spec_key,comparable_field,applicants_share,excluded_from_comparison,exclusion_reason,applicants_index
+2008/09,2008,Academic College,"אמנות, אומנויות ואמנות שימושית",Arts,3164.0,1430.0,2.2125874125874128,arts,humanities,humanities,True,7.996967016302288,False,,100.0
+2009/10,2009,Academic College,"אמנות, אומנויות ואמנות שימושית",Arts,3412.0,1678.0,2.033373063170441,arts,humanities,humanities,True,8.76309841791658,False,,107.83817951959544
+2010/11,2010,Academic College,"אמנות, אומנויות ואמנות שימושית",Arts,3205.0,1531.0,2.093403004572175,arts,humanities,humanities,True,7.914948262662683,False,,101.29582806573958
+2011/12,2011,Academic College,"אמנות, אומנויות ואמנות שימושית",Arts,3193.0,1383.0,2.308749096167752,arts,humanities,humanities,True,7.308141264791376,False,,100.91656131479141
+2012/13,2012,Academic College,"אמנות, אומנויות ואמנות שימושית",Arts,4188.0,1530.0,2.7372549019607844,arts,humanities,humanities,True,9.208038344839716,False,,132.36409608091023
+2013/14,2013,Academic College,"אמנות, אומנויות ואמנות שימושית",Arts,3361.0,1585.0,2.1205047318611987,arts,humanities,humanities,True,7.788205306453482,False,,106.22629582806573
+2014/15,2014,Academic College,"אמנות, אומנויות ואמנות שימושית",Arts,3231.0,1574.0,2.0527318932655656,arts,humanities,humanities,True,7.002904330486801,False,,102.11757269279393
+2015/16,2015,Academic College,"אמנות, אומנויות ואמנות שימושית",Arts,3215.0,1793.0,1.7930842163971,arts,humanities,humanities,True,7.1278128810553145,False,,101.61188369152971
+2016/17,2016,Academic College,"אמנות, אומנויות ואמנות שימושית",Arts,2994.0,1663.0,1.8003607937462418,arts,humanities,humanities,True,6.931357796041208,False,,94.62705436156763
+2017/18,2017,Academic College,"אמנות, אומנויות ואמנות שימושית",Arts,2830.0,1563.0,1.8106206014075497,arts,humanities,humanities,True,6.652093176315728,False,,89.44374209860936
+2018/19,2018,Academic College,"אמנות, אומנויות ואמנות שימושית",Arts,3448.0,1658.0,2.0796139927623645,arts,humanities,humanities,True,7.500380674773227,False,,108.97597977243996
+2019/20,2019,Academic College,"אמנות, אומנויות ואמנות שימושית",Arts,2837.0,1597.0,1.7764558547276144,arts,humanities,humanities,True,5.9283251488872635,False,,89.66498103666245
+2020/21,2020,Academic College,"אמנות, אומנויות ואמנות שימושית",Arts,3098.0,1764.0,1.756235827664399,arts,humanities,humanities,True,5.9796560443166245,False,,97.91403286978509
+2021/22,2021,Academic College,"אמנות, אומנויות ואמנות שימושית",Arts,3048.0,1634.0,1.865361077111383,arts,humanities,humanities,True,6.3250949386789515,False,,96.3337547408344
+2022/23,2022,Academic College,"אמנות, אומנויות ואמנות שימושית",Arts,2897.0,1602.0,1.8083645443196008,arts,humanities,humanities,True,5.942076547565328,False,,91.56131479140329
+2023/24,2023,Academic College,"אמנות, אומנויות ואמנות שימושית",Arts,2690.0,1537.0,1.7501626545217956,arts,humanities,humanities,True,5.587404453306746,False,,85.0189633375474
+2024/25,2024,Academic College,"אמנות, אומנויות ואמנות שימושית",Arts,2540.0,1508.0,1.6843501326259946,arts,humanities,humanities,True,5.50259965337955,False,,80.27812895069533
+2008/09,2008,Academic College,המדעים הביולוגיים,Biological sciences,658.0,426.0,1.5446009389671362,biological,natsci,biological,True,1.6630860609124227,False,,100.0
+2009/10,2009,Academic College,המדעים הביולוגיים,Biological sciences,655.0,451.0,1.4523281596452329,biological,natsci,biological,True,1.682247791247175,False,,99.54407294832826
+2010/11,2010,Academic College,המדעים הביולוגיים,Biological sciences,637.0,470.0,1.3553191489361702,biological,natsci,biological,True,1.5731114019707109,False,,96.80851063829788
+2011/12,2011,Academic College,המדעים הביולוגיים,Biological sciences,687.0,499.0,1.376753507014028,biological,natsci,biological,True,1.5724062163832369,False,,104.40729483282676
+2012/13,2012,Academic College,המדעים הביולוגיים,Biological sciences,650.0,455.0,1.4285714285714286,biological,natsci,biological,True,1.4291368013719714,False,,98.78419452887537
+2013/14,2013,Academic College,המדעים הביולוגיים,Biological sciences,636.0,435.0,1.4620689655172414,biological,natsci,biological,True,1.4737573861661453,False,,96.65653495440729
+2014/15,2014,Academic College,המדעים הביולוגיים,Biological sciences,824.0,549.0,1.500910746812386,biological,natsci,biological,True,1.7859465083011834,False,,125.22796352583588
+2015/16,2015,Academic College,המדעים הביולוגיים,Biological sciences,676.0,467.0,1.4475374732334048,biological,natsci,biological,True,1.4987251967631083,False,,102.7355623100304
+2016/17,2016,Academic College,המדעים הביולוגיים,Biological sciences,656.0,505.0,1.299009900990099,biological,natsci,biological,True,1.5186942933209862,False,,99.69604863221885
+2017/18,2017,Academic College,המדעים הביולוגיים,Biological sciences,620.0,442.0,1.4027149321266967,biological,natsci,biological,True,1.457349035093905,False,,94.22492401215806
+2018/19,2018,Academic College,המדעים הביולוגיים,Biological sciences,638.0,453.0,1.4083885209713023,biological,natsci,biological,True,1.3878314589632594,False,,96.96048632218846
+2019/20,2019,Academic College,המדעים הביולוגיים,Biological sciences,837.0,470.0,1.7808510638297872,biological,natsci,biological,True,1.7490335388151708,False,,127.20364741641336
+2020/21,2020,Academic College,המדעים הביולוגיים,Biological sciences,903.0,662.0,1.36404833836858,biological,natsci,biological,True,1.74294041575788,False,,137.2340425531915
+2021/22,2021,Academic College,המדעים הביולוגיים,Biological sciences,834.0,556.0,1.5,biological,natsci,biological,True,1.7306854261345952,False,,126.74772036474164
+2022/23,2022,Academic College,המדעים הביולוגיים,Biological sciences,751.0,503.0,1.4930417495029822,biological,natsci,biological,True,1.5403864298313985,False,,114.1337386018237
+2023/24,2023,Academic College,המדעים הביולוגיים,Biological sciences,723.0,483.0,1.4968944099378882,biological,natsci,biological,True,1.5017447657028913,False,,109.87841945288754
+2024/25,2024,Academic College,המדעים הביולוגיים,Biological sciences,617.0,386.0,1.5984455958549222,biological,natsci,biological,True,1.3366551126516464,False,,93.76899696048632
+2008/09,2008,Academic College,המדעים הפיזיקליים,Physical sciences,146.0,94.0,1.553191489361702,physical,natsci,physical,True,0.369013016555036,False,,100.0
+2009/10,2009,Academic College,המדעים הפיזיקליים,Physical sciences,109.0,59.0,1.847457627118644,physical,natsci,physical,True,0.27994657900143827,False,,74.65753424657534
+2010/11,2010,Academic College,המדעים הפיזיקליים,Physical sciences,104.0,71.0,1.4647887323943662,physical,natsci,physical,True,0.25683451460746304,False,,71.23287671232876
+2011/12,2011,Academic College,המדעים הפיזיקליים,Physical sciences,95.0,61.0,1.5573770491803278,physical,natsci,physical,True,0.21743608523494543,False,,65.06849315068493
+2012/13,2012,Academic College,המדעים הפיזיקליים,Physical sciences,131.0,77.0,1.7012987012987013,physical,natsci,physical,True,0.288026032276505,False,,89.72602739726028
+2013/14,2013,Academic College,המדעים הפיזיקליים,Physical sciences,564.0,423.0,1.3333333333333333,physical,natsci,physical,True,1.3069169273548835,False,,386.3013698630137
+2014/15,2014,Academic College,המדעים הפיזיקליים,Physical sciences,91.0,55.0,1.6545454545454543,physical,natsci,physical,True,0.19723438380510644,False,,62.328767123287676
+2015/16,2015,Academic College,המדעים הפיזיקליים,Physical sciences,74.0,26.0,2.8461538461538463,physical,natsci,physical,True,0.16406163396519233,False,,50.68493150684932
+2016/17,2016,Academic College,המדעים הפיזיקליים,Physical sciences,69.0,27.0,2.555555555555556,physical,natsci,physical,True,0.1597407107304086,False,,47.26027397260274
+2017/18,2017,Academic College,המדעים הפיזיקליים,Physical sciences,44.0,23.0,1.9130434782608696,physical,natsci,physical,True,0.10342477023247067,False,,30.136986301369863
+2018/19,2018,Academic College,המדעים הפיזיקליים,Physical sciences,32.0,16.0,2.0,physical,natsci,physical,True,0.06960910139000674,False,,21.91780821917808
+2019/20,2019,Academic College,המדעים הפיזיקליים,Physical sciences,30.0,22.0,1.3636363636363635,physical,natsci,physical,True,0.06268937415108139,False,,20.54794520547945
+2020/21,2020,Academic College,המדעים הפיזיקליים,Physical sciences,43.0,31.0,1.3870967741935485,physical,natsci,physical,True,0.08299716265513714,False,,29.45205479452055
+2021/22,2021,Academic College,המדעים הפיזיקליים,Physical sciences,20.0,10.0,2.0,physical,natsci,physical,True,0.04150324762912698,False,,13.698630136986301
+2022/23,2022,Academic College,המדעים הפיזיקליים,Physical sciences,17.0,9.0,1.8888888888888888,physical,natsci,physical,True,0.03486893383107027,False,,11.643835616438356
+2023/24,2023,Academic College,המדעים הפיזיקליים,Physical sciences,,,,physical,natsci,physical,True,,False,,
+2024/25,2024,Academic College,המדעים הפיזיקליים,Physical sciences,,,,physical,natsci,physical,True,,False,,
+2008/09,2008,Academic College,הנדסה ואדריכלות,Engineering & architecture,7428.0,5100.0,1.4564705882352942,engineering,engineering,engineering,True,18.77416908884115,False,,100.0
+2009/10,2009,Academic College,הנדסה ואדריכלות,Engineering & architecture,7288.0,4816.0,1.5132890365448506,engineering,engineering,engineering,True,18.717896034518184,False,,98.11523963381799
+2010/11,2010,Academic College,הנדסה ואדריכלות,Engineering & architecture,7258.0,4818.0,1.506434205064342,engineering,engineering,engineering,True,17.92408564443237,False,,97.71136241249326
+2011/12,2011,Academic College,הנדסה ואדריכלות,Engineering & architecture,7494.0,4706.0,1.592435189120272,engineering,engineering,engineering,True,17.15227392369138,False,,100.88852988691437
+2012/13,2012,Academic College,הנדסה ואדריכלות,Engineering & architecture,7735.0,4972.0,1.5557119871279164,engineering,engineering,engineering,True,17.00672793632646,False,,104.13301023155628
+2013/14,2013,Academic College,הנדסה ואדריכלות,Engineering & architecture,8186.0,5801.0,1.4111360110325806,engineering,engineering,engineering,True,18.96883327540262,False,,110.20463112547118
+2014/15,2014,Academic College,הנדסה ואדריכלות,Engineering & architecture,7663.0,4928.0,1.5549918831168832,engineering,engineering,engineering,True,16.608869045038794,False,,103.16370490037696
+2015/16,2015,Academic College,הנדסה ואדריכלות,Engineering & architecture,6352.0,4162.0,1.5261893320518982,engineering,engineering,engineering,True,14.082695931714886,False,,85.5142703284868
+2016/17,2016,Academic College,הנדסה ואדריכלות,Engineering & architecture,7046.0,4685.0,1.503948772678762,engineering,engineering,engineering,True,16.312073156615348,False,,94.85729671513194
+2017/18,2017,Academic College,הנדסה ואדריכלות,Engineering & architecture,7468.0,4408.0,1.6941923774954628,engineering,engineering,engineering,True,17.554004184002068,False,,100.5385029617663
+2018/19,2018,Academic College,הנדסה ואדריכלות,Engineering & architecture,7592.0,4378.0,1.734125171311101,engineering,engineering,engineering,True,16.5147593047791,False,,102.20786214324178
+2019/20,2019,Academic College,הנדסה ואדריכלות,Engineering & architecture,8271.0,4566.0,1.8114323258869909,engineering,engineering,engineering,True,17.283460453453138,False,,111.34894991922455
+2020/21,2020,Academic College,הנדסה ואדריכלות,Engineering & architecture,9701.0,5536.0,1.7523482658959535,engineering,engineering,engineering,True,18.724545928313614,False,,130.6004308023694
+2021/22,2021,Academic College,הנדסה ואדריכלות,Engineering & architecture,9452.0,4915.0,1.923092573753815,engineering,engineering,engineering,True,19.61443482952541,False,,127.24824986537426
+2022/23,2022,Academic College,הנדסה ואדריכלות,Engineering & architecture,9006.0,4932.0,1.826034063260341,engineering,engineering,engineering,True,18.472330475448167,False,,121.24394184168013
+2023/24,2023,Academic College,הנדסה ואדריכלות,Engineering & architecture,8175.0,4678.0,1.7475416844805471,engineering,engineering,engineering,True,16.980309072781655,False,,110.05654281098546
+2024/25,2024,Academic College,הנדסה ואדריכלות,Engineering & architecture,8499.0,4609.0,1.8440008678672164,engineering,engineering,engineering,True,18.41204506065858,False,,114.41841680129241
+2008/09,2008,Academic College,חינוך והכשרה להוראה,Education & teacher training,317.0,211.0,1.5023696682464456,education,humanities,education,True,0.8012131934790852,False,,100.0
+2009/10,2009,Academic College,חינוך והכשרה להוראה,Education & teacher training,427.0,288.0,1.4826388888888888,education,humanities,education,True,1.0966714608588453,False,,134.70031545741327
+2010/11,2010,Academic College,חינוך והכשרה להוראה,Education & teacher training,497.0,323.0,1.5386996904024768,education,humanities,education,True,1.2273726323068186,False,,156.78233438485805
+2011/12,2011,Academic College,חינוך והכשרה להוראה,Education & teacher training,772.0,590.0,1.3084745762711865,education,humanities,education,True,1.7669542926460828,False,,243.53312302839117
+2012/13,2012,Academic College,חינוך והכשרה להוראה,Education & teacher training,1189.0,796.0,1.493718592964824,education,humanities,education,True,2.614221010509652,False,,375.0788643533123
+2013/14,2013,Academic College,חינוך והכשרה להוראה,Education & teacher training,1770.0,1262.0,1.4025356576862125,education,humanities,education,True,4.101494612443517,False,,558.3596214511041
+2014/15,2014,Academic College,חינוך והכשרה להוראה,Education & teacher training,2588.0,1351.0,1.9156180606957809,education,humanities,education,True,5.609259178984785,False,,816.4037854889591
+2015/16,2015,Academic College,חינוך והכשרה להוראה,Education & teacher training,2922.0,1840.0,1.5880434782608697,education,humanities,education,True,6.478217492517459,False,,921.7665615141956
+2016/17,2016,Academic College,חינוך והכשרה להוראה,Education & teacher training,3036.0,2095.0,1.449164677804296,education,humanities,education,True,7.028591272137979,False,,957.7287066246058
+2017/18,2017,Academic College,חינוך והכשרה להוראה,Education & teacher training,2825.0,1908.0,1.480607966457023,education,humanities,education,True,6.640340361516584,False,,891.1671924290222
+2018/19,2018,Academic College,חינוך והכשרה להוראה,Education & teacher training,3231.0,2099.0,1.5393044306812769,education,humanities,education,True,7.028343955972244,False,,1019.2429022082018
+2019/20,2019,Academic College,חינוך והכשרה להוראה,Education & teacher training,3259.0,2085.0,1.5630695443645084,education,humanities,education,True,6.8101556786124755,False,,1028.0757097791798
+2020/21,2020,Academic College,חינוך והכשרה להוראה,Education & teacher training,2920.0,2085.0,1.4004796163069544,education,humanities,education,True,5.636086394255824,False,,921.1356466876971
+2021/22,2021,Academic College,חינוך והכשרה להוראה,Education & teacher training,3575.0,2552.0,1.4008620689655171,education,humanities,education,True,7.418705513706447,False,,1127.7602523659307
+2022/23,2022,Academic College,חינוך והכשרה להוראה,Education & teacher training,3774.0,2525.0,1.4946534653465346,education,humanities,education,True,7.7409033104976,False,,1190.5362776025238
+2023/24,2023,Academic College,חינוך והכשרה להוראה,Education & teacher training,3814.0,2658.0,1.434913468773514,education,humanities,education,True,7.9220671319375215,False,,1203.1545741324921
+2024/25,2024,Academic College,חינוך והכשרה להוראה,Education & teacher training,3387.0,2343.0,1.4455825864276568,education,humanities,education,True,7.337521663778163,False,,1068.4542586750788
+2008/09,2008,Academic College,מדעי החברה,Social sciences,9729.0,7161.0,1.3586091328026813,social,social,social,True,24.589915329205105,False,,100.0
+2009/10,2009,Academic College,מדעי החברה,Social sciences,9187.0,6591.0,1.393870429373388,social,social,social,True,23.59513047051572,False,,94.42902662144105
+2010/11,2010,Academic College,מדעי החברה,Social sciences,10028.0,7101.0,1.4121954654274045,social,social,social,True,24.76477415849653,False,,103.07328605200945
+2011/12,2011,Academic College,מדעי החברה,Social sciences,10409.0,7594.0,1.370687384777456,social,social,social,True,23.824128539058385,False,,106.989413094871
+2012/13,2012,Academic College,מדעי החברה,Social sciences,10238.0,7335.0,1.3957736877982276,social,social,social,True,22.510003957609605,False,,105.23178127248431
+2013/14,2013,Academic College,מדעי החברה,Social sciences,8290.0,6129.0,1.3525860662424538,social,social,social,True,19.209825049241108,False,,85.20916846541269
+2014/15,2014,Academic College,מדעי החברה,Social sciences,9200.0,6371.0,1.444043321299639,social,social,social,True,19.940179461615156,False,,94.56264775413712
+2015/16,2015,Academic College,מדעי החברה,Social sciences,9985.0,6947.0,1.4373110695264142,social,social,social,True,22.137235339762775,False,,102.63130845924555
+2016/17,2016,Academic College,מדעי החברה,Social sciences,10037.0,6704.0,1.4971658711217184,social,social,social,True,23.236485704363933,False,,103.16579299002981
+2017/18,2017,Academic College,מדעי החברה,Social sciences,9545.0,6718.0,1.4208097648109557,social,social,social,True,22.43612345156665,False,,98.10874704491725
+2018/19,2018,Academic College,מדעי החברה,Social sciences,10049.0,6889.0,1.4587022789955,social,social,social,True,21.859433120880556,False,,103.28913557405694
+2019/20,2019,Academic College,מדעי החברה,Social sciences,10716.0,7454.0,1.4376173866380466,social,social,social,True,22.392644446766276,False,,110.14492753623189
+2020/21,2020,Academic College,מדעי החברה,Social sciences,11597.0,7968.0,1.4554467871485943,social,social,social,True,22.384141751433148,False,,119.20032891355741
+2021/22,2021,Academic College,מדעי החברה,Social sciences,8696.0,6348.0,1.369880277252678,social,social,social,True,18.045612069144408,False,,89.38225922499743
+2022/23,2022,Academic College,מדעי החברה,Social sciences,8162.0,6037.0,1.3519960245154878,social,social,social,True,16.741190466423266,False,,83.8935142357899
+2023/24,2023,Academic College,מדעי החברה,Social sciences,8595.0,6174.0,1.3921282798833818,social,social,social,True,17.85269192422732,False,,88.34412580943571
+2024/25,2024,Academic College,מדעי החברה,Social sciences,8292.0,6008.0,1.3801597869507325,social,social,social,True,17.963604852686306,False,,85.22972556275053
+2008/09,2008,Academic College,מדעי הרוח הכלליים,General humanities,635.0,480.0,1.3229166666666667,humanities_general,humanities,humanities,True,1.6049538733729305,False,,100.0
+2009/10,2009,Academic College,מדעי הרוח הכלליים,General humanities,385.0,276.0,1.394927536231884,humanities_general,humanities,humanities,True,0.9888021368399424,False,,60.629921259842526
+2010/11,2010,Academic College,מדעי הרוח הכלליים,General humanities,482.0,309.0,1.5598705501618122,humanities_general,humanities,humanities,True,1.1903291926999728,False,,75.90551181102362
+2011/12,2011,Academic College,מדעי הרוח הכלליים,General humanities,445.0,258.0,1.7248062015503876,humanities_general,humanities,humanities,True,1.0185163992584285,False,,70.07874015748031
+2012/13,2012,Academic College,מדעי הרוח הכלליים,General humanities,470.0,258.0,1.821705426356589,humanities_general,humanities,humanities,True,1.0333758409920408,False,,74.01574803149606
+2013/14,2013,Academic College,מדעי הרוח הכלליים,General humanities,1300.0,992.0,1.310483870967742,humanities_general,humanities,humanities,True,3.0123971729811143,False,,204.7244094488189
+2014/15,2014,Academic College,מדעי הרוח הכלליים,General humanities,521.0,322.0,1.6180124223602483,humanities_general,humanities,humanities,True,1.1292210325545105,False,,82.04724409448819
+2015/16,2015,Academic College,מדעי הרוח הכלליים,General humanities,499.0,319.0,1.5642633228840126,humanities_general,humanities,humanities,True,1.1063075047112294,False,,78.58267716535433
+2016/17,2016,Academic College,מדעי הרוח הכלליים,General humanities,714.0,523.0,1.3652007648183555,humanities_general,humanities,humanities,True,1.6529690936450978,False,,112.44094488188976
+2017/18,2017,Academic College,מדעי הרוח הכלליים,General humanities,606.0,409.0,1.4816625916870416,humanities_general,humanities,humanities,True,1.4244411536563006,False,,95.43307086614173
+2018/19,2018,Academic College,מדעי הרוח הכלליים,General humanities,633.0,409.0,1.547677261613692,humanities_general,humanities,humanities,True,1.376955036871071,False,,99.68503937007874
+2019/20,2019,Academic College,מדעי הרוח הכלליים,General humanities,546.0,414.0,1.318840579710145,humanities_general,humanities,humanities,True,1.1409466095496814,False,,85.98425196850393
+2020/21,2020,Academic College,מדעי הרוח הכלליים,General humanities,586.0,438.0,1.3378995433789955,humanities_general,humanities,humanities,True,1.1310776119979156,False,,92.28346456692913
+2021/22,2021,Academic College,מדעי הרוח הכלליים,General humanities,452.0,338.0,1.3372781065088757,humanities_general,humanities,humanities,True,0.9379733964182697,False,,71.18110236220473
+2022/23,2022,Academic College,מדעי הרוח הכלליים,General humanities,475.0,343.0,1.3848396501457727,humanities_general,humanities,humanities,True,0.9742790335151987,False,,74.80314960629921
+2023/24,2023,Academic College,מדעי הרוח הכלליים,General humanities,389.0,290.0,1.3413793103448275,humanities_general,humanities,humanities,True,0.807992688600864,False,,61.25984251968504
+2024/25,2024,Academic College,מדעי הרוח הכלליים,General humanities,385.0,274.0,1.405109489051095,humanities_general,humanities,humanities,True,0.8340554592720971,False,,60.629921259842526
+2008/09,2008,Academic College,מקצועות עזר רפואיים,Para-medical,1607.0,704.0,2.2826704545454546,paramedical,health,paramedical,True,4.061670668520156,False,,100.0
+2009/10,2009,Academic College,מקצועות עזר רפואיים,Para-medical,1589.0,784.0,2.0267857142857144,paramedical,health,paramedical,True,4.08105609204849,False,,98.87990043559427
+2010/11,2010,Academic College,מקצועות עזר רפואיים,Para-medical,1853.0,1049.0,1.7664442326024783,paramedical,health,paramedical,True,4.5760995727656635,False,,115.30802738021157
+2011/12,2011,Academic College,מקצועות עזר רפואיים,Para-medical,2310.0,1049.0,2.202097235462345,paramedical,health,paramedical,True,5.287130072554989,False,,143.74611076540137
+2012/13,2012,Academic College,מקצועות עזר רפואיים,Para-medical,2504.0,1291.0,1.939581719597212,paramedical,health,paramedical,True,5.505474693285255,False,,155.81829495955196
+2013/14,2013,Academic College,מקצועות עזר רפואיים,Para-medical,2933.0,1446.0,2.0283540802213,paramedical,health,paramedical,True,6.7964314679643145,False,,182.5140012445551
+2014/15,2014,Academic College,מקצועות עזר רפואיים,Para-medical,3811.0,1923.0,1.9817992719708788,paramedical,health,paramedical,True,8.260002600892975,False,,237.14996888612322
+2015/16,2015,Academic College,מקצועות עזר רפואיים,Para-medical,3780.0,2251.0,1.679253665037761,paramedical,health,paramedical,True,8.380445626870635,False,,235.22090852520225
+2016/17,2016,Academic College,מקצועות עזר רפואיים,Para-medical,2750.0,1576.0,1.7449238578680204,paramedical,health,paramedical,True,6.366477601574257,False,,171.12632233976353
+2017/18,2017,Academic College,מקצועות עזר רפואיים,Para-medical,2789.0,1625.0,1.7163076923076923,paramedical,health,paramedical,True,6.555720094962744,False,,173.55320472930927
+2018/19,2018,Academic College,מקצועות עזר רפואיים,Para-medical,3384.0,1897.0,1.7838692672641012,paramedical,health,paramedical,True,7.361162471993213,False,,210.5787181082763
+2019/20,2019,Academic College,מקצועות עזר רפואיים,Para-medical,3490.0,2021.0,1.7268678871845622,paramedical,health,paramedical,True,7.292863859575801,False,,217.17485998755444
+2020/21,2020,Academic College,מקצועות עזר רפואיים,Para-medical,4011.0,2299.0,1.7446715963462376,paramedical,health,paramedical,True,7.741898125808257,False,,249.59551960174235
+2021/22,2021,Academic College,מקצועות עזר רפואיים,Para-medical,4192.0,2469.0,1.6978533819360064,paramedical,health,paramedical,True,8.699080703065015,False,,260.8587429993777
+2022/23,2022,Academic College,מקצועות עזר רפואיים,Para-medical,3974.0,2306.0,1.7233304423243712,paramedical,health,paramedical,True,8.151126061451368,False,,247.29309271935284
+2023/24,2023,Academic College,מקצועות עזר רפואיים,Para-medical,3836.0,2275.0,1.686153846153846,paramedical,health,paramedical,True,7.9677633765370555,False,,238.70566272557562
+2024/25,2024,Academic College,מקצועות עזר רפואיים,Para-medical,3893.0,2332.0,1.6693825042881647,paramedical,health,paramedical,True,8.433708838821492,False,,242.25264467952707
+2008/09,2008,Academic College,משפטים,Law,5128.0,3441.0,1.4902644580063935,law,law,law,True,12.96095033489195,False,,100.0
+2009/10,2009,Academic College,משפטים,Law,4542.0,3061.0,1.483828814113035,law,law,law,True,11.665296897472775,False,,88.57254290171606
+2010/11,2010,Academic College,משפטים,Law,5343.0,3685.0,1.449932157394844,law,law,law,True,13.194873187958411,False,,104.19266770670828
+2011/12,2011,Academic College,משפטים,Law,5760.0,3435.0,1.6768558951965065,law,law,law,True,13.183493167929322,False,,112.32449297971918
+2012/13,2012,Academic College,משפטים,Law,6197.0,3674.0,1.686717474142624,law,law,law,True,13.625170397080163,False,,120.84633385335412
+2013/14,2013,Academic College,משפטים,Law,5669.0,3611.0,1.5699252284685683,law,law,law,True,13.136368902792261,False,,110.54992199687987
+2014/15,2014,Academic College,משפטים,Law,5902.0,3616.0,1.6321902654867255,law,law,law,True,12.79205860678833,False,,115.09360374414976
+2015/16,2015,Academic College,משפטים,Law,5798.0,3675.0,1.577687074829932,law,law,law,True,12.854450726083583,False,,113.06552262090483
+2016/17,2016,Academic College,משפטים,Law,4423.0,3084.0,1.4341763942931258,law,law,law,True,10.239611066095614,False,,86.25195007800312
+2017/18,2017,Academic College,משפטים,Law,4227.0,2945.0,1.435314091680815,law,law,law,True,9.935829631196672,False,,82.42979719188767
+2018/19,2018,Academic College,משפטים,Law,3952.0,2642.0,1.4958364875094623,law,law,law,True,8.596724021665834,False,,77.06708268330733
+2019/20,2019,Academic College,משפטים,Law,4368.0,2910.0,1.5010309278350515,law,law,law,True,9.127572876397451,False,,85.17940717628704
+2020/21,2020,Academic College,משפטים,Law,4950.0,3398.0,1.456739258387287,law,law,law,True,9.554324538207647,False,,96.52886115444618
+2021/22,2021,Academic College,משפטים,Law,4821.0,3745.0,1.287316421895861,law,law,law,True,10.00435784100106,False,,94.01326053042122
+2022/23,2022,Academic College,משפטים,Law,4984.0,3586.0,1.3898494143892917,law,law,law,True,10.222750953767896,False,,97.19188767550702
+2023/24,2023,Academic College,משפטים,Law,4935.0,3654.0,1.3505747126436782,law,law,law,True,10.250498504486542,False,,96.23634945397815
+2024/25,2024,Academic College,משפטים,Law,5206.0,4146.0,1.2556681138446697,law,law,law,True,11.278162911611785,False,,101.52106084243371
+2008/09,2008,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",2181.0,1519.0,1.4358130348913758,math_cs,natsci,math_cs,True,5.512447870592696,False,,100.0
+2009/10,2009,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",2078.0,1484.0,1.4002695417789757,math_cs,natsci,math_cs,True,5.336963221697144,False,,95.27739569005044
+2010/11,2010,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",1920.0,1414.0,1.357850070721358,math_cs,natsci,math_cs,True,4.74156026967624,False,,88.03301237964236
+2011/12,2011,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",2390.0,1733.0,1.3791113675706868,math_cs,natsci,math_cs,True,5.470234144331784,False,,109.58276020174232
+2012/13,2012,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",2382.0,1749.0,1.3619210977701544,math_cs,natsci,math_cs,True,5.237236709027747,False,,109.21595598349381
+2013/14,2013,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",2616.0,2036.0,1.2848722986247545,math_cs,natsci,math_cs,True,6.061870003475843,False,,119.94497936726272
+2014/15,2014,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",3168.0,2349.0,1.3486590038314177,math_cs,natsci,math_cs,True,6.866357449390957,False,,145.2544704264099
+2015/16,2015,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",3261.0,2362.0,1.3806096528365792,math_cs,natsci,math_cs,True,7.229797140006651,False,,149.51856946354883
+2016/17,2016,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",3481.0,2447.0,1.4225582345729464,math_cs,natsci,math_cs,True,8.058803102210904,False,,159.60568546538286
+2017/18,2017,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",3408.0,2493.0,1.3670276774969916,math_cs,natsci,math_cs,True,8.01071856709682,False,,156.2585969738652
+2018/19,2018,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",3730.0,2658.0,1.4033107599699022,math_cs,natsci,math_cs,True,8.113810880772661,False,,171.02246675836773
+2019/20,2019,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",4278.0,3024.0,1.4146825396825398,math_cs,natsci,math_cs,True,8.939504753944206,False,,196.14855570839066
+2020/21,2020,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",4751.0,3316.0,1.4327503015681544,math_cs,natsci,math_cs,True,9.170221390105967,False,,217.83585511233377
+2021/22,2021,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",4101.0,3115.0,1.3165329052969503,math_cs,natsci,math_cs,True,8.510240926352488,False,,188.03301237964237
+2022/23,2022,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",5470.0,3605.0,1.517337031900139,math_cs,natsci,math_cs,True,11.219592238585552,False,,250.8023842274186
+2023/24,2023,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",5362.0,3682.0,1.456273764258555,math_cs,natsci,math_cs,True,11.137421070122965,False,,245.85052728106373
+2024/25,2024,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",4418.0,3119.0,1.4164796409105482,math_cs,natsci,math_cs,True,9.57105719237435,False,,202.56762952773957
+2008/09,2008,Academic College,עסקים ומדעי הניהול,Business & management,8572.0,6265.0,1.3682362330407023,business,social,business,True,21.665613547327183,False,,100.0
+2009/10,2009,Academic College,עסקים ומדעי הניהול,Business & management,9264.0,6247.0,1.4829518168720983,business,social,business,True,23.792890897883705,False,,108.0727951469902
+2010/11,2010,Academic College,עסקים ומדעי הניהול,Business & management,9166.0,6969.0,1.3152532644568804,business,social,business,True,22.636011162423134,False,,106.92953803079794
+2011/12,2011,Academic College,עסקים ומדעי הניהול,Business & management,10136.0,6652.0,1.523752254960914,business,social,business,True,23.19928589412007,False,,118.2454503033131
+2012/13,2012,Academic College,עסקים ומדעי הניהול,Business & management,9754.0,6309.0,1.5460453320653036,business,social,business,True,21.44584670858801,False,,113.78908072795146
+2013/14,2013,Academic College,עסקים ומדעי הניהול,Business & management,7631.0,5392.0,1.4152448071216617,business,social,business,True,17.68277140539914,False,,89.02239850676622
+2014/15,2014,Academic College,עסקים ומדעי הניהול,Business & management,8934.0,6104.0,1.4636304062909566,business,social,business,True,19.363648185877153,False,,104.2230517965469
+2015/16,2015,Academic College,עסקים ומדעי הניהול,Business & management,8392.0,6078.0,1.380717341230668,business,social,business,True,18.605476111295864,False,,97.90013999066728
+2016/17,2016,Academic College,עסקים ומדעי הניהול,Business & management,7791.0,5923.0,1.31538071923012,business,social,business,True,18.03680981595092,False,,90.88894073728419
+2017/18,2017,Academic College,עסקים ומדעי הניהול,Business & management,8087.0,5994.0,1.3491825158491826,business,social,business,True,19.009002656136147,False,,94.34204386374242
+2018/19,2018,Academic College,עסקים ומדעי הניהול,Business & management,9076.0,6702.0,1.354222620113399,business,social,business,True,19.742881381740663,False,,105.87960802613159
+2019/20,2019,Academic College,עסקים ומדעי הניהול,Business & management,9022.0,6490.0,1.3901386748844375,business,social,business,True,18.85278445303521,False,,105.24965002333178
+2020/21,2020,Academic College,עסקים ומדעי הניהול,Business & management,9049.0,6826.0,1.325666569000879,business,social,business,True,17.466077322472927,False,,105.56462902473169
+2021/22,2021,Academic College,עסקים ומדעי הניהול,Business & management,8855.0,6964.0,1.271539345203906,business,social,business,True,18.375562887795972,False,,103.30144657022866
+2022/23,2022,Academic College,עסקים ומדעי הניהול,Business & management,9147.0,6822.0,1.3408091468777483,business,social,business,True,18.761537514870575,False,,106.70788614092395
+2023/24,2023,Academic College,עסקים ומדעי הניהול,Business & management,9249.0,6852.0,1.3498248686514889,business,social,business,True,19.21111665004985,False,,107.89780681287915
+2024/25,2024,Academic College,עסקים ומדעי הניהול,Business & management,8694.0,6789.0,1.2806009721608484,business,social,business,True,18.834488734835357,False,,101.42323845076994
+2008/09,2008,Academic College,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,,,,languages,humanities,humanities,True,,True,colleges report no applicants before 2012/13,
+2009/10,2009,Academic College,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,,,,languages,humanities,humanities,True,,True,colleges report no applicants before 2012/13,
+2010/11,2010,Academic College,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,,,,languages,humanities,humanities,True,,True,colleges report no applicants before 2012/13,
+2011/12,2011,Academic College,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,,,,languages,humanities,humanities,True,,True,colleges report no applicants before 2012/13,
+2012/13,2012,Academic College,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,44.0,32.0,1.375,languages,humanities,humanities,True,0.0967415680928719,False,,100.0
+2013/14,2013,Academic College,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,199.0,83.0,2.397590361445783,languages,humanities,humanities,True,0.4611284903255707,False,,452.27272727272725
+2014/15,2014,Academic College,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,205.0,72.0,2.8472222222222223,languages,humanities,humanities,True,0.44431921626425075,False,,465.90909090909093
+2015/16,2015,Academic College,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,151.0,54.0,2.7962962962962963,languages,humanities,humanities,True,0.3347744152532979,False,,343.1818181818182
+2016/17,2016,Academic College,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,198.0,77.0,2.571428571428572,languages,humanities,humanities,True,0.45838638731334647,False,,450.0
+2017/18,2017,Academic College,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,94.0,69.0,1.3623188405797102,languages,humanities,humanities,True,0.2209529182239146,False,,213.63636363636363
+2018/19,2018,Academic College,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,206.0,63.0,3.2698412698412698,languages,humanities,humanities,True,0.4481085901981684,False,,468.1818181818182
+2019/20,2019,Academic College,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,201.0,68.0,2.9558823529411766,languages,humanities,humanities,True,0.42001880681224535,False,,456.8181818181818
+2020/21,2020,Academic College,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,200.0,76.0,2.631578947368421,languages,humanities,humanities,True,0.38603331467505647,False,,454.54545454545456
+2021/22,2021,Academic College,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,143.0,64.0,2.234375,languages,humanities,humanities,True,0.2967482205482579,False,,325.0
+2022/23,2022,Academic College,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,97.0,93.0,1.043010752688172,languages,humanities,humanities,True,0.19895803421257743,False,,220.45454545454547
+2023/24,2023,Academic College,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,376.0,368.0,1.0217391304347827,languages,humanities,humanities,True,0.7809903622465936,False,,854.5454545454545
+2024/25,2024,Academic College,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,229.0,82.0,2.792682926829268,languages,humanities,humanities,True,0.4961005199306759,False,,520.4545454545454
+2005/06,2005,University,"אמנות, אומנויות ואמנות שימושית",Arts,757.0,452.0,1.674778761061947,arts,humanities,humanities,True,2.247891673595439,False,,100.0
+2006/07,2006,University,"אמנות, אומנויות ואמנות שימושית",Arts,811.0,498.0,1.6285140562248996,arts,humanities,humanities,True,2.425021678677152,False,,107.13342140026421
+2007/08,2007,University,"אמנות, אומנויות ואמנות שימושית",Arts,685.0,399.0,1.7167919799498748,arts,humanities,humanities,True,2.0168413614415264,False,,90.4887714663144
+2008/09,2008,University,"אמנות, אומנויות ואמנות שימושית",Arts,757.0,486.0,1.5576131687242798,arts,humanities,humanities,True,2.2839040579272893,False,,100.0
+2009/10,2009,University,"אמנות, אומנויות ואמנות שימושית",Arts,787.0,491.0,1.6028513238289206,arts,humanities,humanities,True,2.5137345087517566,False,,103.96301188903567
+2010/11,2010,University,"אמנות, אומנויות ואמנות שימושית",Arts,760.0,515.0,1.4757281553398058,arts,humanities,humanities,True,2.510819650467475,False,,100.39630118890356
+2011/12,2011,University,"אמנות, אומנויות ואמנות שימושית",Arts,670.0,451.0,1.4855875831485588,arts,humanities,humanities,True,2.2577927548441448,False,,88.50726552179657
+2012/13,2012,University,"אמנות, אומנויות ואמנות שימושית",Arts,576.0,382.0,1.5078534031413613,arts,humanities,humanities,True,2.081752141385666,False,,76.0898282694848
+2013/14,2013,University,"אמנות, אומנויות ואמנות שימושית",Arts,549.0,385.0,1.425974025974026,arts,humanities,humanities,True,2.072323720368413,False,,72.5231175693527
+2014/15,2014,University,"אמנות, אומנויות ואמנות שימושית",Arts,627.0,377.0,1.663129973474801,arts,humanities,humanities,True,2.4062631922324136,False,,82.82694848084545
+2015/16,2015,University,"אמנות, אומנויות ואמנות שימושית",Arts,688.0,422.0,1.6303317535545023,arts,humanities,humanities,True,2.427664079040226,False,,90.88507265521797
+2016/17,2016,University,"אמנות, אומנויות ואמנות שימושית",Arts,744.0,471.0,1.5796178343949046,arts,humanities,humanities,True,2.551615337128747,False,,98.28269484808455
+2017/18,2017,University,"אמנות, אומנויות ואמנות שימושית",Arts,739.0,430.0,1.7186046511627906,arts,humanities,humanities,True,2.6148184841837097,False,,97.6221928665786
+2018/19,2018,University,"אמנות, אומנויות ואמנות שימושית",Arts,746.0,431.0,1.7308584686774942,arts,humanities,humanities,True,2.540698862475308,False,,98.54689564068693
+2019/20,2019,University,"אמנות, אומנויות ואמנות שימושית",Arts,774.0,469.0,1.650319829424307,arts,humanities,humanities,True,2.4475082216038455,False,,102.24570673712022
+2020/21,2020,University,"אמנות, אומנויות ואמנות שימושית",Arts,951.0,589.0,1.6146010186757216,arts,humanities,humanities,True,2.338735459754568,False,,125.62747688243066
+2021/22,2021,University,"אמנות, אומנויות ואמנות שימושית",Arts,715.0,437.0,1.6361556064073226,arts,humanities,humanities,True,1.932589128848285,False,,94.45178335535006
+2022/23,2022,University,"אמנות, אומנויות ואמנות שימושית",Arts,638.0,389.0,1.640102827763496,arts,humanities,humanities,True,1.8422800381161386,False,,84.28005284015853
+2023/24,2023,University,"אמנות, אומנויות ואמנות שימושית",Arts,648.0,402.0,1.6144278606965174,arts,humanities,humanities,True,1.775683007700107,False,,85.60105680317041
+2024/25,2024,University,"אמנות, אומנויות ואמנות שימושית",Arts,861.0,566.0,1.5212014134275618,arts,humanities,humanities,True,2.2778380380433347,False,,113.73844121532363
+2005/06,2005,University,המדעים הביולוגיים,Biological sciences,1840.0,985.0,1.868020304568528,biological,natsci,biological,True,5.463831809003445,False,,100.0
+2006/07,2006,University,המדעים הביולוגיים,Biological sciences,1792.0,1002.0,1.7884231536926147,biological,natsci,biological,True,5.3583709595431035,False,,97.3913043478261
+2007/08,2007,University,המדעים הביולוגיים,Biological sciences,1568.0,823.0,1.905224787363305,biological,natsci,biological,True,4.616652926628195,False,,85.21739130434783
+2008/09,2008,University,המדעים הביולוגיים,Biological sciences,1555.0,873.0,1.7812142038946162,biological,natsci,biological,True,4.691507014632674,False,,84.51086956521739
+2009/10,2009,University,המדעים הביולוגיים,Biological sciences,1544.0,950.0,1.6252631578947367,biological,natsci,biological,True,4.93164686342149,False,,83.91304347826087
+2010/11,2010,University,המדעים הביולוגיים,Biological sciences,1556.0,956.0,1.6276150627615062,biological,natsci,biological,True,5.140572863325515,False,,84.56521739130434
+2011/12,2011,University,המדעים הביולוגיים,Biological sciences,1526.0,966.0,1.579710144927536,biological,natsci,biological,True,5.142375737152485,False,,82.93478260869566
+2012/13,2012,University,המדעים הביולוגיים,Biological sciences,1597.0,980.0,1.629591836734694,biological,natsci,biological,True,5.771802378112689,False,,86.79347826086956
+2013/14,2013,University,המדעים הביולוגיים,Biological sciences,1524.0,931.0,1.6369495166487649,biological,natsci,biological,True,5.7526800543560315,False,,82.82608695652173
+2014/15,2014,University,המדעים הביולוגיים,Biological sciences,1569.0,967.0,1.622543950361944,biological,natsci,biological,True,6.021414591088766,False,,85.27173913043478
+2015/16,2015,University,המדעים הביולוגיים,Biological sciences,1507.0,971.0,1.5520082389289391,biological,natsci,biological,True,5.31757233592096,False,,81.90217391304347
+2016/17,2016,University,המדעים הביולוגיים,Biological sciences,1639.0,1017.0,1.6116027531956736,biological,natsci,biological,True,5.621098840798409,False,,89.07608695652173
+2017/18,2017,University,המדעים הביולוגיים,Biological sciences,1410.0,833.0,1.6926770708283314,biological,natsci,biological,True,4.98903120798245,False,,76.63043478260869
+2018/19,2018,University,המדעים הביולוגיים,Biological sciences,1491.0,954.0,1.5628930817610065,biological,natsci,biological,True,5.0779919624003815,False,,81.03260869565217
+2019/20,2019,University,המדעים הביולוגיים,Biological sciences,1788.0,1131.0,1.5809018567639257,biological,natsci,biological,True,5.653933721224386,False,,97.17391304347827
+2020/21,2020,University,המדעים הביולוגיים,Biological sciences,2543.0,1485.0,1.7124579124579125,biological,natsci,biological,True,6.253842559575043,False,,138.20652173913044
+2021/22,2021,University,המדעים הביולוגיים,Biological sciences,1865.0,1187.0,1.5711878685762426,biological,natsci,biological,True,5.040949266156716,False,,101.3586956521739
+2022/23,2022,University,המדעים הביולוגיים,Biological sciences,1798.0,1116.0,1.6111111111111112,biological,natsci,biological,True,5.191880107418209,False,,97.71739130434783
+2023/24,2023,University,המדעים הביולוגיים,Biological sciences,1882.0,1313.0,1.4466463414634143,biological,natsci,biological,True,5.1571534266845696,False,,102.28260869565217
+2024/25,2024,University,המדעים הביולוגיים,Biological sciences,1888.0,1227.0,1.5387123064384678,biological,natsci,biological,True,4.994841133363317,False,,102.60869565217392
+2005/06,2005,University,המדעים הפיזיקליים,Physical sciences,1017.0,604.0,1.6837748344370862,physical,natsci,physical,True,3.0199548639980995,False,,100.0
+2006/07,2006,University,המדעים הפיזיקליים,Physical sciences,974.0,542.0,1.7970479704797049,physical,natsci,physical,True,2.912418144305236,False,,95.77187807276303
+2007/08,2007,University,המדעים הפיזיקליים,Physical sciences,968.0,528.0,1.8333333333333333,physical,natsci,physical,True,2.850076551642916,False,,95.18190757128811
+2008/09,2008,University,המדעים הפיזיקליים,Physical sciences,867.0,509.0,1.7033398821218075,physical,natsci,physical,True,2.6157791522099862,False,,85.25073746312685
+2009/10,2009,University,המדעים הפיזיקליים,Physical sciences,829.0,519.0,1.5973025048169558,physical,natsci,physical,True,2.64788552446659,False,,81.51425762045231
+2010/11,2010,University,המדעים הפיזיקליים,Physical sciences,843.0,545.0,1.546788990825688,physical,natsci,physical,True,2.7850275859790545,False,,82.89085545722715
+2011/12,2011,University,המדעים הפיזיקליים,Physical sciences,797.0,508.0,1.5688976377952757,physical,natsci,physical,True,2.6857624262847515,False,,78.36774827925271
+2012/13,2012,University,המדעים הפיזיקליים,Physical sciences,774.0,514.0,1.5058365758754864,physical,natsci,physical,True,2.797354439986989,False,,76.10619469026548
+2013/14,2013,University,המדעים הפיזיקליים,Physical sciences,768.0,532.0,1.443609022556391,physical,natsci,physical,True,2.898988373848709,False,,75.51622418879056
+2014/15,2014,University,המדעים הפיזיקליים,Physical sciences,834.0,573.0,1.455497382198953,physical,natsci,physical,True,3.2006754422995742,False,,82.00589970501476
+2015/16,2015,University,המדעים הפיזיקליים,Physical sciences,745.0,513.0,1.45224171539961,physical,natsci,physical,True,2.6287932251235007,False,,73.25467059980333
+2016/17,2016,University,המדעים הפיזיקליים,Physical sciences,827.0,524.0,1.5782442748091603,physical,natsci,physical,True,2.836271349200905,False,,81.31760078662734
+2017/18,2017,University,המדעים הפיזיקליים,Physical sciences,810.0,511.0,1.5851272015655578,physical,natsci,physical,True,2.866039204585663,False,,79.64601769911505
+2018/19,2018,University,המדעים הפיזיקליים,Physical sciences,852.0,586.0,1.453924914675768,physical,natsci,physical,True,2.901709692800218,False,,83.77581120943954
+2019/20,2019,University,המדעים הפיזיקליים,Physical sciences,765.0,519.0,1.4739884393063585,physical,natsci,physical,True,2.419048823678219,False,,75.22123893805309
+2020/21,2020,University,המדעים הפיזיקליים,Physical sciences,1027.0,695.0,1.4776978417266189,physical,natsci,physical,True,2.525637557484691,False,,100.98328416912487
+2021/22,2021,University,המדעים הפיזיקליים,Physical sciences,865.0,576.0,1.5017361111111112,physical,natsci,physical,True,2.3380274076276453,False,,85.05408062930186
+2022/23,2022,University,המדעים הפיזיקליים,Physical sciences,894.0,623.0,1.434991974317817,physical,natsci,physical,True,2.5815021223759063,False,,87.90560471976401
+2023/24,2023,University,המדעים הפיזיקליים,Physical sciences,949.0,687.0,1.396011396011396,physical,natsci,physical,True,2.600498725783027,False,,93.31366764995084
+2024/25,2024,University,המדעים הפיזיקליים,Physical sciences,941.0,686.0,1.3717201166180757,physical,natsci,physical,True,2.4894838487790683,False,,92.52704031465093
+2005/06,2005,University,הנדסה ואדריכלות,Engineering & architecture,5151.0,2403.0,2.143570536828964,engineering,engineering,engineering,True,15.295759591400405,False,,100.0
+2006/07,2006,University,הנדסה ואדריכלות,Engineering & architecture,5301.0,2571.0,2.061843640606768,engineering,engineering,engineering,True,15.850850701193075,False,,102.9120559114735
+2007/08,2007,University,הנדסה ואדריכלות,Engineering & architecture,6060.0,2436.0,2.48768472906404,engineering,engineering,engineering,True,17.842421387351312,False,,117.64705882352942
+2008/09,2008,University,הנדסה ואדריכלות,Engineering & architecture,6328.0,2708.0,2.336779911373708,engineering,engineering,engineering,True,19.091869060190074,False,,122.84993205202875
+2009/10,2009,University,הנדסה ואדריכלות,Engineering & architecture,5520.0,2728.0,2.0234604105571847,engineering,engineering,engineering,True,17.631276351092374,False,,107.16365754222481
+2010/11,2010,University,הנדסה ואדריכלות,Engineering & architecture,5383.0,2735.0,1.9681901279707488,engineering,engineering,engineering,True,17.783871287455813,False,,104.50397980974569
+2011/12,2011,University,הנדסה ואדריכלות,Engineering & architecture,5365.0,2829.0,1.896429833863556,engineering,engineering,engineering,True,18.079191238416175,False,,104.15453310036887
+2012/13,2012,University,הנדסה ואדריכלות,Engineering & architecture,4982.0,2764.0,1.8024602026049203,engineering,engineering,engineering,True,18.005710361776718,False,,96.71908367307319
+2013/14,2013,University,הנדסה ואדריכלות,Engineering & architecture,4895.0,2887.0,1.6955316937997922,engineering,engineering,engineering,True,18.477276158840404,False,,95.03009124441856
+2014/15,2014,University,הנדסה ואדריכלות,Engineering & architecture,4984.0,2827.0,1.7629996462681288,engineering,engineering,engineering,True,19.12729784702767,False,,96.75791108522617
+2015/16,2015,University,הנדסה ואדריכלות,Engineering & architecture,6474.0,3683.0,1.7578061363019275,engineering,engineering,engineering,True,22.84403669724771,False,,125.68433313919627
+2016/17,2016,University,הנדסה ואדריכלות,Engineering & architecture,6940.0,3880.0,1.788659793814433,engineering,engineering,engineering,True,23.801358117840728,False,,134.73112017084063
+2017/18,2017,University,הנדסה ואדריכלות,Engineering & architecture,6772.0,3882.0,1.7444616177228234,engineering,engineering,engineering,True,23.961503078338406,False,,131.4696175499903
+2018/19,2018,University,הנדסה ואדריכלות,Engineering & architecture,6613.0,3938.0,1.6792788217369223,engineering,engineering,engineering,True,22.52230774470404,False,,128.3828382838284
+2019/20,2019,University,הנדסה ואדריכלות,Engineering & architecture,7219.0,4141.0,1.743298720115914,engineering,engineering,engineering,True,22.827599291677206,False,,140.14754416618132
+2020/21,2020,University,הנדסה ואדריכלות,Engineering & architecture,9478.0,4845.0,1.9562435500516,engineering,engineering,engineering,True,23.308658977448786,False,,184.00310619297224
+2021/22,2021,University,הנדסה ואדריכלות,Engineering & architecture,7895.0,4302.0,1.8351929335192927,engineering,engineering,engineering,True,21.339568073087005,False,,153.27120947388858
+2022/23,2022,University,הנדסה ואדריכלות,Engineering & architecture,7055.0,4004.0,1.761988011988012,engineering,engineering,engineering,True,20.371921111143195,False,,136.96369636963698
+2023/24,2023,University,הנדסה ואדריכלות,Engineering & architecture,7226.0,6462.0,1.620666366501576,engineering,engineering,engineering,True,19.801057737100265,False,,140.28344010871677
+2024/25,2024,University,הנדסה ואדריכלות,Engineering & architecture,7710.0,4595.0,1.6779107725788902,engineering,engineering,engineering,True,20.39736500965634,False,,149.6796738497379
+2005/06,2005,University,חינוך והכשרה להוראה,Education & teacher training,853.0,351.0,2.4301994301994303,education,humanities,education,True,2.5329611592825754,False,,100.0
+2006/07,2006,University,חינוך והכשרה להוראה,Education & teacher training,690.0,341.0,2.0234604105571847,education,humanities,education,True,2.06321203241336,False,,80.89097303634232
+2007/08,2007,University,חינוך והכשרה להוראה,Education & teacher training,631.0,295.0,2.138983050847457,education,humanities,education,True,1.8578494876928513,False,,73.97420867526378
+2008/09,2008,University,חינוך והכשרה להוראה,Education & teacher training,568.0,305.0,1.862295081967213,education,humanities,education,True,1.713682305023382,False,,66.58851113716295
+2009/10,2009,University,חינוך והכשרה להוראה,Education & teacher training,592.0,291.0,2.0343642611683848,education,humanities,education,True,1.8908905072186022,False,,69.4021101992966
+2010/11,2010,University,חינוך והכשרה להוראה,Education & teacher training,568.0,326.0,1.7423312883435582,education,humanities,education,True,1.876507317717797,False,,66.58851113716295
+2011/12,2011,University,חינוך והכשרה להוראה,Education & teacher training,618.0,331.0,1.8670694864048336,education,humanities,education,True,2.0825610783487782,False,,72.45017584994137
+2012/13,2012,University,חינוך והכשרה להוראה,Education & teacher training,526.0,327.0,1.6085626911314983,education,humanities,education,True,1.901044490223716,False,,61.66471277842908
+2013/14,2013,University,חינוך והכשרה להוראה,Education & teacher training,508.0,322.0,1.5776397515527951,education,humanities,education,True,1.9175600181186776,False,,59.55451348182884
+2014/15,2014,University,חינוך והכשרה להוראה,Education & teacher training,473.0,293.0,1.6143344709897611,education,humanities,education,True,1.815251180105154,False,,55.45134818288394
+2015/16,2015,University,חינוך והכשרה להוראה,Education & teacher training,423.0,271.0,1.5608856088560883,education,humanities,education,True,1.492589978828511,False,,49.58968347010551
+2016/17,2016,University,חינוך והכשרה להוראה,Education & teacher training,418.0,214.0,1.9532710280373835,education,humanities,education,True,1.4335688318814734,False,,49.00351699882767
+2017/18,2017,University,חינוך והכשרה להוראה,Education & teacher training,421.0,235.0,1.7914893617021277,education,humanities,education,True,1.4896327223834125,False,,49.35521688159437
+2018/19,2018,University,חינוך והכשרה להוראה,Education & teacher training,438.0,263.0,1.6653992395437265,education,humanities,education,True,1.491723997002929,False,,51.34818288393904
+2019/20,2019,University,חינוך והכשרה להוראה,Education & teacher training,332.0,199.0,1.6683417085427137,education,humanities,education,True,1.0498355679230964,False,,38.921453692848765
+2020/21,2020,University,חינוך והכשרה להוראה,Education & teacher training,428.0,263.0,1.6273764258555132,education,humanities,education,True,1.052553918795957,False,,50.175849941383355
+2021/22,2021,University,חינוך והכשרה להוראה,Education & teacher training,343.0,202.0,1.698019801980198,education,humanities,education,True,0.927102197475471,False,,40.211019929660026
+2022/23,2022,University,חינוך והכשרה להוראה,Education & teacher training,270.0,134.0,2.014925373134328,education,humanities,education,True,0.7796482919927233,False,,31.652989449003517
+2023/24,2023,University,חינוך והכשרה להוראה,Education & teacher training,271.0,170.0,1.5739644970414202,education,humanities,education,True,0.7426081714301372,False,,31.770222743259087
+2024/25,2024,University,חינוך והכשרה להוראה,Education & teacher training,267.0,171.0,1.5614035087719298,education,humanities,education,True,0.7063678933305114,False,,31.30128956623681
+2005/06,2005,University,חקלאות,Agriculture,321.0,160.0,2.00625,agriculture,agriculture,agriculture,False,,False,,100.0
+2006/07,2006,University,חקלאות,Agriculture,288.0,169.0,1.7041420118343196,agriculture,agriculture,agriculture,False,,False,,89.7196261682243
+2007/08,2007,University,חקלאות,Agriculture,298.0,184.0,1.6195652173913044,agriculture,agriculture,agriculture,False,,False,,92.83489096573209
+2008/09,2008,University,חקלאות,Agriculture,334.0,214.0,1.560747663551402,agriculture,agriculture,agriculture,False,,False,,104.04984423676011
+2009/10,2009,University,חקלאות,Agriculture,315.0,194.0,1.6237113402061856,agriculture,agriculture,agriculture,False,,False,,98.13084112149532
+2010/11,2010,University,חקלאות,Agriculture,325.0,224.0,1.4508928571428572,agriculture,agriculture,agriculture,False,,False,,101.24610591900311
+2011/12,2011,University,חקלאות,Agriculture,345.0,248.0,1.3911290322580645,agriculture,agriculture,agriculture,False,,False,,107.4766355140187
+2012/13,2012,University,חקלאות,Agriculture,337.0,249.0,1.3534136546184738,agriculture,agriculture,agriculture,False,,False,,104.98442367601245
+2013/14,2013,University,חקלאות,Agriculture,359.0,260.0,1.3807692307692307,agriculture,agriculture,agriculture,False,,False,,111.8380062305296
+2014/15,2014,University,חקלאות,Agriculture,415.0,301.0,1.3787375415282392,agriculture,agriculture,agriculture,False,,False,,129.28348909657322
+2015/16,2015,University,חקלאות,Agriculture,366.0,279.0,1.3118279569892473,agriculture,agriculture,agriculture,False,,False,,114.01869158878503
+2016/17,2016,University,חקלאות,Agriculture,346.0,237.0,1.459915611814346,agriculture,agriculture,agriculture,False,,False,,107.78816199376946
+2017/18,2017,University,חקלאות,Agriculture,283.0,210.0,1.3476190476190475,agriculture,agriculture,agriculture,False,,False,,88.1619937694704
+2018/19,2018,University,חקלאות,Agriculture,339.0,269.0,1.2602230483271375,agriculture,agriculture,agriculture,False,,False,,105.60747663551402
+2019/20,2019,University,חקלאות,Agriculture,400.0,326.0,1.2269938650306749,agriculture,agriculture,agriculture,False,,False,,124.61059190031152
+2020/21,2020,University,חקלאות,Agriculture,476.0,358.0,1.329608938547486,agriculture,agriculture,agriculture,False,,False,,148.2866043613707
+2021/22,2021,University,חקלאות,Agriculture,412.0,283.0,1.4558303886925794,agriculture,agriculture,agriculture,False,,False,,128.34890965732086
+2022/23,2022,University,חקלאות,Agriculture,332.0,225.0,1.4755555555555555,agriculture,agriculture,agriculture,False,,False,,103.42679127725856
+2023/24,2023,University,חקלאות,Agriculture,370.0,264.0,1.4015151515151516,agriculture,agriculture,agriculture,False,,False,,115.26479750778816
+2024/25,2024,University,חקלאות,Agriculture,352.0,268.0,1.3134328358208955,agriculture,agriculture,agriculture,False,,False,,109.65732087227413
+2005/06,2005,University,מדעי החברה,Social sciences,10192.0,5476.0,1.8612125639152663,social,social,social,True,30.264877063784297,False,,100.0
+2006/07,2006,University,מדעי החברה,Social sciences,10230.0,6055.0,1.689512799339389,social,social,social,True,30.58936100230242,False,,100.37284144427001
+2007/08,2007,University,מדעי החברה,Social sciences,10602.0,5771.0,1.837116617570612,social,social,social,True,31.215404545989873,False,,104.02276295133439
+2008/09,2008,University,מדעי החברה,Social sciences,10468.0,6032.0,1.7354111405835544,social,social,social,True,31.582440790466134,False,,102.70800627943485
+2009/10,2009,University,מדעי החברה,Social sciences,10062.0,6096.0,1.6505905511811023,social,social,social,True,32.138750479110776,False,,98.72448979591837
+2010/11,2010,University,מדעי החברה,Social sciences,9455.0,5905.0,1.6011854360711262,social,social,social,True,31.23657867785523,False,,92.76883830455259
+2011/12,2011,University,מדעי החברה,Social sciences,9271.0,6045.0,1.5336641852770885,social,social,social,True,31.24178601516428,False,,90.96350078492935
+2012/13,2012,University,מדעי החברה,Social sciences,8286.0,5414.0,1.5304765422977469,social,social,social,True,29.946871950558386,False,,81.29905808477237
+2013/14,2013,University,מדעי החברה,Social sciences,7649.0,5191.0,1.4735118474282412,social,social,social,True,28.872867280688506,False,,75.04905808477237
+2014/15,2014,University,מדעי החברה,Social sciences,6690.0,4570.0,1.463894967177243,social,social,social,True,25.67448286448939,False,,65.63971742543171
+2015/16,2015,University,מדעי החברה,Social sciences,6717.0,4671.0,1.4380218368657676,social,social,social,True,23.701482004234297,False,,65.90463108320252
+2016/17,2016,University,מדעי החברה,Social sciences,6571.0,4420.0,1.4866515837104073,social,social,social,True,22.535839220797037,False,,64.47213500784929
+2017/18,2017,University,מדעי החברה,Social sciences,5995.0,4323.0,1.38676844783715,social,social,social,True,21.212228433939565,False,,58.82064364207221
+2018/19,2018,University,מדעי החברה,Social sciences,6172.0,4318.0,1.429365446966188,social,social,social,True,21.020366460050404,False,,60.557299843014135
+2019/20,2019,University,מדעי החברה,Social sciences,6757.0,4758.0,1.4201345102984446,social,social,social,True,21.366683531495067,False,,66.29709576138147
+2020/21,2020,University,מדעי החברה,Social sciences,8942.0,5739.0,1.5581111691932392,social,social,social,True,21.99050734082581,False,,87.73547880690738
+2021/22,2021,University,מדעי החברה,Social sciences,8633.0,5503.0,1.5687806650917682,social,social,social,True,23.33432440468146,False,,84.70368916797489
+2022/23,2022,University,מדעי החברה,Social sciences,7758.0,5079.0,1.527466036621382,social,social,social,True,22.401894256590914,False,,76.11852433281004
+2023/24,2023,University,מדעי החברה,Social sciences,8610.0,5647.0,1.524416135881104,social,social,social,True,23.593565889348643,False,,84.47802197802197
+2024/25,2024,University,מדעי החברה,Social sciences,9017.0,5826.0,1.5477171301064194,social,social,social,True,23.85512844255139,False,,88.47135007849293
+2005/06,2005,University,מדעי הרוח הכלליים,General humanities,2735.0,1786.0,1.5313549832026876,humanities_general,humanities,humanities,True,8.121510868274141,False,,100.0
+2006/07,2006,University,מדעי הרוח הכלליים,General humanities,2548.0,1823.0,1.3976961053208996,humanities_general,humanities,humanities,True,7.61893370810035,False,,93.16270566727604
+2007/08,2007,University,מדעי הרוח הכלליים,General humanities,2673.0,1752.0,1.5256849315068493,humanities_general,humanities,humanities,True,7.870097750559416,False,,97.73308957952467
+2008/09,2008,University,מדעי הרוח הכלליים,General humanities,2063.0,1468.0,1.4053133514986376,humanities_general,humanities,humanities,True,6.2241665409564035,False,,75.42961608775137
+2009/10,2009,University,מדעי הרוח הכלליים,General humanities,2052.0,1415.0,1.4501766784452297,humanities_general,humanities,humanities,True,6.554235339210425,False,,75.02742230347349
+2010/11,2010,University,מדעי הרוח הכלליים,General humanities,2011.0,1456.0,1.3811813186813189,humanities_general,humanities,humanities,True,6.643760943539595,False,,73.52833638025594
+2011/12,2011,University,מדעי הרוח הכלליים,General humanities,2019.0,1518.0,1.3300395256916997,humanities_general,humanities,humanities,True,6.803706823925864,False,,73.82084095063985
+2012/13,2012,University,מדעי הרוח הכלליים,General humanities,1982.0,1489.0,1.331094694425789,humanities_general,humanities,humanities,True,7.163251292059705,False,,72.46800731261426
+2013/14,2013,University,מדעי הרוח הכלליים,General humanities,2053.0,1522.0,1.3488830486202366,humanities_general,humanities,humanities,True,7.7495092858221355,False,,75.06398537477148
+2014/15,2014,University,מדעי הרוח הכלליים,General humanities,1866.0,1422.0,1.3122362869198312,humanities_general,humanities,humanities,True,7.16122347161991,False,,68.22669104204752
+2015/16,2015,University,מדעי הרוח הכלליים,General humanities,1679.0,1277.0,1.3148003132341426,humanities_general,humanities,humanities,True,5.924488355681016,False,,61.389396709323584
+2016/17,2016,University,מדעי הרוח הכלליים,General humanities,1699.0,1260.0,1.3484126984126985,humanities_general,humanities,humanities,True,5.826874271212017,False,,62.12065813528337
+2017/18,2017,University,מדעי הרוח הכלליים,General humanities,1505.0,1145.0,1.314410480349345,humanities_general,humanities,humanities,True,5.325171608520274,False,,55.02742230347349
+2018/19,2018,University,מדעי הרוח הכלליים,General humanities,1728.0,1374.0,1.25764192139738,humanities_general,humanities,humanities,True,5.8851576868060755,False,,63.180987202925046
+2019/20,2019,University,מדעי הרוח הכלליים,General humanities,1735.0,1172.0,1.4803754266211604,humanities_general,humanities,humanities,True,5.486339488995699,False,,63.43692870201097
+2020/21,2020,University,מדעי הרוח הכלליים,General humanities,1531.0,1106.0,1.3842676311030742,humanities_general,humanities,humanities,True,3.7650935740107716,False,,55.97806215722121
+2021/22,2021,University,מדעי הרוח הכלליים,General humanities,1402.0,1058.0,1.325141776937618,humanities_general,humanities,humanities,True,3.7894964456577562,False,,51.261425959780624
+2022/23,2022,University,מדעי הרוח הכלליים,General humanities,1256.0,939.0,1.3375931842385516,humanities_general,humanities,humanities,True,3.6268083508994833,False,,45.923217550274224
+2023/24,2023,University,מדעי הרוח הכלליים,General humanities,1960.0,1463.0,1.34107997265892,humanities_general,humanities,humanities,True,5.370893047981805,False,,71.66361974405851
+2024/25,2024,University,מדעי הרוח הכלליים,General humanities,2530.0,1908.0,1.3259958071278826,humanities_general,humanities,humanities,True,6.69329876451758,False,,92.50457038391224
+2005/06,2005,University,מקצועות עזר רפואיים,Para-medical,3810.0,1287.0,2.9603729603729603,paramedical,health,paramedical,True,11.31369521320822,False,,100.0
+2006/07,2006,University,מקצועות עזר רפואיים,Para-medical,3689.0,1346.0,2.7407132243685,paramedical,health,paramedical,True,11.030708967496935,False,,96.82414698162731
+2007/08,2007,University,מקצועות עזר רפואיים,Para-medical,3407.0,1262.0,2.699683042789224,paramedical,health,paramedical,True,10.031209515958073,False,,89.4225721784777
+2008/09,2008,University,מקצועות עזר רפואיים,Para-medical,3220.0,1320.0,2.4393939393939394,paramedical,health,paramedical,True,9.714889123548048,False,,84.51443569553805
+2009/10,2009,University,מקצועות עזר רפואיים,Para-medical,3315.0,1431.0,2.3165618448637315,paramedical,health,paramedical,True,10.588348026063626,False,,87.00787401574803
+2010/11,2010,University,מקצועות עזר רפואיים,Para-medical,3171.0,1434.0,2.211297071129707,paramedical,health,paramedical,True,10.476064620568899,False,,83.22834645669292
+2011/12,2011,University,מקצועות עזר רפואיים,Para-medical,3023.0,1412.0,2.1409348441926346,paramedical,health,paramedical,True,10.187026116259478,False,,79.34383202099737
+2012/13,2012,University,מקצועות עזר רפואיים,Para-medical,2879.0,1453.0,1.981417756366139,paramedical,health,paramedical,True,10.405146553905093,False,,75.56430446194226
+2013/14,2013,University,מקצועות עזר רפואיים,Para-medical,2682.0,1415.0,1.8954063604240283,paramedical,health,paramedical,True,10.123810961799789,False,,70.39370078740157
+2014/15,2014,University,מקצועות עזר רפואיים,Para-medical,3136.0,1570.0,1.997452229299363,paramedical,health,paramedical,True,12.035153701500557,False,,82.30971128608924
+2015/16,2015,University,מקצועות עזר רפואיים,Para-medical,3658.0,1752.0,2.087899543378996,paramedical,health,paramedical,True,12.907551164431899,False,,96.01049868766404
+2016/17,2016,University,מקצועות עזר רפואיים,Para-medical,3459.0,1518.0,2.2786561264822134,paramedical,health,paramedical,True,11.862953563344536,False,,90.78740157480316
+2017/18,2017,University,מקצועות עזר רפואיים,Para-medical,3205.0,1466.0,2.186221009549796,paramedical,health,paramedical,True,11.340315618144505,False,,84.12073490813648
+2018/19,2018,University,מקצועות עזר רפואיים,Para-medical,3282.0,1573.0,2.0864589955499047,paramedical,health,paramedical,True,11.177712689871262,False,,86.14173228346456
+2019/20,2019,University,מקצועות עזר רפואיים,Para-medical,3369.0,1681.0,2.0041641879833434,paramedical,health,paramedical,True,10.653301290159373,False,,88.4251968503937
+2020/21,2020,University,מקצועות עזר רפואיים,Para-medical,4470.0,1984.0,2.253024193548387,paramedical,health,paramedical,True,10.992794432284878,False,,117.32283464566929
+2021/22,2021,University,מקצועות עזר רפואיים,Para-medical,3778.0,1788.0,2.1129753914988814,paramedical,health,paramedical,True,10.211638781522826,False,,99.16010498687665
+2022/23,2022,University,מקצועות עזר רפואיים,Para-medical,3469.0,1713.0,2.025102159953298,paramedical,health,paramedical,True,10.017036758973175,False,,91.0498687664042
+2023/24,2023,University,מקצועות עזר רפואיים,Para-medical,3620.0,1903.0,1.902682798527091,paramedical,health,paramedical,True,9.919710629435782,False,,95.01312335958005
+2024/25,2024,University,מקצועות עזר רפואיים,Para-medical,3896.0,1803.0,2.160843039378813,paramedical,health,paramedical,True,10.307150982830233,False,,102.25721784776903
+2005/06,2005,University,משפטים,Law,2073.0,780.0,2.657692307692308,law,law,law,True,6.155719206556598,False,,100.0
+2006/07,2006,University,משפטים,Law,1984.0,826.0,2.401937046004843,law,law,law,True,5.932482133779864,False,,95.70670525808008
+2007/08,2007,University,משפטים,Law,1834.0,719.0,2.55076495132128,law,law,law,True,5.399835119538335,False,,88.47081524360829
+2008/09,2008,University,משפטים,Law,1618.0,778.0,2.079691516709512,law,law,law,True,4.881580932267311,False,,78.05113362276893
+2009/10,2009,University,משפטים,Law,1511.0,720.0,2.098611111111111,law,law,law,True,4.826242493931264,False,,72.8895320791124
+2010/11,2010,University,משפטים,Law,1451.0,750.0,1.9346666666666668,law,law,law,True,4.793683306353034,False,,69.99517607332368
+2011/12,2011,University,משפטים,Law,1406.0,783.0,1.7956577266922094,law,law,law,True,4.737994945240101,False,,67.82440906898215
+2012/13,2012,University,משפטים,Law,1332.0,762.0,1.748031496062992,law,law,law,True,4.814051826954353,False,,64.25470332850941
+2013/14,2013,University,משפטים,Law,1316.0,761.0,1.7293035479632064,law,law,law,True,4.967537369772006,False,,63.48287506029908
+2014/15,2014,University,משפטים,Law,1212.0,704.0,1.7215909090909092,law,law,law,True,4.651341290248301,False,,58.465991316931984
+2015/16,2015,University,משפטים,Law,1179.0,678.0,1.738938053097345,law,law,law,True,4.160197600564573,False,,56.87409551374819
+2016/17,2016,University,משפטים,Law,1239.0,740.0,1.6743243243243244,law,law,law,True,4.249262638041018,False,,59.7684515195369
+2017/18,2017,University,משפטים,Law,1227.0,773.0,1.5873221216041398,law,law,law,True,4.3415186469464295,False,,59.189580318379164
+2018/19,2018,University,משפטים,Law,1276.0,800.0,1.595,law,law,law,True,4.345753014099857,False,,61.55330438977328
+2019/20,2019,University,משפטים,Law,1469.0,850.0,1.728235294117647,law,law,law,True,4.645206172527194,False,,70.8634828750603
+2020/21,2020,University,משפטים,Law,2334.0,992.0,2.352822580645161,law,law,law,True,5.739861790817205,False,,112.59044862518091
+2021/22,2021,University,משפטים,Law,2389.0,1307.0,1.8278500382555471,law,law,law,True,6.457280320025947,False,,115.24360829715388
+2022/23,2022,University,משפטים,Law,2272.0,1254.0,1.8118022328548644,law,law,law,True,6.560595997805435,False,,109.5996140858659
+2023/24,2023,University,משפטים,Law,2387.0,1408.0,1.695095948827292,law,law,law,True,6.540980462006413,False,,115.1471297636276
+2024/25,2024,University,משפטים,Law,2503.0,1439.0,1.739402362751911,law,law,law,True,6.62186830339427,False,,120.74288470815245
+2005/06,2005,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",2015.0,1058.0,1.9045368620037808,math_cs,natsci,math_cs,True,5.98348972562062,False,,100.0
+2006/07,2006,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",2108.0,1148.0,1.8362369337979088,math_cs,natsci,math_cs,True,6.303262267141106,False,,104.61538461538463
+2007/08,2007,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",2320.0,1157.0,2.0051858254105444,math_cs,natsci,math_cs,True,6.83076198327641,False,,115.136476426799
+2008/09,2008,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",2492.0,1315.0,1.8950570342205324,math_cs,natsci,math_cs,True,7.518479408658924,False,,123.67245657568238
+2009/10,2009,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",2208.0,1236.0,1.7864077669902914,math_cs,natsci,math_cs,True,7.052510540436948,False,,109.57816377171217
+2010/11,2010,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",2051.0,1249.0,1.6421136909527625,math_cs,natsci,math_cs,True,6.775909346195778,False,,101.78660049627793
+2011/12,2011,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",2180.0,1280.0,1.703125,math_cs,natsci,math_cs,True,7.346251053074979,False,,108.18858560794044
+2012/13,2012,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",2212.0,1355.0,1.632472324723247,math_cs,natsci,math_cs,True,7.994506487404676,False,,109.77667493796525
+2013/14,2013,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",2235.0,1366.0,1.636163982430454,math_cs,natsci,math_cs,True,8.436509134833157,False,,110.91811414392059
+2014/15,2014,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",2453.0,1453.0,1.6882312456985549,math_cs,natsci,math_cs,True,9.413977050312775,False,,121.73697270471465
+2015/16,2015,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",2748.0,1713.0,1.6042031523642732,math_cs,natsci,math_cs,True,9.696541990119972,False,,136.37717121588088
+2016/17,2016,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",3034.0,1795.0,1.6902506963788302,math_cs,natsci,math_cs,True,10.405377597914809,False,,150.57071960297768
+2017/18,2017,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",3438.0,2046.0,1.6803519061583578,math_cs,natsci,math_cs,True,12.164744179463591,False,,170.62034739454094
+2018/19,2018,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",3973.0,2357.0,1.6856173101400085,math_cs,natsci,math_cs,True,13.531094612083647,False,,197.1712158808933
+2019/20,2019,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",4560.0,2789.0,1.634994621728218,math_cs,natsci,math_cs,True,14.419428282317229,False,,226.302729528536
+2020/21,2020,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",5372.0,2935.0,1.830323679727428,math_cs,natsci,math_cs,True,13.211027223766077,False,,266.6004962779156
+2021/22,2021,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",5280.0,2999.0,1.7605868622874292,math_cs,natsci,math_cs,True,14.27142741303349,False,,262.0347394540943
+2022/23,2022,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",5545.0,3114.0,1.7806679511881824,math_cs,natsci,math_cs,True,16.01166584851722,False,,275.1861042183623
+2023/24,2023,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",4940.0,3066.0,1.6135029354207435,math_cs,natsci,math_cs,True,13.536842682158223,False,,245.16129032258064
+2024/25,2024,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Math, statistics & CS",4377.0,2755.0,1.5887477313974592,math_cs,natsci,math_cs,True,11.579671419878833,False,,217.22084367245657
+2005/06,2005,University,עסקים ומדעי הניהול,Business & management,1751.0,755.0,2.319205298013245,business,social,business,True,5.199548639980995,False,,100.0
+2006/07,2006,University,עסקים ומדעי הניהול,Business & management,1843.0,819.0,2.2503052503052503,business,social,business,True,5.510869240199743,False,,105.25414049114792
+2007/08,2007,University,עסקים ומדעי הניהול,Business & management,1641.0,725.0,2.263448275862069,business,social,business,True,4.831586385584736,False,,93.71787549971445
+2008/09,2008,University,עסקים ומדעי הניהול,Business & management,1618.0,772.0,2.0958549222797926,business,social,business,True,4.881580932267311,False,,92.40434037692748
+2009/10,2009,University,עסקים ומדעי הניהול,Business & management,1463.0,786.0,1.861323155216285,business,social,business,True,4.672927047400025,False,,83.55225585379783
+2010/11,2010,University,עסקים ומדעי הניהול,Business & management,1666.0,967.0,1.7228541882109618,business,social,business,True,5.503980970630018,False,,95.14563106796116
+2011/12,2011,University,עסקים ומדעי הניהול,Business & management,1582.0,977.0,1.6192425793244627,business,social,business,True,5.3310867733782645,False,,90.3483723586522
+2012/13,2012,University,עסקים ומדעי הניהול,Business & management,1371.0,857.0,1.5997666277712952,business,social,business,True,4.955003794860675,False,,78.29811536264991
+2013/14,2013,University,עסקים ומדעי הניהול,Business & management,1210.0,818.0,1.4792176039119804,business,social,business,True,4.5674165785897625,False,,69.10336950314107
+2014/15,2014,University,עסקים ומדעי הניהול,Business & management,1143.0,809.0,1.4128553770086527,business,social,business,True,4.386537206892582,False,,65.27698458023985
+2015/16,2015,University,עסקים ומדעי הניהול,Business & management,1411.0,980.0,1.439795918367347,business,social,business,True,4.978828510938603,False,,80.58252427184466
+2016/17,2016,University,עסקים ומדעי הניהול,Business & management,1588.0,1107.0,1.4345076784101174,business,social,business,True,5.446189724946842,False,,90.69103369503141
+2017/18,2017,University,עסקים ומדעי הניהול,Business & management,1750.0,1202.0,1.4559068219633944,business,social,business,True,6.192060009907296,False,,99.94288977727012
+2018/19,2018,University,עסקים ומדעי הניהול,Business & management,1733.0,1173.0,1.4774083546462062,business,social,business,True,5.902186499557251,False,,98.97201599086236
+2019/20,2019,University,עסקים ומדעי הניהול,Business & management,1726.0,1209.0,1.4276261373035566,business,social,business,True,5.4578800910700735,False,,98.57224443175329
+2020/21,2020,University,עסקים ומדעי הניהול,Business & management,2403.0,1627.0,1.4769514443761524,business,social,business,True,5.909549221651132,False,,137.23586521987437
+2021/22,2021,University,עסקים ומדעי הניהול,Business & management,2932.0,1676.0,1.7494033412887828,business,social,business,True,7.924966889207233,False,,167.44717304397489
+2022/23,2022,University,עסקים ומדעי הניהול,Business & management,2887.0,1692.0,1.7062647754137117,business,social,business,True,8.33646155178886,False,,164.87721302113079
+2023/24,2023,University,עסקים ומדעי הניהול,Business & management,3109.0,1739.0,1.7833333333333334,business,social,business,True,8.519442084783384,False,,177.55568246716163
+2024/25,2024,University,עסקים ומדעי הניהול,Business & management,3051.0,1806.0,1.6893687707641196,business,social,business,True,8.071642106934046,False,,174.24328954882924
+2005/06,2005,University,רפואה,Medicine,1565.0,385.0,4.064935064935065,medicine,health,medicine,False,,False,,100.0
+2006/07,2006,University,רפואה,Medicine,1635.0,405.0,4.037037037037037,medicine,health,medicine,False,,False,,104.47284345047922
+2007/08,2007,University,רפואה,Medicine,2110.0,364.0,5.7967032967032965,medicine,health,medicine,False,,False,,134.82428115015975
+2008/09,2008,University,רפואה,Medicine,2278.0,423.0,5.385342789598108,medicine,health,medicine,False,,False,,145.5591054313099
+2009/10,2009,University,רפואה,Medicine,1919.0,490.0,3.916326530612245,medicine,health,medicine,False,,False,,122.61980830670926
+2010/11,2010,University,רפואה,Medicine,2103.0,523.0,4.0210325047801145,medicine,health,medicine,False,,False,,134.37699680511182
+2011/12,2011,University,רפואה,Medicine,1865.0,509.0,3.6640471512770136,medicine,health,medicine,False,,False,,119.16932907348243
+2012/13,2012,University,רפואה,Medicine,1743.0,510.0,3.4176470588235293,medicine,health,medicine,False,,False,,111.37380191693292
+2013/14,2013,University,רפואה,Medicine,1750.0,554.0,3.1588447653429603,medicine,health,medicine,False,,False,,111.82108626198084
+2014/15,2014,University,רפואה,Medicine,1982.0,531.0,3.7325800376647833,medicine,health,medicine,False,,False,,126.64536741214059
+2015/16,2015,University,רפואה,Medicine,2342.0,621.0,3.7713365539452495,medicine,health,medicine,False,,False,,149.6485623003195
+2016/17,2016,University,רפואה,Medicine,2425.0,689.0,3.5195936139332367,medicine,health,medicine,False,,False,,154.95207667731628
+2017/18,2017,University,רפואה,Medicine,2380.0,677.0,3.515509601181684,medicine,health,medicine,False,,False,,152.07667731629394
+2018/19,2018,University,רפואה,Medicine,2519.0,589.0,4.276740237691001,medicine,health,medicine,False,,False,,160.95846645367413
+2019/20,2019,University,רפואה,Medicine,2552.0,589.0,4.33276740237691,medicine,health,medicine,False,,False,,163.06709265175718
+2020/21,2020,University,רפואה,Medicine,2771.0,633.0,4.377567140600316,medicine,health,medicine,False,,False,,177.06070287539936
+2021/22,2021,University,רפואה,Medicine,2708.0,654.0,4.140672782874618,medicine,health,medicine,False,,False,,173.03514376996804
+2022/23,2022,University,רפואה,Medicine,2376.0,648.0,3.6666666666666665,medicine,health,medicine,False,,False,,151.82108626198084
+2023/24,2023,University,רפואה,Medicine,2157.0,835.0,2.763454317897372,medicine,health,medicine,False,,False,,137.82747603833866
+2024/25,2024,University,רפואה,Medicine,2570.0,879.0,2.923777019340159,medicine,health,medicine,False,,False,,164.21725239616615
+2005/06,2005,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,1482.0,829.0,1.787696019300362,languages,humanities,humanities,True,4.400760185295165,True,colleges report no applicants before 2012/13,100.0
+2006/07,2006,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,1473.0,919.0,1.602829162132753,languages,humanities,humanities,True,4.404509164847651,True,colleges report no applicants before 2012/13,99.39271255060729
+2007/08,2007,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,1575.0,871.0,1.8082663605051663,languages,humanities,humanities,True,4.637262984336356,True,colleges report no applicants before 2012/13,106.27530364372471
+2008/09,2008,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,1591.0,904.0,1.7599557522123894,languages,humanities,humanities,True,4.800120681852467,True,colleges report no applicants before 2012/13,107.3549257759784
+2009/10,2009,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,1425.0,849.0,1.6784452296819787,languages,humanities,humanities,True,4.551552318896128,True,colleges report no applicants before 2012/13,96.15384615384616
+2010/11,2010,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,1354.0,804.0,1.6840796019900497,languages,humanities,humanities,True,4.473223429911791,True,colleges report no applicants before 2012/13,91.3630229419703
+2011/12,2011,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,1218.0,743.0,1.639300134589502,languages,humanities,humanities,True,4.104465037910699,True,colleges report no applicants before 2012/13,82.18623481781377
+2012/13,2012,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,1152.0,688.0,1.6744186046511629,languages,humanities,humanities,True,4.163504282771332,False,,77.7327935222672
+2013/14,2013,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,1103.0,683.0,1.6149341142020497,languages,humanities,humanities,True,4.1635210629624035,False,,74.4264507422402
+2014/15,2014,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,1070.0,615.0,1.7398373983739837,languages,humanities,humanities,True,4.106382162182907,False,,72.19973009446694
+2015/16,2015,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,1111.0,650.0,1.709230769230769,languages,humanities,humanities,True,3.920254057868737,False,,74.96626180836708
+2016/17,2016,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,1000.0,579.0,1.7271157167530224,languages,humanities,humanities,True,3.429590506893477,False,,67.47638326585695
+2017/18,2017,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,990.0,577.0,1.7157712305025996,languages,humanities,humanities,True,3.502936805604699,False,,66.80161943319838
+2018/19,2018,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,1058.0,581.0,1.820998278829604,languages,humanities,humanities,True,3.6032967781486276,False,,71.39001349527665
+2019/20,2019,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,1130.0,621.0,1.819645732689211,languages,humanities,humanities,True,3.5732355173286114,False,,76.24831309041835
+2020/21,2020,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,1184.0,691.0,1.7134587554269176,languages,humanities,humanities,True,2.9117379435850776,False,,79.89203778677462
+2021/22,2021,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,900.0,564.0,1.5957446808510638,languages,humanities,humanities,True,2.432629672676163,False,,60.72874493927125
+2022/23,2022,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,789.0,477.0,1.6540880503144657,languages,humanities,humanities,True,2.2783055643787358,False,,53.23886639676113
+2023/24,2023,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,891.0,578.0,1.5449826989619375,languages,humanities,humanities,True,2.441564135587647,False,,60.12145748987854
+2024/25,2024,University,"שפות, ספרויות ולימודים רגיונליים",Languages & regional studies,758.0,479.0,1.582463465553236,languages,humanities,humanities,True,2.005344056721077,False,,51.14709851551957

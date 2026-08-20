@@ -1,0 +1,46 @@
+﻿vocabulary,field_he,field_key_l2,field_key_spec,field_key_l1,field_en_clean
+demand,מדעי הרוח הכלליים,humanities_general,humanities,humanities,General humanities
+demand,"שפות, ספרויות ולימודים רגיונליים",languages,humanities,humanities,Languages & regional studies
+demand,"אמנות, אומנויות ואמנות שימושית",arts,humanities,humanities,Arts
+demand,חינוך והכשרה להוראה,education,education,humanities,Education & teacher training
+demand,מדעי החברה,social,social,social,Social sciences
+demand,עסקים ומדעי הניהול,business,business,social,Business & management
+demand,משפטים,law,law,law,Law
+demand,רפואה,medicine,medicine,health,Medicine
+demand,מקצועות עזר רפואיים,paramedical,paramedical,health,Para-medical
+demand,"מתמטיקה, סטטיסטיקה ומדעי המחשב",math_cs,math_cs,natsci,"Math, statistics & CS"
+demand,המדעים הפיזיקליים,physical,physical,natsci,Physical sciences
+demand,המדעים הביולוגיים,biological,biological,natsci,Biological sciences
+demand,חקלאות,agriculture,agriculture,agriculture,Agriculture
+demand,הנדסה ואדריכלות,engineering,engineering,engineering,Engineering & architecture
+freshmen,מדעי הרוח,humanities,humanities,humanities,Humanities
+freshmen,חינוך והכשרה להוראה,education,education,humanities,Education & teacher training
+freshmen,מדעי החברה,social,social,social,Social sciences
+freshmen,עסקים ומדעי הניהול,business,business,social,Business & management
+freshmen,משפטים,law,law,law,Law
+freshmen,רפואה,medicine,medicine,health,Medicine
+freshmen,מקצועות עזר רפואיים,paramedical,paramedical,health,Para-medical
+freshmen,מתמטיקה סטטיסטיקה ומדעי המחשב,math_cs,math_cs,natsci,"Math, statistics & CS"
+freshmen,המדעים הפיסיקליים,physical,physical,natsci,Physical sciences
+freshmen,המדעים הביולוגיים,biological,biological,natsci,Biological sciences
+freshmen,חקלאות,agriculture,agriculture,agriculture,Agriculture
+freshmen,הנדסה ואדריכלות,engineering,engineering,engineering,Engineering & architecture
+women,מדעי הרוח,humanities,humanities,humanities,Humanities
+women,חינוך,education,education,humanities,Education
+women,מדעי החברה,social,social,social,Social sciences
+women,עסקים ומדעי הניהול,business,business,social,Business & management
+women,משפטים,law,law,law,Law
+women,רפואה,medicine,medicine,health,Medicine
+women,מקצועות עזר רפואיים,paramedical,paramedical,health,Para-medical
+women,"מתמטיקה, סטטיסטיקה ומדעי המחשב",math_cs,math_cs,natsci,"Math, statistics & CS"
+women,המדעים הפיסיקליים,physical,physical,natsci,Physical sciences
+women,המדעים הביולוגיים,biological,biological,natsci,Biological sciences
+women,חקלאות,agriculture,agriculture,agriculture,Agriculture
+women,הנדסה ואדריכלות,engineering,engineering,engineering,Engineering & architecture
+field_trends,מדעי הרוח,humanities_l1,humanities_l1,humanities,Humanities (incl. education & arts)
+field_trends,"מדעי החברה ומנע""ס",social_l1,social_l1,social,"Social sciences, business & management"
+field_trends,משפטים,law_l1,law_l1,law,Law
+field_trends,רפואה וע.רפואה,health_l1,health_l1,health,Medicine & para-medical
+field_trends,מתמטיקה ומדעי הטבע,natsci_l1,natsci_l1,natsci,Mathematics & natural sciences
+field_trends,חקלאות,agriculture_l1,agriculture_l1,agriculture,Agriculture
+field_trends,הנדסה ואדריכלות,engineering_l1,engineering_l1,engineering,Engineering & architecture

@@ -1,0 +1,1074 @@
+﻿year,start_year,institution_type,field_he,field_en,freshmen,field_key,field_group,is_total
+1996/97,1996,Academic College,חקלאות,Agriculture,0,agriculture,agriculture,False
+1996/97,1996,Academic College,המדעים הביולוגיים,Biological sciences,46,biological,natsci,False
+1996/97,1996,Academic College,עסקים ומדעי הניהול,Business & management,1529,business,social,False
+1996/97,1996,Academic College,חינוך והכשרה להוראה,Education & teacher training,0,education,humanities,False
+1996/97,1996,Academic College,הנדסה ואדריכלות,Engineering & architecture,983,engineering,engineering,False
+1996/97,1996,Academic College,מדעי הרוח,Humanities,592,humanities,humanities,False
+1996/97,1996,Academic College,משפטים,Law,683,law,law,False
+1996/97,1996,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",637,math_cs,natsci,False
+1996/97,1996,Academic College,מקצועות עזר רפואיים,Para-medical,76,paramedical,health,False
+1996/97,1996,Academic College,המדעים הפיסיקליים,Physical sciences,15,physical,natsci,False
+1996/97,1996,Academic College,מדעי החברה,Social sciences,1750,social,social,False
+1996/97,1996,All Institutions,חקלאות,Agriculture,252,agriculture,agriculture,True
+1996/97,1996,All Institutions,המדעים הביולוגיים,Biological sciences,871,biological,natsci,True
+1996/97,1996,All Institutions,עסקים ומדעי הניהול,Business & management,2309,business,social,True
+1996/97,1996,All Institutions,חינוך והכשרה להוראה,Education & teacher training,4991,education,humanities,True
+1996/97,1996,All Institutions,הנדסה ואדריכלות,Engineering & architecture,3715,engineering,engineering,True
+1996/97,1996,All Institutions,מדעי הרוח,Humanities,6289,humanities,humanities,True
+1996/97,1996,All Institutions,משפטים,Law,1625,law,law,True
+1996/97,1996,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2730,math_cs,natsci,True
+1996/97,1996,All Institutions,רפואה,Medicine,390,medicine,health,True
+1996/97,1996,All Institutions,מקצועות עזר רפואיים,Para-medical,1197,paramedical,health,True
+1996/97,1996,All Institutions,המדעים הפיסיקליים,Physical sciences,598,physical,natsci,True
+1996/97,1996,All Institutions,מדעי החברה,Social sciences,7623,social,social,True
+1996/97,1996,College of Education,חינוך והכשרה להוראה,Education & teacher training,4000,education,humanities,False
+1996/97,1996,College of Education,מדעי החברה,Social sciences,0,social,social,False
+1996/97,1996,University,חקלאות,Agriculture,252,agriculture,agriculture,False
+1996/97,1996,University,המדעים הביולוגיים,Biological sciences,825,biological,natsci,False
+1996/97,1996,University,עסקים ומדעי הניהול,Business & management,780,business,social,False
+1996/97,1996,University,חינוך והכשרה להוראה,Education & teacher training,991,education,humanities,False
+1996/97,1996,University,הנדסה ואדריכלות,Engineering & architecture,2732,engineering,engineering,False
+1996/97,1996,University,מדעי הרוח,Humanities,5697,humanities,humanities,False
+1996/97,1996,University,משפטים,Law,942,law,law,False
+1996/97,1996,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2093,math_cs,natsci,False
+1996/97,1996,University,רפואה,Medicine,390,medicine,health,False
+1996/97,1996,University,מקצועות עזר רפואיים,Para-medical,1121,paramedical,health,False
+1996/97,1996,University,המדעים הפיסיקליים,Physical sciences,583,physical,natsci,False
+1996/97,1996,University,מדעי החברה,Social sciences,5873,social,social,False
+1997/98,1997,Academic College,חקלאות,Agriculture,23,agriculture,agriculture,False
+1997/98,1997,Academic College,המדעים הביולוגיים,Biological sciences,47,biological,natsci,False
+1997/98,1997,Academic College,עסקים ומדעי הניהול,Business & management,1503,business,social,False
+1997/98,1997,Academic College,חינוך והכשרה להוראה,Education & teacher training,88,education,humanities,False
+1997/98,1997,Academic College,הנדסה ואדריכלות,Engineering & architecture,1685,engineering,engineering,False
+1997/98,1997,Academic College,מדעי הרוח,Humanities,626,humanities,humanities,False
+1997/98,1997,Academic College,משפטים,Law,1088,law,law,False
+1997/98,1997,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",903,math_cs,natsci,False
+1997/98,1997,Academic College,מקצועות עזר רפואיים,Para-medical,155,paramedical,health,False
+1997/98,1997,Academic College,המדעים הפיסיקליים,Physical sciences,6,physical,natsci,False
+1997/98,1997,Academic College,מדעי החברה,Social sciences,2110,social,social,False
+1997/98,1997,All Institutions,חקלאות,Agriculture,297,agriculture,agriculture,True
+1997/98,1997,All Institutions,המדעים הביולוגיים,Biological sciences,1065,biological,natsci,True
+1997/98,1997,All Institutions,עסקים ומדעי הניהול,Business & management,2066,business,social,True
+1997/98,1997,All Institutions,חינוך והכשרה להוראה,Education & teacher training,6141,education,humanities,True
+1997/98,1997,All Institutions,הנדסה ואדריכלות,Engineering & architecture,4698,engineering,engineering,True
+1997/98,1997,All Institutions,מדעי הרוח,Humanities,6608,humanities,humanities,True
+1997/98,1997,All Institutions,משפטים,Law,1873,law,law,True
+1997/98,1997,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",3068,math_cs,natsci,True
+1997/98,1997,All Institutions,רפואה,Medicine,398,medicine,health,True
+1997/98,1997,All Institutions,מקצועות עזר רפואיים,Para-medical,1312,paramedical,health,True
+1997/98,1997,All Institutions,המדעים הפיסיקליים,Physical sciences,771,physical,natsci,True
+1997/98,1997,All Institutions,מדעי החברה,Social sciences,7787,social,social,True
+1997/98,1997,College of Education,חינוך והכשרה להוראה,Education & teacher training,4934,education,humanities,False
+1997/98,1997,College of Education,מדעי החברה,Social sciences,0,social,social,False
+1997/98,1997,University,חקלאות,Agriculture,274,agriculture,agriculture,False
+1997/98,1997,University,המדעים הביולוגיים,Biological sciences,1018,biological,natsci,False
+1997/98,1997,University,עסקים ומדעי הניהול,Business & management,563,business,social,False
+1997/98,1997,University,חינוך והכשרה להוראה,Education & teacher training,1119,education,humanities,False
+1997/98,1997,University,הנדסה ואדריכלות,Engineering & architecture,3013,engineering,engineering,False
+1997/98,1997,University,מדעי הרוח,Humanities,5982,humanities,humanities,False
+1997/98,1997,University,משפטים,Law,785,law,law,False
+1997/98,1997,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2165,math_cs,natsci,False
+1997/98,1997,University,רפואה,Medicine,398,medicine,health,False
+1997/98,1997,University,מקצועות עזר רפואיים,Para-medical,1157,paramedical,health,False
+1997/98,1997,University,המדעים הפיסיקליים,Physical sciences,765,physical,natsci,False
+1997/98,1997,University,מדעי החברה,Social sciences,5677,social,social,False
+1998/99,1998,Academic College,חקלאות,Agriculture,21,agriculture,agriculture,False
+1998/99,1998,Academic College,המדעים הביולוגיים,Biological sciences,62,biological,natsci,False
+1998/99,1998,Academic College,עסקים ומדעי הניהול,Business & management,1495,business,social,False
+1998/99,1998,Academic College,חינוך והכשרה להוראה,Education & teacher training,102,education,humanities,False
+1998/99,1998,Academic College,הנדסה ואדריכלות,Engineering & architecture,2536,engineering,engineering,False
+1998/99,1998,Academic College,מדעי הרוח,Humanities,791,humanities,humanities,False
+1998/99,1998,Academic College,משפטים,Law,1422,law,law,False
+1998/99,1998,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1327,math_cs,natsci,False
+1998/99,1998,Academic College,מקצועות עזר רפואיים,Para-medical,259,paramedical,health,False
+1998/99,1998,Academic College,המדעים הפיסיקליים,Physical sciences,10,physical,natsci,False
+1998/99,1998,Academic College,מדעי החברה,Social sciences,2248,social,social,False
+1998/99,1998,All Institutions,חקלאות,Agriculture,308,agriculture,agriculture,True
+1998/99,1998,All Institutions,המדעים הביולוגיים,Biological sciences,1055,biological,natsci,True
+1998/99,1998,All Institutions,עסקים ומדעי הניהול,Business & management,2043,business,social,True
+1998/99,1998,All Institutions,חינוך והכשרה להוראה,Education & teacher training,6033,education,humanities,True
+1998/99,1998,All Institutions,הנדסה ואדריכלות,Engineering & architecture,5550,engineering,engineering,True
+1998/99,1998,All Institutions,מדעי הרוח,Humanities,6494,humanities,humanities,True
+1998/99,1998,All Institutions,משפטים,Law,2179,law,law,True
+1998/99,1998,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",3387,math_cs,natsci,True
+1998/99,1998,All Institutions,רפואה,Medicine,407,medicine,health,True
+1998/99,1998,All Institutions,מקצועות עזר רפואיים,Para-medical,1715,paramedical,health,True
+1998/99,1998,All Institutions,המדעים הפיסיקליים,Physical sciences,803,physical,natsci,True
+1998/99,1998,All Institutions,מדעי החברה,Social sciences,7697,social,social,True
+1998/99,1998,College of Education,חינוך והכשרה להוראה,Education & teacher training,4795,education,humanities,False
+1998/99,1998,College of Education,מדעי החברה,Social sciences,0,social,social,False
+1998/99,1998,University,חקלאות,Agriculture,287,agriculture,agriculture,False
+1998/99,1998,University,המדעים הביולוגיים,Biological sciences,993,biological,natsci,False
+1998/99,1998,University,עסקים ומדעי הניהול,Business & management,548,business,social,False
+1998/99,1998,University,חינוך והכשרה להוראה,Education & teacher training,1136,education,humanities,False
+1998/99,1998,University,הנדסה ואדריכלות,Engineering & architecture,3014,engineering,engineering,False
+1998/99,1998,University,מדעי הרוח,Humanities,5703,humanities,humanities,False
+1998/99,1998,University,משפטים,Law,757,law,law,False
+1998/99,1998,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2060,math_cs,natsci,False
+1998/99,1998,University,רפואה,Medicine,407,medicine,health,False
+1998/99,1998,University,מקצועות עזר רפואיים,Para-medical,1456,paramedical,health,False
+1998/99,1998,University,המדעים הפיסיקליים,Physical sciences,793,physical,natsci,False
+1998/99,1998,University,מדעי החברה,Social sciences,5449,social,social,False
+1999/00,1999,Academic College,חקלאות,Agriculture,20,agriculture,agriculture,False
+1999/00,1999,Academic College,המדעים הביולוגיים,Biological sciences,68,biological,natsci,False
+1999/00,1999,Academic College,עסקים ומדעי הניהול,Business & management,1446,business,social,False
+1999/00,1999,Academic College,חינוך והכשרה להוראה,Education & teacher training,0,education,humanities,False
+1999/00,1999,Academic College,הנדסה ואדריכלות,Engineering & architecture,3395,engineering,engineering,False
+1999/00,1999,Academic College,מדעי הרוח,Humanities,1002,humanities,humanities,False
+1999/00,1999,Academic College,משפטים,Law,1786,law,law,False
+1999/00,1999,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1309,math_cs,natsci,False
+1999/00,1999,Academic College,מקצועות עזר רפואיים,Para-medical,154,paramedical,health,False
+1999/00,1999,Academic College,המדעים הפיסיקליים,Physical sciences,21,physical,natsci,False
+1999/00,1999,Academic College,מדעי החברה,Social sciences,2672,social,social,False
+1999/00,1999,All Institutions,חקלאות,Agriculture,288,agriculture,agriculture,True
+1999/00,1999,All Institutions,המדעים הביולוגיים,Biological sciences,1320,biological,natsci,True
+1999/00,1999,All Institutions,עסקים ומדעי הניהול,Business & management,2028,business,social,True
+1999/00,1999,All Institutions,חינוך והכשרה להוראה,Education & teacher training,5743,education,humanities,True
+1999/00,1999,All Institutions,הנדסה ואדריכלות,Engineering & architecture,6416,engineering,engineering,True
+1999/00,1999,All Institutions,מדעי הרוח,Humanities,6146,humanities,humanities,True
+1999/00,1999,All Institutions,משפטים,Law,2573,law,law,True
+1999/00,1999,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",3377,math_cs,natsci,True
+1999/00,1999,All Institutions,רפואה,Medicine,411,medicine,health,True
+1999/00,1999,All Institutions,מקצועות עזר רפואיים,Para-medical,1562,paramedical,health,True
+1999/00,1999,All Institutions,המדעים הפיסיקליים,Physical sciences,797,physical,natsci,True
+1999/00,1999,All Institutions,מדעי החברה,Social sciences,7968,social,social,True
+1999/00,1999,College of Education,חינוך והכשרה להוראה,Education & teacher training,4750,education,humanities,False
+1999/00,1999,College of Education,מדעי החברה,Social sciences,0,social,social,False
+1999/00,1999,University,חקלאות,Agriculture,268,agriculture,agriculture,False
+1999/00,1999,University,המדעים הביולוגיים,Biological sciences,1252,biological,natsci,False
+1999/00,1999,University,עסקים ומדעי הניהול,Business & management,582,business,social,False
+1999/00,1999,University,חינוך והכשרה להוראה,Education & teacher training,993,education,humanities,False
+1999/00,1999,University,הנדסה ואדריכלות,Engineering & architecture,3021,engineering,engineering,False
+1999/00,1999,University,מדעי הרוח,Humanities,5144,humanities,humanities,False
+1999/00,1999,University,משפטים,Law,787,law,law,False
+1999/00,1999,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2068,math_cs,natsci,False
+1999/00,1999,University,רפואה,Medicine,411,medicine,health,False
+1999/00,1999,University,מקצועות עזר רפואיים,Para-medical,1408,paramedical,health,False
+1999/00,1999,University,המדעים הפיסיקליים,Physical sciences,776,physical,natsci,False
+1999/00,1999,University,מדעי החברה,Social sciences,5296,social,social,False
+2000/01,2000,Academic College,חקלאות,Agriculture,16,agriculture,agriculture,False
+2000/01,2000,Academic College,המדעים הביולוגיים,Biological sciences,85,biological,natsci,False
+2000/01,2000,Academic College,עסקים ומדעי הניהול,Business & management,2018,business,social,False
+2000/01,2000,Academic College,חינוך והכשרה להוראה,Education & teacher training,0,education,humanities,False
+2000/01,2000,Academic College,הנדסה ואדריכלות,Engineering & architecture,3550,engineering,engineering,False
+2000/01,2000,Academic College,מדעי הרוח,Humanities,1073,humanities,humanities,False
+2000/01,2000,Academic College,משפטים,Law,1817,law,law,False
+2000/01,2000,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1708,math_cs,natsci,False
+2000/01,2000,Academic College,מקצועות עזר רפואיים,Para-medical,149,paramedical,health,False
+2000/01,2000,Academic College,המדעים הפיסיקליים,Physical sciences,13,physical,natsci,False
+2000/01,2000,Academic College,מדעי החברה,Social sciences,2767,social,social,False
+2000/01,2000,All Institutions,חקלאות,Agriculture,278,agriculture,agriculture,True
+2000/01,2000,All Institutions,המדעים הביולוגיים,Biological sciences,1522,biological,natsci,True
+2000/01,2000,All Institutions,עסקים ומדעי הניהול,Business & management,2537,business,social,True
+2000/01,2000,All Institutions,חינוך והכשרה להוראה,Education & teacher training,5520,education,humanities,True
+2000/01,2000,All Institutions,הנדסה ואדריכלות,Engineering & architecture,6808,engineering,engineering,True
+2000/01,2000,All Institutions,מדעי הרוח,Humanities,6188,humanities,humanities,True
+2000/01,2000,All Institutions,משפטים,Law,2587,law,law,True
+2000/01,2000,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",4124,math_cs,natsci,True
+2000/01,2000,All Institutions,רפואה,Medicine,400,medicine,health,True
+2000/01,2000,All Institutions,מקצועות עזר רפואיים,Para-medical,1498,paramedical,health,True
+2000/01,2000,All Institutions,המדעים הפיסיקליים,Physical sciences,828,physical,natsci,True
+2000/01,2000,All Institutions,מדעי החברה,Social sciences,8050,social,social,True
+2000/01,2000,College of Education,חינוך והכשרה להוראה,Education & teacher training,4729,education,humanities,False
+2000/01,2000,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2000/01,2000,University,חקלאות,Agriculture,262,agriculture,agriculture,False
+2000/01,2000,University,המדעים הביולוגיים,Biological sciences,1437,biological,natsci,False
+2000/01,2000,University,עסקים ומדעי הניהול,Business & management,519,business,social,False
+2000/01,2000,University,חינוך והכשרה להוראה,Education & teacher training,791,education,humanities,False
+2000/01,2000,University,הנדסה ואדריכלות,Engineering & architecture,3258,engineering,engineering,False
+2000/01,2000,University,מדעי הרוח,Humanities,5115,humanities,humanities,False
+2000/01,2000,University,משפטים,Law,770,law,law,False
+2000/01,2000,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2416,math_cs,natsci,False
+2000/01,2000,University,רפואה,Medicine,400,medicine,health,False
+2000/01,2000,University,מקצועות עזר רפואיים,Para-medical,1349,paramedical,health,False
+2000/01,2000,University,המדעים הפיסיקליים,Physical sciences,815,physical,natsci,False
+2000/01,2000,University,מדעי החברה,Social sciences,5283,social,social,False
+2001/02,2001,Academic College,חקלאות,Agriculture,14,agriculture,agriculture,False
+2001/02,2001,Academic College,המדעים הביולוגיים,Biological sciences,211,biological,natsci,False
+2001/02,2001,Academic College,עסקים ומדעי הניהול,Business & management,3101,business,social,False
+2001/02,2001,Academic College,חינוך והכשרה להוראה,Education & teacher training,19,education,humanities,False
+2001/02,2001,Academic College,הנדסה ואדריכלות,Engineering & architecture,4125,engineering,engineering,False
+2001/02,2001,Academic College,מדעי הרוח,Humanities,1085,humanities,humanities,False
+2001/02,2001,Academic College,משפטים,Law,2225,law,law,False
+2001/02,2001,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1326,math_cs,natsci,False
+2001/02,2001,Academic College,מקצועות עזר רפואיים,Para-medical,220,paramedical,health,False
+2001/02,2001,Academic College,המדעים הפיסיקליים,Physical sciences,26,physical,natsci,False
+2001/02,2001,Academic College,מדעי החברה,Social sciences,3179,social,social,False
+2001/02,2001,All Institutions,חקלאות,Agriculture,279,agriculture,agriculture,True
+2001/02,2001,All Institutions,המדעים הביולוגיים,Biological sciences,1714,biological,natsci,True
+2001/02,2001,All Institutions,עסקים ומדעי הניהול,Business & management,3725,business,social,True
+2001/02,2001,All Institutions,חינוך והכשרה להוראה,Education & teacher training,5391,education,humanities,True
+2001/02,2001,All Institutions,הנדסה ואדריכלות,Engineering & architecture,7637,engineering,engineering,True
+2001/02,2001,All Institutions,מדעי הרוח,Humanities,6578,humanities,humanities,True
+2001/02,2001,All Institutions,משפטים,Law,3090,law,law,True
+2001/02,2001,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",3474,math_cs,natsci,True
+2001/02,2001,All Institutions,רפואה,Medicine,452,medicine,health,True
+2001/02,2001,All Institutions,מקצועות עזר רפואיים,Para-medical,1657,paramedical,health,True
+2001/02,2001,All Institutions,המדעים הפיסיקליים,Physical sciences,1037,physical,natsci,True
+2001/02,2001,All Institutions,מדעי החברה,Social sciences,8611,social,social,True
+2001/02,2001,College of Education,חינוך והכשרה להוראה,Education & teacher training,4595,education,humanities,False
+2001/02,2001,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2001/02,2001,University,חקלאות,Agriculture,265,agriculture,agriculture,False
+2001/02,2001,University,המדעים הביולוגיים,Biological sciences,1503,biological,natsci,False
+2001/02,2001,University,עסקים ומדעי הניהול,Business & management,624,business,social,False
+2001/02,2001,University,חינוך והכשרה להוראה,Education & teacher training,777,education,humanities,False
+2001/02,2001,University,הנדסה ואדריכלות,Engineering & architecture,3512,engineering,engineering,False
+2001/02,2001,University,מדעי הרוח,Humanities,5493,humanities,humanities,False
+2001/02,2001,University,משפטים,Law,865,law,law,False
+2001/02,2001,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2148,math_cs,natsci,False
+2001/02,2001,University,רפואה,Medicine,452,medicine,health,False
+2001/02,2001,University,מקצועות עזר רפואיים,Para-medical,1437,paramedical,health,False
+2001/02,2001,University,המדעים הפיסיקליים,Physical sciences,1011,physical,natsci,False
+2001/02,2001,University,מדעי החברה,Social sciences,5432,social,social,False
+2002/03,2002,Academic College,חקלאות,Agriculture,20,agriculture,agriculture,False
+2002/03,2002,Academic College,המדעים הביולוגיים,Biological sciences,209,biological,natsci,False
+2002/03,2002,Academic College,עסקים ומדעי הניהול,Business & management,3341,business,social,False
+2002/03,2002,Academic College,חינוך והכשרה להוראה,Education & teacher training,19,education,humanities,False
+2002/03,2002,Academic College,הנדסה ואדריכלות,Engineering & architecture,3925,engineering,engineering,False
+2002/03,2002,Academic College,מדעי הרוח,Humanities,1255,humanities,humanities,False
+2002/03,2002,Academic College,משפטים,Law,2600,law,law,False
+2002/03,2002,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1001,math_cs,natsci,False
+2002/03,2002,Academic College,מקצועות עזר רפואיים,Para-medical,285,paramedical,health,False
+2002/03,2002,Academic College,המדעים הפיסיקליים,Physical sciences,46,physical,natsci,False
+2002/03,2002,Academic College,מדעי החברה,Social sciences,3710,social,social,False
+2002/03,2002,All Institutions,חקלאות,Agriculture,334,agriculture,agriculture,True
+2002/03,2002,All Institutions,המדעים הביולוגיים,Biological sciences,1584,biological,natsci,True
+2002/03,2002,All Institutions,עסקים ומדעי הניהול,Business & management,4094,business,social,True
+2002/03,2002,All Institutions,חינוך והכשרה להוראה,Education & teacher training,5520,education,humanities,True
+2002/03,2002,All Institutions,הנדסה ואדריכלות,Engineering & architecture,7140,engineering,engineering,True
+2002/03,2002,All Institutions,מדעי הרוח,Humanities,7391,humanities,humanities,True
+2002/03,2002,All Institutions,משפטים,Law,3298,law,law,True
+2002/03,2002,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2735,math_cs,natsci,True
+2002/03,2002,All Institutions,רפואה,Medicine,441,medicine,health,True
+2002/03,2002,All Institutions,מקצועות עזר רפואיים,Para-medical,1927,paramedical,health,True
+2002/03,2002,All Institutions,המדעים הפיסיקליים,Physical sciences,1135,physical,natsci,True
+2002/03,2002,All Institutions,מדעי החברה,Social sciences,10059,social,social,True
+2002/03,2002,College of Education,חינוך והכשרה להוראה,Education & teacher training,4693,education,humanities,False
+2002/03,2002,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2002/03,2002,University,חקלאות,Agriculture,314,agriculture,agriculture,False
+2002/03,2002,University,המדעים הביולוגיים,Biological sciences,1375,biological,natsci,False
+2002/03,2002,University,עסקים ומדעי הניהול,Business & management,753,business,social,False
+2002/03,2002,University,חינוך והכשרה להוראה,Education & teacher training,808,education,humanities,False
+2002/03,2002,University,הנדסה ואדריכלות,Engineering & architecture,3215,engineering,engineering,False
+2002/03,2002,University,מדעי הרוח,Humanities,6136,humanities,humanities,False
+2002/03,2002,University,משפטים,Law,698,law,law,False
+2002/03,2002,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1734,math_cs,natsci,False
+2002/03,2002,University,רפואה,Medicine,441,medicine,health,False
+2002/03,2002,University,מקצועות עזר רפואיים,Para-medical,1642,paramedical,health,False
+2002/03,2002,University,המדעים הפיסיקליים,Physical sciences,1089,physical,natsci,False
+2002/03,2002,University,מדעי החברה,Social sciences,6349,social,social,False
+2003/04,2003,Academic College,חקלאות,Agriculture,23,agriculture,agriculture,False
+2003/04,2003,Academic College,המדעים הביולוגיים,Biological sciences,362,biological,natsci,False
+2003/04,2003,Academic College,עסקים ומדעי הניהול,Business & management,4089,business,social,False
+2003/04,2003,Academic College,חינוך והכשרה להוראה,Education & teacher training,17,education,humanities,False
+2003/04,2003,Academic College,הנדסה ואדריכלות,Engineering & architecture,3843,engineering,engineering,False
+2003/04,2003,Academic College,מדעי הרוח,Humanities,1458,humanities,humanities,False
+2003/04,2003,Academic College,משפטים,Law,3212,law,law,False
+2003/04,2003,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",717,math_cs,natsci,False
+2003/04,2003,Academic College,מקצועות עזר רפואיים,Para-medical,256,paramedical,health,False
+2003/04,2003,Academic College,המדעים הפיסיקליים,Physical sciences,0,physical,natsci,False
+2003/04,2003,Academic College,מדעי החברה,Social sciences,4193,social,social,False
+2003/04,2003,All Institutions,חקלאות,Agriculture,387,agriculture,agriculture,True
+2003/04,2003,All Institutions,המדעים הביולוגיים,Biological sciences,1710,biological,natsci,True
+2003/04,2003,All Institutions,עסקים ומדעי הניהול,Business & management,5056,business,social,True
+2003/04,2003,All Institutions,חינוך והכשרה להוראה,Education & teacher training,5901,education,humanities,True
+2003/04,2003,All Institutions,הנדסה ואדריכלות,Engineering & architecture,6999,engineering,engineering,True
+2003/04,2003,All Institutions,מדעי הרוח,Humanities,7150,humanities,humanities,True
+2003/04,2003,All Institutions,משפטים,Law,3944,law,law,True
+2003/04,2003,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2312,math_cs,natsci,True
+2003/04,2003,All Institutions,רפואה,Medicine,452,medicine,health,True
+2003/04,2003,All Institutions,מקצועות עזר רפואיים,Para-medical,1961,paramedical,health,True
+2003/04,2003,All Institutions,המדעים הפיסיקליים,Physical sciences,1213,physical,natsci,True
+2003/04,2003,All Institutions,מדעי החברה,Social sciences,10859,social,social,True
+2003/04,2003,College of Education,חינוך והכשרה להוראה,Education & teacher training,5038,education,humanities,False
+2003/04,2003,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2003/04,2003,University,חקלאות,Agriculture,364,agriculture,agriculture,False
+2003/04,2003,University,המדעים הביולוגיים,Biological sciences,1348,biological,natsci,False
+2003/04,2003,University,עסקים ומדעי הניהול,Business & management,967,business,social,False
+2003/04,2003,University,חינוך והכשרה להוראה,Education & teacher training,846,education,humanities,False
+2003/04,2003,University,הנדסה ואדריכלות,Engineering & architecture,3156,engineering,engineering,False
+2003/04,2003,University,מדעי הרוח,Humanities,5692,humanities,humanities,False
+2003/04,2003,University,משפטים,Law,732,law,law,False
+2003/04,2003,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1595,math_cs,natsci,False
+2003/04,2003,University,רפואה,Medicine,452,medicine,health,False
+2003/04,2003,University,מקצועות עזר רפואיים,Para-medical,1705,paramedical,health,False
+2003/04,2003,University,המדעים הפיסיקליים,Physical sciences,1213,physical,natsci,False
+2003/04,2003,University,מדעי החברה,Social sciences,6666,social,social,False
+2004/05,2004,Academic College,חקלאות,Agriculture,15,agriculture,agriculture,False
+2004/05,2004,Academic College,המדעים הביולוגיים,Biological sciences,396,biological,natsci,False
+2004/05,2004,Academic College,עסקים ומדעי הניהול,Business & management,4170,business,social,False
+2004/05,2004,Academic College,חינוך והכשרה להוראה,Education & teacher training,42,education,humanities,False
+2004/05,2004,Academic College,הנדסה ואדריכלות,Engineering & architecture,4042,engineering,engineering,False
+2004/05,2004,Academic College,מדעי הרוח,Humanities,1719,humanities,humanities,False
+2004/05,2004,Academic College,משפטים,Law,3617,law,law,False
+2004/05,2004,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",712,math_cs,natsci,False
+2004/05,2004,Academic College,מקצועות עזר רפואיים,Para-medical,273,paramedical,health,False
+2004/05,2004,Academic College,המדעים הפיסיקליים,Physical sciences,14,physical,natsci,False
+2004/05,2004,Academic College,מדעי החברה,Social sciences,4242,social,social,False
+2004/05,2004,All Institutions,חקלאות,Agriculture,335,agriculture,agriculture,True
+2004/05,2004,All Institutions,המדעים הביולוגיים,Biological sciences,1742,biological,natsci,True
+2004/05,2004,All Institutions,עסקים ומדעי הניהול,Business & management,5144,business,social,True
+2004/05,2004,All Institutions,חינוך והכשרה להוראה,Education & teacher training,5151,education,humanities,True
+2004/05,2004,All Institutions,הנדסה ואדריכלות,Engineering & architecture,7214,engineering,engineering,True
+2004/05,2004,All Institutions,מדעי הרוח,Humanities,6795,humanities,humanities,True
+2004/05,2004,All Institutions,משפטים,Law,4351,law,law,True
+2004/05,2004,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2130,math_cs,natsci,True
+2004/05,2004,All Institutions,רפואה,Medicine,414,medicine,health,True
+2004/05,2004,All Institutions,מקצועות עזר רפואיים,Para-medical,1978,paramedical,health,True
+2004/05,2004,All Institutions,המדעים הפיסיקליים,Physical sciences,989,physical,natsci,True
+2004/05,2004,All Institutions,מדעי החברה,Social sciences,10288,social,social,True
+2004/05,2004,College of Education,חינוך והכשרה להוראה,Education & teacher training,4447,education,humanities,False
+2004/05,2004,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2004/05,2004,University,חקלאות,Agriculture,320,agriculture,agriculture,False
+2004/05,2004,University,המדעים הביולוגיים,Biological sciences,1346,biological,natsci,False
+2004/05,2004,University,עסקים ומדעי הניהול,Business & management,974,business,social,False
+2004/05,2004,University,חינוך והכשרה להוראה,Education & teacher training,662,education,humanities,False
+2004/05,2004,University,הנדסה ואדריכלות,Engineering & architecture,3172,engineering,engineering,False
+2004/05,2004,University,מדעי הרוח,Humanities,5076,humanities,humanities,False
+2004/05,2004,University,משפטים,Law,734,law,law,False
+2004/05,2004,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1418,math_cs,natsci,False
+2004/05,2004,University,רפואה,Medicine,414,medicine,health,False
+2004/05,2004,University,מקצועות עזר רפואיים,Para-medical,1705,paramedical,health,False
+2004/05,2004,University,המדעים הפיסיקליים,Physical sciences,975,physical,natsci,False
+2004/05,2004,University,מדעי החברה,Social sciences,6046,social,social,False
+2005/06,2005,Academic College,חקלאות,Agriculture,0,agriculture,agriculture,False
+2005/06,2005,Academic College,המדעים הביולוגיים,Biological sciences,383,biological,natsci,False
+2005/06,2005,Academic College,עסקים ומדעי הניהול,Business & management,4467,business,social,False
+2005/06,2005,Academic College,חינוך והכשרה להוראה,Education & teacher training,173,education,humanities,False
+2005/06,2005,Academic College,הנדסה ואדריכלות,Engineering & architecture,4169,engineering,engineering,False
+2005/06,2005,Academic College,מדעי הרוח,Humanities,1635,humanities,humanities,False
+2005/06,2005,Academic College,משפטים,Law,3459,law,law,False
+2005/06,2005,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",820,math_cs,natsci,False
+2005/06,2005,Academic College,מקצועות עזר רפואיים,Para-medical,329,paramedical,health,False
+2005/06,2005,Academic College,המדעים הפיסיקליים,Physical sciences,16,physical,natsci,False
+2005/06,2005,Academic College,מדעי החברה,Social sciences,4912,social,social,False
+2005/06,2005,All Institutions,חקלאות,Agriculture,305,agriculture,agriculture,True
+2005/06,2005,All Institutions,המדעים הביולוגיים,Biological sciences,1802,biological,natsci,True
+2005/06,2005,All Institutions,עסקים ומדעי הניהול,Business & management,5310,business,social,True
+2005/06,2005,All Institutions,חינוך והכשרה להוראה,Education & teacher training,5127,education,humanities,True
+2005/06,2005,All Institutions,הנדסה ואדריכלות,Engineering & architecture,7234,engineering,engineering,True
+2005/06,2005,All Institutions,מדעי הרוח,Humanities,6479,humanities,humanities,True
+2005/06,2005,All Institutions,משפטים,Law,4116,law,law,True
+2005/06,2005,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2278,math_cs,natsci,True
+2005/06,2005,All Institutions,רפואה,Medicine,428,medicine,health,True
+2005/06,2005,All Institutions,מקצועות עזר רפואיים,Para-medical,2313,paramedical,health,True
+2005/06,2005,All Institutions,המדעים הפיסיקליים,Physical sciences,997,physical,natsci,True
+2005/06,2005,All Institutions,מדעי החברה,Social sciences,11086,social,social,True
+2005/06,2005,College of Education,חינוך והכשרה להוראה,Education & teacher training,4419,education,humanities,False
+2005/06,2005,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2005/06,2005,University,חקלאות,Agriculture,305,agriculture,agriculture,False
+2005/06,2005,University,המדעים הביולוגיים,Biological sciences,1419,biological,natsci,False
+2005/06,2005,University,עסקים ומדעי הניהול,Business & management,843,business,social,False
+2005/06,2005,University,חינוך והכשרה להוראה,Education & teacher training,535,education,humanities,False
+2005/06,2005,University,הנדסה ואדריכלות,Engineering & architecture,3065,engineering,engineering,False
+2005/06,2005,University,מדעי הרוח,Humanities,4844,humanities,humanities,False
+2005/06,2005,University,משפטים,Law,657,law,law,False
+2005/06,2005,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1458,math_cs,natsci,False
+2005/06,2005,University,רפואה,Medicine,428,medicine,health,False
+2005/06,2005,University,מקצועות עזר רפואיים,Para-medical,1984,paramedical,health,False
+2005/06,2005,University,המדעים הפיסיקליים,Physical sciences,981,physical,natsci,False
+2005/06,2005,University,מדעי החברה,Social sciences,6174,social,social,False
+2006/07,2006,Academic College,חקלאות,Agriculture,0,agriculture,agriculture,False
+2006/07,2006,Academic College,המדעים הביולוגיים,Biological sciences,409,biological,natsci,False
+2006/07,2006,Academic College,עסקים ומדעי הניהול,Business & management,4100,business,social,False
+2006/07,2006,Academic College,חינוך והכשרה להוראה,Education & teacher training,119,education,humanities,False
+2006/07,2006,Academic College,הנדסה ואדריכלות,Engineering & architecture,4424,engineering,engineering,False
+2006/07,2006,Academic College,מדעי הרוח,Humanities,1712,humanities,humanities,False
+2006/07,2006,Academic College,משפטים,Law,3501,law,law,False
+2006/07,2006,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",880,math_cs,natsci,False
+2006/07,2006,Academic College,מקצועות עזר רפואיים,Para-medical,452,paramedical,health,False
+2006/07,2006,Academic College,המדעים הפיסיקליים,Physical sciences,25,physical,natsci,False
+2006/07,2006,Academic College,מדעי החברה,Social sciences,5777,social,social,False
+2006/07,2006,All Institutions,חקלאות,Agriculture,288,agriculture,agriculture,True
+2006/07,2006,All Institutions,המדעים הביולוגיים,Biological sciences,1893,biological,natsci,True
+2006/07,2006,All Institutions,עסקים ומדעי הניהול,Business & management,4935,business,social,True
+2006/07,2006,All Institutions,חינוך והכשרה להוראה,Education & teacher training,5381,education,humanities,True
+2006/07,2006,All Institutions,הנדסה ואדריכלות,Engineering & architecture,7918,engineering,engineering,True
+2006/07,2006,All Institutions,מדעי הרוח,Humanities,6863,humanities,humanities,True
+2006/07,2006,All Institutions,משפטים,Law,4285,law,law,True
+2006/07,2006,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2576,math_cs,natsci,True
+2006/07,2006,All Institutions,רפואה,Medicine,440,medicine,health,True
+2006/07,2006,All Institutions,מקצועות עזר רפואיים,Para-medical,2388,paramedical,health,True
+2006/07,2006,All Institutions,המדעים הפיסיקליים,Physical sciences,942,physical,natsci,True
+2006/07,2006,All Institutions,מדעי החברה,Social sciences,12538,social,social,True
+2006/07,2006,College of Education,חינוך והכשרה להוראה,Education & teacher training,4754,education,humanities,False
+2006/07,2006,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2006/07,2006,University,חקלאות,Agriculture,288,agriculture,agriculture,False
+2006/07,2006,University,המדעים הביולוגיים,Biological sciences,1484,biological,natsci,False
+2006/07,2006,University,עסקים ומדעי הניהול,Business & management,835,business,social,False
+2006/07,2006,University,חינוך והכשרה להוראה,Education & teacher training,508,education,humanities,False
+2006/07,2006,University,הנדסה ואדריכלות,Engineering & architecture,3494,engineering,engineering,False
+2006/07,2006,University,מדעי הרוח,Humanities,5151,humanities,humanities,False
+2006/07,2006,University,משפטים,Law,784,law,law,False
+2006/07,2006,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1696,math_cs,natsci,False
+2006/07,2006,University,רפואה,Medicine,440,medicine,health,False
+2006/07,2006,University,מקצועות עזר רפואיים,Para-medical,1936,paramedical,health,False
+2006/07,2006,University,המדעים הפיסיקליים,Physical sciences,917,physical,natsci,False
+2006/07,2006,University,מדעי החברה,Social sciences,6761,social,social,False
+2007/08,2007,Academic College,חקלאות,Agriculture,46,agriculture,agriculture,False
+2007/08,2007,Academic College,המדעים הביולוגיים,Biological sciences,381,biological,natsci,False
+2007/08,2007,Academic College,עסקים ומדעי הניהול,Business & management,4928,business,social,False
+2007/08,2007,Academic College,חינוך והכשרה להוראה,Education & teacher training,154,education,humanities,False
+2007/08,2007,Academic College,הנדסה ואדריכלות,Engineering & architecture,5345,engineering,engineering,False
+2007/08,2007,Academic College,מדעי הרוח,Humanities,1964,humanities,humanities,False
+2007/08,2007,Academic College,משפטים,Law,3597,law,law,False
+2007/08,2007,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1125,math_cs,natsci,False
+2007/08,2007,Academic College,מקצועות עזר רפואיים,Para-medical,590,paramedical,health,False
+2007/08,2007,Academic College,המדעים הפיסיקליים,Physical sciences,20,physical,natsci,False
+2007/08,2007,Academic College,מדעי החברה,Social sciences,6463,social,social,False
+2007/08,2007,All Institutions,חקלאות,Agriculture,336,agriculture,agriculture,True
+2007/08,2007,All Institutions,המדעים הביולוגיים,Biological sciences,1614,biological,natsci,True
+2007/08,2007,All Institutions,עסקים ומדעי הניהול,Business & management,5702,business,social,True
+2007/08,2007,All Institutions,חינוך והכשרה להוראה,Education & teacher training,5950,education,humanities,True
+2007/08,2007,All Institutions,הנדסה ואדריכלות,Engineering & architecture,8965,engineering,engineering,True
+2007/08,2007,All Institutions,מדעי הרוח,Humanities,6780,humanities,humanities,True
+2007/08,2007,All Institutions,משפטים,Law,4329,law,law,True
+2007/08,2007,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2786,math_cs,natsci,True
+2007/08,2007,All Institutions,רפואה,Medicine,425,medicine,health,True
+2007/08,2007,All Institutions,מקצועות עזר רפואיים,Para-medical,2390,paramedical,health,True
+2007/08,2007,All Institutions,המדעים הפיסיקליים,Physical sciences,918,physical,natsci,True
+2007/08,2007,All Institutions,מדעי החברה,Social sciences,13201,social,social,True
+2007/08,2007,College of Education,חינוך והכשרה להוראה,Education & teacher training,5327,education,humanities,False
+2007/08,2007,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2007/08,2007,University,חקלאות,Agriculture,290,agriculture,agriculture,False
+2007/08,2007,University,המדעים הביולוגיים,Biological sciences,1233,biological,natsci,False
+2007/08,2007,University,עסקים ומדעי הניהול,Business & management,774,business,social,False
+2007/08,2007,University,חינוך והכשרה להוראה,Education & teacher training,469,education,humanities,False
+2007/08,2007,University,הנדסה ואדריכלות,Engineering & architecture,3620,engineering,engineering,False
+2007/08,2007,University,מדעי הרוח,Humanities,4816,humanities,humanities,False
+2007/08,2007,University,משפטים,Law,732,law,law,False
+2007/08,2007,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1661,math_cs,natsci,False
+2007/08,2007,University,רפואה,Medicine,425,medicine,health,False
+2007/08,2007,University,מקצועות עזר רפואיים,Para-medical,1800,paramedical,health,False
+2007/08,2007,University,המדעים הפיסיקליים,Physical sciences,898,physical,natsci,False
+2007/08,2007,University,מדעי החברה,Social sciences,6738,social,social,False
+2008/09,2008,Academic College,חקלאות,Agriculture,75,agriculture,agriculture,False
+2008/09,2008,Academic College,המדעים הביולוגיים,Biological sciences,381,biological,natsci,False
+2008/09,2008,Academic College,עסקים ומדעי הניהול,Business & management,5249,business,social,False
+2008/09,2008,Academic College,חינוך והכשרה להוראה,Education & teacher training,239,education,humanities,False
+2008/09,2008,Academic College,הנדסה ואדריכלות,Engineering & architecture,5315,engineering,engineering,False
+2008/09,2008,Academic College,מדעי הרוח,Humanities,2003,humanities,humanities,False
+2008/09,2008,Academic College,משפטים,Law,3565,law,law,False
+2008/09,2008,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1298,math_cs,natsci,False
+2008/09,2008,Academic College,מקצועות עזר רפואיים,Para-medical,691,paramedical,health,False
+2008/09,2008,Academic College,המדעים הפיסיקליים,Physical sciences,11,physical,natsci,False
+2008/09,2008,Academic College,מדעי החברה,Social sciences,6645,social,social,False
+2008/09,2008,All Institutions,חקלאות,Agriculture,399,agriculture,agriculture,True
+2008/09,2008,All Institutions,המדעים הביולוגיים,Biological sciences,1665,biological,natsci,True
+2008/09,2008,All Institutions,עסקים ומדעי הניהול,Business & management,6053,business,social,True
+2008/09,2008,All Institutions,חינוך והכשרה להוראה,Education & teacher training,5248,education,humanities,True
+2008/09,2008,All Institutions,הנדסה ואדריכלות,Engineering & architecture,9229,engineering,engineering,True
+2008/09,2008,All Institutions,מדעי הרוח,Humanities,6314,humanities,humanities,True
+2008/09,2008,All Institutions,משפטים,Law,4342,law,law,True
+2008/09,2008,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",3129,math_cs,natsci,True
+2008/09,2008,All Institutions,רפואה,Medicine,424,medicine,health,True
+2008/09,2008,All Institutions,מקצועות עזר רפואיים,Para-medical,2413,paramedical,health,True
+2008/09,2008,All Institutions,המדעים הפיסיקליים,Physical sciences,775,physical,natsci,True
+2008/09,2008,All Institutions,מדעי החברה,Social sciences,13709,social,social,True
+2008/09,2008,College of Education,חינוך והכשרה להוראה,Education & teacher training,4565,education,humanities,False
+2008/09,2008,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2008/09,2008,University,חקלאות,Agriculture,324,agriculture,agriculture,False
+2008/09,2008,University,המדעים הביולוגיים,Biological sciences,1284,biological,natsci,False
+2008/09,2008,University,עסקים ומדעי הניהול,Business & management,804,business,social,False
+2008/09,2008,University,חינוך והכשרה להוראה,Education & teacher training,444,education,humanities,False
+2008/09,2008,University,הנדסה ואדריכלות,Engineering & architecture,3914,engineering,engineering,False
+2008/09,2008,University,מדעי הרוח,Humanities,4311,humanities,humanities,False
+2008/09,2008,University,משפטים,Law,777,law,law,False
+2008/09,2008,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1831,math_cs,natsci,False
+2008/09,2008,University,רפואה,Medicine,424,medicine,health,False
+2008/09,2008,University,מקצועות עזר רפואיים,Para-medical,1722,paramedical,health,False
+2008/09,2008,University,המדעים הפיסיקליים,Physical sciences,764,physical,natsci,False
+2008/09,2008,University,מדעי החברה,Social sciences,7064,social,social,False
+2009/10,2009,Academic College,חקלאות,Agriculture,65,agriculture,agriculture,False
+2009/10,2009,Academic College,המדעים הביולוגיים,Biological sciences,415,biological,natsci,False
+2009/10,2009,Academic College,עסקים ומדעי הניהול,Business & management,5897,business,social,False
+2009/10,2009,Academic College,חינוך והכשרה להוראה,Education & teacher training,235,education,humanities,False
+2009/10,2009,Academic College,הנדסה ואדריכלות,Engineering & architecture,5509,engineering,engineering,False
+2009/10,2009,Academic College,מדעי הרוח,Humanities,1893,humanities,humanities,False
+2009/10,2009,Academic College,משפטים,Law,3837,law,law,False
+2009/10,2009,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1225,math_cs,natsci,False
+2009/10,2009,Academic College,מקצועות עזר רפואיים,Para-medical,738,paramedical,health,False
+2009/10,2009,Academic College,המדעים הפיסיקליים,Physical sciences,11,physical,natsci,False
+2009/10,2009,Academic College,מדעי החברה,Social sciences,6559,social,social,False
+2009/10,2009,All Institutions,חקלאות,Agriculture,337,agriculture,agriculture,True
+2009/10,2009,All Institutions,המדעים הביולוגיים,Biological sciences,1709,biological,natsci,True
+2009/10,2009,All Institutions,עסקים ומדעי הניהול,Business & management,6682,business,social,True
+2009/10,2009,All Institutions,חינוך והכשרה להוראה,Education & teacher training,5762,education,humanities,True
+2009/10,2009,All Institutions,הנדסה ואדריכלות,Engineering & architecture,9265,engineering,engineering,True
+2009/10,2009,All Institutions,מדעי הרוח,Humanities,6074,humanities,humanities,True
+2009/10,2009,All Institutions,משפטים,Law,4551,law,law,True
+2009/10,2009,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2901,math_cs,natsci,True
+2009/10,2009,All Institutions,רפואה,Medicine,542,medicine,health,True
+2009/10,2009,All Institutions,מקצועות עזר רפואיים,Para-medical,2508,paramedical,health,True
+2009/10,2009,All Institutions,המדעים הפיסיקליים,Physical sciences,830,physical,natsci,True
+2009/10,2009,All Institutions,מדעי החברה,Social sciences,13429,social,social,True
+2009/10,2009,College of Education,חינוך והכשרה להוראה,Education & teacher training,5084,education,humanities,False
+2009/10,2009,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2009/10,2009,University,חקלאות,Agriculture,272,agriculture,agriculture,False
+2009/10,2009,University,המדעים הביולוגיים,Biological sciences,1294,biological,natsci,False
+2009/10,2009,University,עסקים ומדעי הניהול,Business & management,785,business,social,False
+2009/10,2009,University,חינוך והכשרה להוראה,Education & teacher training,443,education,humanities,False
+2009/10,2009,University,הנדסה ואדריכלות,Engineering & architecture,3756,engineering,engineering,False
+2009/10,2009,University,מדעי הרוח,Humanities,4181,humanities,humanities,False
+2009/10,2009,University,משפטים,Law,714,law,law,False
+2009/10,2009,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1676,math_cs,natsci,False
+2009/10,2009,University,רפואה,Medicine,542,medicine,health,False
+2009/10,2009,University,מקצועות עזר רפואיים,Para-medical,1770,paramedical,health,False
+2009/10,2009,University,המדעים הפיסיקליים,Physical sciences,819,physical,natsci,False
+2009/10,2009,University,מדעי החברה,Social sciences,6870,social,social,False
+2010/11,2010,Academic College,חקלאות,Agriculture,47,agriculture,agriculture,False
+2010/11,2010,Academic College,המדעים הביולוגיים,Biological sciences,420,biological,natsci,False
+2010/11,2010,Academic College,עסקים ומדעי הניהול,Business & management,6080,business,social,False
+2010/11,2010,Academic College,חינוך והכשרה להוראה,Education & teacher training,299,education,humanities,False
+2010/11,2010,Academic College,הנדסה ואדריכלות,Engineering & architecture,4963,engineering,engineering,False
+2010/11,2010,Academic College,מדעי הרוח,Humanities,1889,humanities,humanities,False
+2010/11,2010,Academic College,משפטים,Law,3825,law,law,False
+2010/11,2010,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1270,math_cs,natsci,False
+2010/11,2010,Academic College,מקצועות עזר רפואיים,Para-medical,878,paramedical,health,False
+2010/11,2010,Academic College,המדעים הפיסיקליים,Physical sciences,26,physical,natsci,False
+2010/11,2010,Academic College,מדעי החברה,Social sciences,6949,social,social,False
+2010/11,2010,All Institutions,חקלאות,Agriculture,357,agriculture,agriculture,True
+2010/11,2010,All Institutions,המדעים הביולוגיים,Biological sciences,1766,biological,natsci,True
+2010/11,2010,All Institutions,עסקים ומדעי הניהול,Business & management,7048,business,social,True
+2010/11,2010,All Institutions,חינוך והכשרה להוראה,Education & teacher training,6145,education,humanities,True
+2010/11,2010,All Institutions,הנדסה ואדריכלות,Engineering & architecture,8547,engineering,engineering,True
+2010/11,2010,All Institutions,מדעי הרוח,Humanities,6061,humanities,humanities,True
+2010/11,2010,All Institutions,משפטים,Law,4585,law,law,True
+2010/11,2010,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2950,math_cs,natsci,True
+2010/11,2010,All Institutions,רפואה,Medicine,556,medicine,health,True
+2010/11,2010,All Institutions,מקצועות עזר רפואיים,Para-medical,2621,paramedical,health,True
+2010/11,2010,All Institutions,המדעים הפיסיקליים,Physical sciences,841,physical,natsci,True
+2010/11,2010,All Institutions,מדעי החברה,Social sciences,13566,social,social,True
+2010/11,2010,College of Education,חינוך והכשרה להוראה,Education & teacher training,5337,education,humanities,False
+2010/11,2010,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2010/11,2010,University,חקלאות,Agriculture,310,agriculture,agriculture,False
+2010/11,2010,University,המדעים הביולוגיים,Biological sciences,1346,biological,natsci,False
+2010/11,2010,University,עסקים ומדעי הניהול,Business & management,968,business,social,False
+2010/11,2010,University,חינוך והכשרה להוראה,Education & teacher training,509,education,humanities,False
+2010/11,2010,University,הנדסה ואדריכלות,Engineering & architecture,3584,engineering,engineering,False
+2010/11,2010,University,מדעי הרוח,Humanities,4172,humanities,humanities,False
+2010/11,2010,University,משפטים,Law,760,law,law,False
+2010/11,2010,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1680,math_cs,natsci,False
+2010/11,2010,University,רפואה,Medicine,556,medicine,health,False
+2010/11,2010,University,מקצועות עזר רפואיים,Para-medical,1743,paramedical,health,False
+2010/11,2010,University,המדעים הפיסיקליים,Physical sciences,815,physical,natsci,False
+2010/11,2010,University,מדעי החברה,Social sciences,6617,social,social,False
+2011/12,2011,Academic College,חקלאות,Agriculture,49,agriculture,agriculture,False
+2011/12,2011,Academic College,המדעים הביולוגיים,Biological sciences,448,biological,natsci,False
+2011/12,2011,Academic College,עסקים ומדעי הניהול,Business & management,6743,business,social,False
+2011/12,2011,Academic College,חינוך והכשרה להוראה,Education & teacher training,552,education,humanities,False
+2011/12,2011,Academic College,הנדסה ואדריכלות,Engineering & architecture,5040,engineering,engineering,False
+2011/12,2011,Academic College,מדעי הרוח,Humanities,2003,humanities,humanities,False
+2011/12,2011,Academic College,משפטים,Law,3907,law,law,False
+2011/12,2011,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1577,math_cs,natsci,False
+2011/12,2011,Academic College,מקצועות עזר רפואיים,Para-medical,1037,paramedical,health,False
+2011/12,2011,Academic College,המדעים הפיסיקליים,Physical sciences,22,physical,natsci,False
+2011/12,2011,Academic College,מדעי החברה,Social sciences,7312,social,social,False
+2011/12,2011,All Institutions,חקלאות,Agriculture,383,agriculture,agriculture,True
+2011/12,2011,All Institutions,המדעים הביולוגיים,Biological sciences,1831,biological,natsci,True
+2011/12,2011,All Institutions,עסקים ומדעי הניהול,Business & management,7698,business,social,True
+2011/12,2011,All Institutions,חינוך והכשרה להוראה,Education & teacher training,7016,education,humanities,True
+2011/12,2011,All Institutions,הנדסה ואדריכלות,Engineering & architecture,8656,engineering,engineering,True
+2011/12,2011,All Institutions,מדעי הרוח,Humanities,6211,humanities,humanities,True
+2011/12,2011,All Institutions,משפטים,Law,4697,law,law,True
+2011/12,2011,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",3274,math_cs,natsci,True
+2011/12,2011,All Institutions,רפואה,Medicine,581,medicine,health,True
+2011/12,2011,All Institutions,מקצועות עזר רפואיים,Para-medical,2758,paramedical,health,True
+2011/12,2011,All Institutions,המדעים הפיסיקליים,Physical sciences,765,physical,natsci,True
+2011/12,2011,All Institutions,מדעי החברה,Social sciences,13906,social,social,True
+2011/12,2011,College of Education,חינוך והכשרה להוראה,Education & teacher training,5945,education,humanities,False
+2011/12,2011,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2011/12,2011,University,חקלאות,Agriculture,334,agriculture,agriculture,False
+2011/12,2011,University,המדעים הביולוגיים,Biological sciences,1383,biological,natsci,False
+2011/12,2011,University,עסקים ומדעי הניהול,Business & management,955,business,social,False
+2011/12,2011,University,חינוך והכשרה להוראה,Education & teacher training,519,education,humanities,False
+2011/12,2011,University,הנדסה ואדריכלות,Engineering & architecture,3616,engineering,engineering,False
+2011/12,2011,University,מדעי הרוח,Humanities,4208,humanities,humanities,False
+2011/12,2011,University,משפטים,Law,790,law,law,False
+2011/12,2011,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1697,math_cs,natsci,False
+2011/12,2011,University,רפואה,Medicine,581,medicine,health,False
+2011/12,2011,University,מקצועות עזר רפואיים,Para-medical,1721,paramedical,health,False
+2011/12,2011,University,המדעים הפיסיקליים,Physical sciences,743,physical,natsci,False
+2011/12,2011,University,מדעי החברה,Social sciences,6594,social,social,False
+2012/13,2012,Academic College,חקלאות,Agriculture,41,agriculture,agriculture,False
+2012/13,2012,Academic College,המדעים הביולוגיים,Biological sciences,467,biological,natsci,False
+2012/13,2012,Academic College,עסקים ומדעי הניהול,Business & management,7025,business,social,False
+2012/13,2012,Academic College,חינוך והכשרה להוראה,Education & teacher training,992,education,humanities,False
+2012/13,2012,Academic College,הנדסה ואדריכלות,Engineering & architecture,5228,engineering,engineering,False
+2012/13,2012,Academic College,מדעי הרוח,Humanities,2097,humanities,humanities,False
+2012/13,2012,Academic College,משפטים,Law,4193,law,law,False
+2012/13,2012,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1906,math_cs,natsci,False
+2012/13,2012,Academic College,מקצועות עזר רפואיים,Para-medical,1308,paramedical,health,False
+2012/13,2012,Academic College,המדעים הפיסיקליים,Physical sciences,28,physical,natsci,False
+2012/13,2012,Academic College,מדעי החברה,Social sciences,7392,social,social,False
+2012/13,2012,All Institutions,חקלאות,Agriculture,404,agriculture,agriculture,True
+2012/13,2012,All Institutions,המדעים הביולוגיים,Biological sciences,1872,biological,natsci,True
+2012/13,2012,All Institutions,עסקים ומדעי הניהול,Business & management,7873,business,social,True
+2012/13,2012,All Institutions,חינוך והכשרה להוראה,Education & teacher training,7373,education,humanities,True
+2012/13,2012,All Institutions,הנדסה ואדריכלות,Engineering & architecture,8866,engineering,engineering,True
+2012/13,2012,All Institutions,מדעי הרוח,Humanities,6519,humanities,humanities,True
+2012/13,2012,All Institutions,משפטים,Law,4861,law,law,True
+2012/13,2012,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",3688,math_cs,natsci,True
+2012/13,2012,All Institutions,רפואה,Medicine,626,medicine,health,True
+2012/13,2012,All Institutions,מקצועות עזר רפואיים,Para-medical,3186,paramedical,health,True
+2012/13,2012,All Institutions,המדעים הפיסיקליים,Physical sciences,818,physical,natsci,True
+2012/13,2012,All Institutions,מדעי החברה,Social sciences,13202,social,social,True
+2012/13,2012,College of Education,חינוך והכשרה להוראה,Education & teacher training,5844,education,humanities,False
+2012/13,2012,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2012/13,2012,University,חקלאות,Agriculture,363,agriculture,agriculture,False
+2012/13,2012,University,המדעים הביולוגיים,Biological sciences,1405,biological,natsci,False
+2012/13,2012,University,עסקים ומדעי הניהול,Business & management,848,business,social,False
+2012/13,2012,University,חינוך והכשרה להוראה,Education & teacher training,537,education,humanities,False
+2012/13,2012,University,הנדסה ואדריכלות,Engineering & architecture,3638,engineering,engineering,False
+2012/13,2012,University,מדעי הרוח,Humanities,4422,humanities,humanities,False
+2012/13,2012,University,משפטים,Law,668,law,law,False
+2012/13,2012,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1782,math_cs,natsci,False
+2012/13,2012,University,רפואה,Medicine,626,medicine,health,False
+2012/13,2012,University,מקצועות עזר רפואיים,Para-medical,1878,paramedical,health,False
+2012/13,2012,University,המדעים הפיסיקליים,Physical sciences,790,physical,natsci,False
+2012/13,2012,University,מדעי החברה,Social sciences,5810,social,social,False
+2013/14,2013,Academic College,חקלאות,Agriculture,41,agriculture,agriculture,False
+2013/14,2013,Academic College,המדעים הביולוגיים,Biological sciences,531,biological,natsci,False
+2013/14,2013,Academic College,עסקים ומדעי הניהול,Business & management,6170,business,social,False
+2013/14,2013,Academic College,חינוך והכשרה להוראה,Education & teacher training,1079,education,humanities,False
+2013/14,2013,Academic College,הנדסה ואדריכלות,Engineering & architecture,5184,engineering,engineering,False
+2013/14,2013,Academic College,מדעי הרוח,Humanities,2088,humanities,humanities,False
+2013/14,2013,Academic College,משפטים,Law,3568,law,law,False
+2013/14,2013,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1975,math_cs,natsci,False
+2013/14,2013,Academic College,מקצועות עזר רפואיים,Para-medical,1584,paramedical,health,False
+2013/14,2013,Academic College,המדעים הפיסיקליים,Physical sciences,23,physical,natsci,False
+2013/14,2013,Academic College,מדעי החברה,Social sciences,6580,social,social,False
+2013/14,2013,All Institutions,חקלאות,Agriculture,391,agriculture,agriculture,True
+2013/14,2013,All Institutions,המדעים הביולוגיים,Biological sciences,1871,biological,natsci,True
+2013/14,2013,All Institutions,עסקים ומדעי הניהול,Business & management,6780,business,social,True
+2013/14,2013,All Institutions,חינוך והכשרה להוראה,Education & teacher training,7882,education,humanities,True
+2013/14,2013,All Institutions,הנדסה ואדריכלות,Engineering & architecture,8892,engineering,engineering,True
+2013/14,2013,All Institutions,מדעי הרוח,Humanities,6313,humanities,humanities,True
+2013/14,2013,All Institutions,משפטים,Law,4231,law,law,True
+2013/14,2013,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",3679,math_cs,natsci,True
+2013/14,2013,All Institutions,רפואה,Medicine,629,medicine,health,True
+2013/14,2013,All Institutions,מקצועות עזר רפואיים,Para-medical,3379,paramedical,health,True
+2013/14,2013,All Institutions,המדעים הפיסיקליים,Physical sciences,838,physical,natsci,True
+2013/14,2013,All Institutions,מדעי החברה,Social sciences,12122,social,social,True
+2013/14,2013,College of Education,חינוך והכשרה להוראה,Education & teacher training,6241,education,humanities,False
+2013/14,2013,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2013/14,2013,University,חקלאות,Agriculture,350,agriculture,agriculture,False
+2013/14,2013,University,המדעים הביולוגיים,Biological sciences,1340,biological,natsci,False
+2013/14,2013,University,עסקים ומדעי הניהול,Business & management,610,business,social,False
+2013/14,2013,University,חינוך והכשרה להוראה,Education & teacher training,562,education,humanities,False
+2013/14,2013,University,הנדסה ואדריכלות,Engineering & architecture,3708,engineering,engineering,False
+2013/14,2013,University,מדעי הרוח,Humanities,4225,humanities,humanities,False
+2013/14,2013,University,משפטים,Law,663,law,law,False
+2013/14,2013,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1704,math_cs,natsci,False
+2013/14,2013,University,רפואה,Medicine,629,medicine,health,False
+2013/14,2013,University,מקצועות עזר רפואיים,Para-medical,1795,paramedical,health,False
+2013/14,2013,University,המדעים הפיסיקליים,Physical sciences,815,physical,natsci,False
+2013/14,2013,University,מדעי החברה,Social sciences,5542,social,social,False
+2014/15,2014,Academic College,חקלאות,Agriculture,29,agriculture,agriculture,False
+2014/15,2014,Academic College,המדעים הביולוגיים,Biological sciences,493,biological,natsci,False
+2014/15,2014,Academic College,עסקים ומדעי הניהול,Business & management,6137,business,social,False
+2014/15,2014,Academic College,חינוך והכשרה להוראה,Education & teacher training,1225,education,humanities,False
+2014/15,2014,Academic College,הנדסה ואדריכלות,Engineering & architecture,5162,engineering,engineering,False
+2014/15,2014,Academic College,מדעי הרוח,Humanities,1933,humanities,humanities,False
+2014/15,2014,Academic College,משפטים,Law,4256,law,law,False
+2014/15,2014,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2249,math_cs,natsci,False
+2014/15,2014,Academic College,מקצועות עזר רפואיים,Para-medical,1811,paramedical,health,False
+2014/15,2014,Academic College,המדעים הפיסיקליים,Physical sciences,5,physical,natsci,False
+2014/15,2014,Academic College,מדעי החברה,Social sciences,6651,social,social,False
+2014/15,2014,All Institutions,חקלאות,Agriculture,424,agriculture,agriculture,True
+2014/15,2014,All Institutions,המדעים הביולוגיים,Biological sciences,1769,biological,natsci,True
+2014/15,2014,All Institutions,עסקים ומדעי הניהול,Business & management,6807,business,social,True
+2014/15,2014,All Institutions,חינוך והכשרה להוראה,Education & teacher training,8340,education,humanities,True
+2014/15,2014,All Institutions,הנדסה ואדריכלות,Engineering & architecture,8822,engineering,engineering,True
+2014/15,2014,All Institutions,מדעי הרוח,Humanities,5780,humanities,humanities,True
+2014/15,2014,All Institutions,משפטים,Law,4894,law,law,True
+2014/15,2014,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",4038,math_cs,natsci,True
+2014/15,2014,All Institutions,רפואה,Medicine,658,medicine,health,True
+2014/15,2014,All Institutions,מקצועות עזר רפואיים,Para-medical,3833,paramedical,health,True
+2014/15,2014,All Institutions,המדעים הפיסיקליים,Physical sciences,898,physical,natsci,True
+2014/15,2014,All Institutions,מדעי החברה,Social sciences,11484,social,social,True
+2014/15,2014,College of Education,חינוך והכשרה להוראה,Education & teacher training,6596,education,humanities,False
+2014/15,2014,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2014/15,2014,University,חקלאות,Agriculture,395,agriculture,agriculture,False
+2014/15,2014,University,המדעים הביולוגיים,Biological sciences,1276,biological,natsci,False
+2014/15,2014,University,עסקים ומדעי הניהול,Business & management,670,business,social,False
+2014/15,2014,University,חינוך והכשרה להוראה,Education & teacher training,519,education,humanities,False
+2014/15,2014,University,הנדסה ואדריכלות,Engineering & architecture,3660,engineering,engineering,False
+2014/15,2014,University,מדעי הרוח,Humanities,3847,humanities,humanities,False
+2014/15,2014,University,משפטים,Law,638,law,law,False
+2014/15,2014,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1789,math_cs,natsci,False
+2014/15,2014,University,רפואה,Medicine,658,medicine,health,False
+2014/15,2014,University,מקצועות עזר רפואיים,Para-medical,2022,paramedical,health,False
+2014/15,2014,University,המדעים הפיסיקליים,Physical sciences,893,physical,natsci,False
+2014/15,2014,University,מדעי החברה,Social sciences,4833,social,social,False
+2015/16,2015,Academic College,חקלאות,Agriculture,26,agriculture,agriculture,False
+2015/16,2015,Academic College,המדעים הביולוגיים,Biological sciences,406,biological,natsci,False
+2015/16,2015,Academic College,עסקים ומדעי הניהול,Business & management,5352,business,social,False
+2015/16,2015,Academic College,חינוך והכשרה להוראה,Education & teacher training,1808,education,humanities,False
+2015/16,2015,Academic College,הנדסה ואדריכלות,Engineering & architecture,4270,engineering,engineering,False
+2015/16,2015,Academic College,מדעי הרוח,Humanities,2055,humanities,humanities,False
+2015/16,2015,Academic College,משפטים,Law,3630,law,law,False
+2015/16,2015,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2081,math_cs,natsci,False
+2015/16,2015,Academic College,מקצועות עזר רפואיים,Para-medical,1803,paramedical,health,False
+2015/16,2015,Academic College,המדעים הפיסיקליים,Physical sciences,0,physical,natsci,False
+2015/16,2015,Academic College,מדעי החברה,Social sciences,6666,social,social,False
+2015/16,2015,All Institutions,חקלאות,Agriculture,338,agriculture,agriculture,True
+2015/16,2015,All Institutions,המדעים הביולוגיים,Biological sciences,1686,biological,natsci,True
+2015/16,2015,All Institutions,עסקים ומדעי הניהול,Business & management,6196,business,social,True
+2015/16,2015,All Institutions,חינוך והכשרה להוראה,Education & teacher training,9490,education,humanities,True
+2015/16,2015,All Institutions,הנדסה ואדריכלות,Engineering & architecture,8969,engineering,engineering,True
+2015/16,2015,All Institutions,מדעי הרוח,Humanities,5421,humanities,humanities,True
+2015/16,2015,All Institutions,משפטים,Law,4265,law,law,True
+2015/16,2015,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",4058,math_cs,natsci,True
+2015/16,2015,All Institutions,רפואה,Medicine,700,medicine,health,True
+2015/16,2015,All Institutions,מקצועות עזר רפואיים,Para-medical,3915,paramedical,health,True
+2015/16,2015,All Institutions,המדעים הפיסיקליים,Physical sciences,908,physical,natsci,True
+2015/16,2015,All Institutions,מדעי החברה,Social sciences,11561,social,social,True
+2015/16,2015,College of Education,חינוך והכשרה להוראה,Education & teacher training,7205,education,humanities,False
+2015/16,2015,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2015/16,2015,University,חקלאות,Agriculture,312,agriculture,agriculture,False
+2015/16,2015,University,המדעים הביולוגיים,Biological sciences,1280,biological,natsci,False
+2015/16,2015,University,עסקים ומדעי הניהול,Business & management,844,business,social,False
+2015/16,2015,University,חינוך והכשרה להוראה,Education & teacher training,477,education,humanities,False
+2015/16,2015,University,הנדסה ואדריכלות,Engineering & architecture,4699,engineering,engineering,False
+2015/16,2015,University,מדעי הרוח,Humanities,3366,humanities,humanities,False
+2015/16,2015,University,משפטים,Law,635,law,law,False
+2015/16,2015,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",1977,math_cs,natsci,False
+2015/16,2015,University,רפואה,Medicine,700,medicine,health,False
+2015/16,2015,University,מקצועות עזר רפואיים,Para-medical,2112,paramedical,health,False
+2015/16,2015,University,המדעים הפיסיקליים,Physical sciences,908,physical,natsci,False
+2015/16,2015,University,מדעי החברה,Social sciences,4895,social,social,False
+2016/17,2016,Academic College,חקלאות,Agriculture,26,agriculture,agriculture,False
+2016/17,2016,Academic College,המדעים הביולוגיים,Biological sciences,406,biological,natsci,False
+2016/17,2016,Academic College,עסקים ומדעי הניהול,Business & management,5262,business,social,False
+2016/17,2016,Academic College,חינוך והכשרה להוראה,Education & teacher training,1999,education,humanities,False
+2016/17,2016,Academic College,הנדסה ואדריכלות,Engineering & architecture,4358,engineering,engineering,False
+2016/17,2016,Academic College,מדעי הרוח,Humanities,2041,humanities,humanities,False
+2016/17,2016,Academic College,משפטים,Law,3043,law,law,False
+2016/17,2016,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2315,math_cs,natsci,False
+2016/17,2016,Academic College,מקצועות עזר רפואיים,Para-medical,1619,paramedical,health,False
+2016/17,2016,Academic College,המדעים הפיסיקליים,Physical sciences,0,physical,natsci,False
+2016/17,2016,Academic College,מדעי החברה,Social sciences,6775,social,social,False
+2016/17,2016,All Institutions,חקלאות,Agriculture,295,agriculture,agriculture,True
+2016/17,2016,All Institutions,המדעים הביולוגיים,Biological sciences,1777,biological,natsci,True
+2016/17,2016,All Institutions,עסקים ומדעי הניהול,Business & management,6354,business,social,True
+2016/17,2016,All Institutions,חינוך והכשרה להוראה,Education & teacher training,10341,education,humanities,True
+2016/17,2016,All Institutions,הנדסה ואדריכלות,Engineering & architecture,9472,engineering,engineering,True
+2016/17,2016,All Institutions,מדעי הרוח,Humanities,5371,humanities,humanities,True
+2016/17,2016,All Institutions,משפטים,Law,3751,law,law,True
+2016/17,2016,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",4399,math_cs,natsci,True
+2016/17,2016,All Institutions,רפואה,Medicine,785,medicine,health,True
+2016/17,2016,All Institutions,מקצועות עזר רפואיים,Para-medical,3464,paramedical,health,True
+2016/17,2016,All Institutions,המדעים הפיסיקליים,Physical sciences,914,physical,natsci,True
+2016/17,2016,All Institutions,מדעי החברה,Social sciences,11618,social,social,True
+2016/17,2016,College of Education,חינוך והכשרה להוראה,Education & teacher training,7956,education,humanities,False
+2016/17,2016,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2016/17,2016,University,חקלאות,Agriculture,269,agriculture,agriculture,False
+2016/17,2016,University,המדעים הביולוגיים,Biological sciences,1371,biological,natsci,False
+2016/17,2016,University,עסקים ומדעי הניהול,Business & management,1092,business,social,False
+2016/17,2016,University,חינוך והכשרה להוראה,Education & teacher training,386,education,humanities,False
+2016/17,2016,University,הנדסה ואדריכלות,Engineering & architecture,5114,engineering,engineering,False
+2016/17,2016,University,מדעי הרוח,Humanities,3330,humanities,humanities,False
+2016/17,2016,University,משפטים,Law,708,law,law,False
+2016/17,2016,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2084,math_cs,natsci,False
+2016/17,2016,University,רפואה,Medicine,785,medicine,health,False
+2016/17,2016,University,מקצועות עזר רפואיים,Para-medical,1845,paramedical,health,False
+2016/17,2016,University,המדעים הפיסיקליים,Physical sciences,914,physical,natsci,False
+2016/17,2016,University,מדעי החברה,Social sciences,4843,social,social,False
+2017/18,2017,Academic College,חקלאות,Agriculture,27,agriculture,agriculture,False
+2017/18,2017,Academic College,המדעים הביולוגיים,Biological sciences,419,biological,natsci,False
+2017/18,2017,Academic College,עסקים ומדעי הניהול,Business & management,5318,business,social,False
+2017/18,2017,Academic College,חינוך והכשרה להוראה,Education & teacher training,1855,education,humanities,False
+2017/18,2017,Academic College,הנדסה ואדריכלות,Engineering & architecture,4327,engineering,engineering,False
+2017/18,2017,Academic College,מדעי הרוח,Humanities,1995,humanities,humanities,False
+2017/18,2017,Academic College,משפטים,Law,2974,law,law,False
+2017/18,2017,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2537,math_cs,natsci,False
+2017/18,2017,Academic College,מקצועות עזר רפואיים,Para-medical,1627,paramedical,health,False
+2017/18,2017,Academic College,המדעים הפיסיקליים,Physical sciences,0,physical,natsci,False
+2017/18,2017,Academic College,מדעי החברה,Social sciences,6919,social,social,False
+2017/18,2017,All Institutions,חקלאות,Agriculture,318,agriculture,agriculture,True
+2017/18,2017,All Institutions,המדעים הביולוגיים,Biological sciences,1641,biological,natsci,True
+2017/18,2017,All Institutions,עסקים ומדעי הניהול,Business & management,6488,business,social,True
+2017/18,2017,All Institutions,חינוך והכשרה להוראה,Education & teacher training,9954,education,humanities,True
+2017/18,2017,All Institutions,הנדסה ואדריכלות,Engineering & architecture,9198,engineering,engineering,True
+2017/18,2017,All Institutions,מדעי הרוח,Humanities,5056,humanities,humanities,True
+2017/18,2017,All Institutions,משפטים,Law,3666,law,law,True
+2017/18,2017,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",5021,math_cs,natsci,True
+2017/18,2017,All Institutions,רפואה,Medicine,683,medicine,health,True
+2017/18,2017,All Institutions,מקצועות עזר רפואיים,Para-medical,3458,paramedical,health,True
+2017/18,2017,All Institutions,המדעים הפיסיקליים,Physical sciences,936,physical,natsci,True
+2017/18,2017,All Institutions,מדעי החברה,Social sciences,11407,social,social,True
+2017/18,2017,College of Education,חינוך והכשרה להוראה,Education & teacher training,7628,education,humanities,False
+2017/18,2017,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2017/18,2017,University,חקלאות,Agriculture,291,agriculture,agriculture,False
+2017/18,2017,University,המדעים הביולוגיים,Biological sciences,1222,biological,natsci,False
+2017/18,2017,University,עסקים ומדעי הניהול,Business & management,1170,business,social,False
+2017/18,2017,University,חינוך והכשרה להוראה,Education & teacher training,471,education,humanities,False
+2017/18,2017,University,הנדסה ואדריכלות,Engineering & architecture,4871,engineering,engineering,False
+2017/18,2017,University,מדעי הרוח,Humanities,3061,humanities,humanities,False
+2017/18,2017,University,משפטים,Law,692,law,law,False
+2017/18,2017,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2484,math_cs,natsci,False
+2017/18,2017,University,רפואה,Medicine,683,medicine,health,False
+2017/18,2017,University,מקצועות עזר רפואיים,Para-medical,1831,paramedical,health,False
+2017/18,2017,University,המדעים הפיסיקליים,Physical sciences,936,physical,natsci,False
+2017/18,2017,University,מדעי החברה,Social sciences,4488,social,social,False
+2018/19,2018,Academic College,חקלאות,Agriculture,34,agriculture,agriculture,False
+2018/19,2018,Academic College,המדעים הביולוגיים,Biological sciences,430,biological,natsci,False
+2018/19,2018,Academic College,עסקים ומדעי הניהול,Business & management,5859,business,social,False
+2018/19,2018,Academic College,חינוך והכשרה להוראה,Education & teacher training,2126,education,humanities,False
+2018/19,2018,Academic College,הנדסה ואדריכלות,Engineering & architecture,4412,engineering,engineering,False
+2018/19,2018,Academic College,מדעי הרוח,Humanities,2005,humanities,humanities,False
+2018/19,2018,Academic College,משפטים,Law,2732,law,law,False
+2018/19,2018,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2723,math_cs,natsci,False
+2018/19,2018,Academic College,מקצועות עזר רפואיים,Para-medical,1859,paramedical,health,False
+2018/19,2018,Academic College,המדעים הפיסיקליים,Physical sciences,0,physical,natsci,False
+2018/19,2018,Academic College,מדעי החברה,Social sciences,7080,social,social,False
+2018/19,2018,All Institutions,חקלאות,Agriculture,294,agriculture,agriculture,True
+2018/19,2018,All Institutions,המדעים הביולוגיים,Biological sciences,1722,biological,natsci,True
+2018/19,2018,All Institutions,עסקים ומדעי הניהול,Business & management,7051,business,social,True
+2018/19,2018,All Institutions,חינוך והכשרה להוראה,Education & teacher training,10153,education,humanities,True
+2018/19,2018,All Institutions,הנדסה ואדריכלות,Engineering & architecture,9341,engineering,engineering,True
+2018/19,2018,All Institutions,מדעי הרוח,Humanities,5155,humanities,humanities,True
+2018/19,2018,All Institutions,משפטים,Law,3349,law,law,True
+2018/19,2018,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",5398,math_cs,natsci,True
+2018/19,2018,All Institutions,רפואה,Medicine,643,medicine,health,True
+2018/19,2018,All Institutions,מקצועות עזר רפואיים,Para-medical,3652,paramedical,health,True
+2018/19,2018,All Institutions,המדעים הפיסיקליים,Physical sciences,847,physical,natsci,True
+2018/19,2018,All Institutions,מדעי החברה,Social sciences,11555,social,social,True
+2018/19,2018,College of Education,חינוך והכשרה להוראה,Education & teacher training,7586,education,humanities,False
+2018/19,2018,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2018/19,2018,University,חקלאות,Agriculture,260,agriculture,agriculture,False
+2018/19,2018,University,המדעים הביולוגיים,Biological sciences,1292,biological,natsci,False
+2018/19,2018,University,עסקים ומדעי הניהול,Business & management,1192,business,social,False
+2018/19,2018,University,חינוך והכשרה להוראה,Education & teacher training,441,education,humanities,False
+2018/19,2018,University,הנדסה ואדריכלות,Engineering & architecture,4929,engineering,engineering,False
+2018/19,2018,University,מדעי הרוח,Humanities,3150,humanities,humanities,False
+2018/19,2018,University,משפטים,Law,617,law,law,False
+2018/19,2018,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2675,math_cs,natsci,False
+2018/19,2018,University,רפואה,Medicine,643,medicine,health,False
+2018/19,2018,University,מקצועות עזר רפואיים,Para-medical,1793,paramedical,health,False
+2018/19,2018,University,המדעים הפיסיקליים,Physical sciences,847,physical,natsci,False
+2018/19,2018,University,מדעי החברה,Social sciences,4475,social,social,False
+2019/20,2019,Academic College,חקלאות,Agriculture,39,agriculture,agriculture,False
+2019/20,2019,Academic College,המדעים הביולוגיים,Biological sciences,457,biological,natsci,False
+2019/20,2019,Academic College,עסקים ומדעי הניהול,Business & management,6390,business,social,False
+2019/20,2019,Academic College,חינוך והכשרה להוראה,Education & teacher training,2004,education,humanities,False
+2019/20,2019,Academic College,הנדסה ואדריכלות,Engineering & architecture,4733,engineering,engineering,False
+2019/20,2019,Academic College,מדעי הרוח,Humanities,2013,humanities,humanities,False
+2019/20,2019,Academic College,משפטים,Law,3181,law,law,False
+2019/20,2019,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2942,math_cs,natsci,False
+2019/20,2019,Academic College,מקצועות עזר רפואיים,Para-medical,2033,paramedical,health,False
+2019/20,2019,Academic College,המדעים הפיסיקליים,Physical sciences,0,physical,natsci,False
+2019/20,2019,Academic College,מדעי החברה,Social sciences,6881,social,social,False
+2019/20,2019,All Institutions,חקלאות,Agriculture,364,agriculture,agriculture,True
+2019/20,2019,All Institutions,המדעים הביולוגיים,Biological sciences,1936,biological,natsci,True
+2019/20,2019,All Institutions,עסקים ומדעי הניהול,Business & management,7623,business,social,True
+2019/20,2019,All Institutions,חינוך והכשרה להוראה,Education & teacher training,10207,education,humanities,True
+2019/20,2019,All Institutions,הנדסה ואדריכלות,Engineering & architecture,9945,engineering,engineering,True
+2019/20,2019,All Institutions,מדעי הרוח,Humanities,4989,humanities,humanities,True
+2019/20,2019,All Institutions,משפטים,Law,3846,law,law,True
+2019/20,2019,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",6223,math_cs,natsci,True
+2019/20,2019,All Institutions,רפואה,Medicine,625,medicine,health,True
+2019/20,2019,All Institutions,מקצועות עזר רפואיים,Para-medical,3975,paramedical,health,True
+2019/20,2019,All Institutions,המדעים הפיסיקליים,Physical sciences,908,physical,natsci,True
+2019/20,2019,All Institutions,מדעי החברה,Social sciences,11833,social,social,True
+2019/20,2019,College of Education,חינוך והכשרה להוראה,Education & teacher training,7767,education,humanities,False
+2019/20,2019,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2019/20,2019,University,חקלאות,Agriculture,325,agriculture,agriculture,False
+2019/20,2019,University,המדעים הביולוגיים,Biological sciences,1479,biological,natsci,False
+2019/20,2019,University,עסקים ומדעי הניהול,Business & management,1233,business,social,False
+2019/20,2019,University,חינוך והכשרה להוראה,Education & teacher training,436,education,humanities,False
+2019/20,2019,University,הנדסה ואדריכלות,Engineering & architecture,5212,engineering,engineering,False
+2019/20,2019,University,מדעי הרוח,Humanities,2976,humanities,humanities,False
+2019/20,2019,University,משפטים,Law,665,law,law,False
+2019/20,2019,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",3281,math_cs,natsci,False
+2019/20,2019,University,רפואה,Medicine,625,medicine,health,False
+2019/20,2019,University,מקצועות עזר רפואיים,Para-medical,1942,paramedical,health,False
+2019/20,2019,University,המדעים הפיסיקליים,Physical sciences,908,physical,natsci,False
+2019/20,2019,University,מדעי החברה,Social sciences,4952,social,social,False
+2020/21,2020,Academic College,חקלאות,Agriculture,45,agriculture,agriculture,False
+2020/21,2020,Academic College,המדעים הביולוגיים,Biological sciences,648,biological,natsci,False
+2020/21,2020,Academic College,עסקים ומדעי הניהול,Business & management,7235,business,social,False
+2020/21,2020,Academic College,חינוך והכשרה להוראה,Education & teacher training,2545,education,humanities,False
+2020/21,2020,Academic College,הנדסה ואדריכלות,Engineering & architecture,5428,engineering,engineering,False
+2020/21,2020,Academic College,מדעי הרוח,Humanities,2234,humanities,humanities,False
+2020/21,2020,Academic College,משפטים,Law,4061,law,law,False
+2020/21,2020,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",3309,math_cs,natsci,False
+2020/21,2020,Academic College,מקצועות עזר רפואיים,Para-medical,2227,paramedical,health,False
+2020/21,2020,Academic College,המדעים הפיסיקליים,Physical sciences,0,physical,natsci,False
+2020/21,2020,Academic College,מדעי החברה,Social sciences,7743,social,social,False
+2020/21,2020,All Institutions,חקלאות,Agriculture,431,agriculture,agriculture,True
+2020/21,2020,All Institutions,המדעים הביולוגיים,Biological sciences,2463,biological,natsci,True
+2020/21,2020,All Institutions,עסקים ומדעי הניהול,Business & management,8794,business,social,True
+2020/21,2020,All Institutions,חינוך והכשרה להוראה,Education & teacher training,10503,education,humanities,True
+2020/21,2020,All Institutions,הנדסה ואדריכלות,Engineering & architecture,11416,engineering,engineering,True
+2020/21,2020,All Institutions,מדעי הרוח,Humanities,5194,humanities,humanities,True
+2020/21,2020,All Institutions,משפטים,Law,4847,law,law,True
+2020/21,2020,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",6669,math_cs,natsci,True
+2020/21,2020,All Institutions,רפואה,Medicine,655,medicine,health,True
+2020/21,2020,All Institutions,מקצועות עזר רפואיים,Para-medical,4405,paramedical,health,True
+2020/21,2020,All Institutions,המדעים הפיסיקליים,Physical sciences,1035,physical,natsci,True
+2020/21,2020,All Institutions,מדעי החברה,Social sciences,13737,social,social,True
+2020/21,2020,College of Education,חינוך והכשרה להוראה,Education & teacher training,7480,education,humanities,False
+2020/21,2020,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2020/21,2020,University,חקלאות,Agriculture,386,agriculture,agriculture,False
+2020/21,2020,University,המדעים הביולוגיים,Biological sciences,1815,biological,natsci,False
+2020/21,2020,University,עסקים ומדעי הניהול,Business & management,1559,business,social,False
+2020/21,2020,University,חינוך והכשרה להוראה,Education & teacher training,478,education,humanities,False
+2020/21,2020,University,הנדסה ואדריכלות,Engineering & architecture,5988,engineering,engineering,False
+2020/21,2020,University,מדעי הרוח,Humanities,2960,humanities,humanities,False
+2020/21,2020,University,משפטים,Law,786,law,law,False
+2020/21,2020,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",3360,math_cs,natsci,False
+2020/21,2020,University,רפואה,Medicine,655,medicine,health,False
+2020/21,2020,University,מקצועות עזר רפואיים,Para-medical,2178,paramedical,health,False
+2020/21,2020,University,המדעים הפיסיקליים,Physical sciences,1035,physical,natsci,False
+2020/21,2020,University,מדעי החברה,Social sciences,5994,social,social,False
+2021/22,2021,Academic College,חקלאות,Agriculture,53,agriculture,agriculture,False
+2021/22,2021,Academic College,המדעים הביולוגיים,Biological sciences,517,biological,natsci,False
+2021/22,2021,Academic College,עסקים ומדעי הניהול,Business & management,7118,business,social,False
+2021/22,2021,Academic College,חינוך והכשרה להוראה,Education & teacher training,2496,education,humanities,False
+2021/22,2021,Academic College,הנדסה ואדריכלות,Engineering & architecture,4716,engineering,engineering,False
+2021/22,2021,Academic College,מדעי הרוח,Humanities,1939,humanities,humanities,False
+2021/22,2021,Academic College,משפטים,Law,4014,law,law,False
+2021/22,2021,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2896,math_cs,natsci,False
+2021/22,2021,Academic College,מקצועות עזר רפואיים,Para-medical,2328,paramedical,health,False
+2021/22,2021,Academic College,המדעים הפיסיקליים,Physical sciences,0,physical,natsci,False
+2021/22,2021,Academic College,מדעי החברה,Social sciences,6337,social,social,False
+2021/22,2021,All Institutions,חקלאות,Agriculture,362,agriculture,agriculture,True
+2021/22,2021,All Institutions,המדעים הביולוגיים,Biological sciences,2070,biological,natsci,True
+2021/22,2021,All Institutions,עסקים ומדעי הניהול,Business & management,8857,business,social,True
+2021/22,2021,All Institutions,חינוך והכשרה להוראה,Education & teacher training,8418,education,humanities,True
+2021/22,2021,All Institutions,הנדסה ואדריכלות,Engineering & architecture,9957,engineering,engineering,True
+2021/22,2021,All Institutions,מדעי הרוח,Humanities,4366,humanities,humanities,True
+2021/22,2021,All Institutions,משפטים,Law,5099,law,law,True
+2021/22,2021,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",6300,math_cs,natsci,True
+2021/22,2021,All Institutions,רפואה,Medicine,716,medicine,health,True
+2021/22,2021,All Institutions,מקצועות עזר רפואיים,Para-medical,4286,paramedical,health,True
+2021/22,2021,All Institutions,המדעים הפיסיקליים,Physical sciences,943,physical,natsci,True
+2021/22,2021,All Institutions,מדעי החברה,Social sciences,12394,social,social,True
+2021/22,2021,College of Education,חינוך והכשרה להוראה,Education & teacher training,5586,education,humanities,False
+2021/22,2021,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2021/22,2021,University,חקלאות,Agriculture,309,agriculture,agriculture,False
+2021/22,2021,University,המדעים הביולוגיים,Biological sciences,1553,biological,natsci,False
+2021/22,2021,University,עסקים ומדעי הניהול,Business & management,1739,business,social,False
+2021/22,2021,University,חינוך והכשרה להוראה,Education & teacher training,336,education,humanities,False
+2021/22,2021,University,הנדסה ואדריכלות,Engineering & architecture,5241,engineering,engineering,False
+2021/22,2021,University,מדעי הרוח,Humanities,2427,humanities,humanities,False
+2021/22,2021,University,משפטים,Law,1085,law,law,False
+2021/22,2021,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",3404,math_cs,natsci,False
+2021/22,2021,University,רפואה,Medicine,716,medicine,health,False
+2021/22,2021,University,מקצועות עזר רפואיים,Para-medical,1958,paramedical,health,False
+2021/22,2021,University,המדעים הפיסיקליים,Physical sciences,943,physical,natsci,False
+2021/22,2021,University,מדעי החברה,Social sciences,6057,social,social,False
+2022/23,2022,Academic College,חקלאות,Agriculture,36,agriculture,agriculture,False
+2022/23,2022,Academic College,המדעים הביולוגיים,Biological sciences,491,biological,natsci,False
+2022/23,2022,Academic College,עסקים ומדעי הניהול,Business & management,6441,business,social,False
+2022/23,2022,Academic College,חינוך והכשרה להוראה,Education & teacher training,2478,education,humanities,False
+2022/23,2022,Academic College,הנדסה ואדריכלות,Engineering & architecture,4598,engineering,engineering,False
+2022/23,2022,Academic College,מדעי הרוח,Humanities,1898,humanities,humanities,False
+2022/23,2022,Academic College,משפטים,Law,3619,law,law,False
+2022/23,2022,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",3713,math_cs,natsci,False
+2022/23,2022,Academic College,מקצועות עזר רפואיים,Para-medical,2096,paramedical,health,False
+2022/23,2022,Academic College,המדעים הפיסיקליים,Physical sciences,0,physical,natsci,False
+2022/23,2022,Academic College,מדעי החברה,Social sciences,6039,social,social,False
+2022/23,2022,All Institutions,חקלאות,Agriculture,304,agriculture,agriculture,True
+2022/23,2022,All Institutions,המדעים הביולוגיים,Biological sciences,1918,biological,natsci,True
+2022/23,2022,All Institutions,עסקים ומדעי הניהול,Business & management,8172,business,social,True
+2022/23,2022,All Institutions,חינוך והכשרה להוראה,Education & teacher training,8215,education,humanities,True
+2022/23,2022,All Institutions,הנדסה ואדריכלות,Engineering & architecture,9479,engineering,engineering,True
+2022/23,2022,All Institutions,מדעי הרוח,Humanities,4034,humanities,humanities,True
+2022/23,2022,All Institutions,משפטים,Law,4726,law,law,True
+2022/23,2022,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",7301,math_cs,natsci,True
+2022/23,2022,All Institutions,רפואה,Medicine,738,medicine,health,True
+2022/23,2022,All Institutions,מקצועות עזר רפואיים,Para-medical,4045,paramedical,health,True
+2022/23,2022,All Institutions,המדעים הפיסיקליים,Physical sciences,979,physical,natsci,True
+2022/23,2022,All Institutions,מדעי החברה,Social sciences,11413,social,social,True
+2022/23,2022,College of Education,חינוך והכשרה להוראה,Education & teacher training,5481,education,humanities,False
+2022/23,2022,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2022/23,2022,University,חקלאות,Agriculture,268,agriculture,agriculture,False
+2022/23,2022,University,המדעים הביולוגיים,Biological sciences,1427,biological,natsci,False
+2022/23,2022,University,עסקים ומדעי הניהול,Business & management,1731,business,social,False
+2022/23,2022,University,חינוך והכשרה להוראה,Education & teacher training,256,education,humanities,False
+2022/23,2022,University,הנדסה ואדריכלות,Engineering & architecture,4881,engineering,engineering,False
+2022/23,2022,University,מדעי הרוח,Humanities,2136,humanities,humanities,False
+2022/23,2022,University,משפטים,Law,1107,law,law,False
+2022/23,2022,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",3588,math_cs,natsci,False
+2022/23,2022,University,רפואה,Medicine,738,medicine,health,False
+2022/23,2022,University,מקצועות עזר רפואיים,Para-medical,1949,paramedical,health,False
+2022/23,2022,University,המדעים הפיסיקליים,Physical sciences,979,physical,natsci,False
+2022/23,2022,University,מדעי החברה,Social sciences,5374,social,social,False
+2023/24,2023,Academic College,חקלאות,Agriculture,39,agriculture,agriculture,False
+2023/24,2023,Academic College,המדעים הביולוגיים,Biological sciences,450,biological,natsci,False
+2023/24,2023,Academic College,עסקים ומדעי הניהול,Business & management,6281,business,social,False
+2023/24,2023,Academic College,חינוך והכשרה להוראה,Education & teacher training,2684,education,humanities,False
+2023/24,2023,Academic College,הנדסה ואדריכלות,Engineering & architecture,4468,engineering,engineering,False
+2023/24,2023,Academic College,מדעי הרוח,Humanities,1874,humanities,humanities,False
+2023/24,2023,Academic College,משפטים,Law,3574,law,law,False
+2023/24,2023,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",3497,math_cs,natsci,False
+2023/24,2023,Academic College,מקצועות עזר רפואיים,Para-medical,2127,paramedical,health,False
+2023/24,2023,Academic College,המדעים הפיסיקליים,Physical sciences,0,physical,natsci,False
+2023/24,2023,Academic College,מדעי החברה,Social sciences,6095,social,social,False
+2023/24,2023,All Institutions,חקלאות,Agriculture,349,agriculture,agriculture,True
+2023/24,2023,All Institutions,המדעים הביולוגיים,Biological sciences,2027,biological,natsci,True
+2023/24,2023,All Institutions,עסקים ומדעי הניהול,Business & management,8186,business,social,True
+2023/24,2023,All Institutions,חינוך והכשרה להוראה,Education & teacher training,9786,education,humanities,True
+2023/24,2023,All Institutions,הנדסה ואדריכלות,Engineering & architecture,9793,engineering,engineering,True
+2023/24,2023,All Institutions,מדעי הרוח,Humanities,4490,humanities,humanities,True
+2023/24,2023,All Institutions,משפטים,Law,4801,law,law,True
+2023/24,2023,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",7042,math_cs,natsci,True
+2023/24,2023,All Institutions,רפואה,Medicine,896,medicine,health,True
+2023/24,2023,All Institutions,מקצועות עזר רפואיים,Para-medical,4224,paramedical,health,True
+2023/24,2023,All Institutions,המדעים הפיסיקליים,Physical sciences,1062,physical,natsci,True
+2023/24,2023,All Institutions,מדעי החברה,Social sciences,12143,social,social,True
+2023/24,2023,College of Education,חינוך והכשרה להוראה,Education & teacher training,6631,education,humanities,False
+2023/24,2023,College of Education,מדעי החברה,Social sciences,0,social,social,False
+2023/24,2023,University,חקלאות,Agriculture,310,agriculture,agriculture,False
+2023/24,2023,University,המדעים הביולוגיים,Biological sciences,1577,biological,natsci,False
+2023/24,2023,University,עסקים ומדעי הניהול,Business & management,1905,business,social,False
+2023/24,2023,University,חינוך והכשרה להוראה,Education & teacher training,471,education,humanities,False
+2023/24,2023,University,הנדסה ואדריכלות,Engineering & architecture,5325,engineering,engineering,False
+2023/24,2023,University,מדעי הרוח,Humanities,2616,humanities,humanities,False
+2023/24,2023,University,משפטים,Law,1227,law,law,False
+2023/24,2023,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",3545,math_cs,natsci,False
+2023/24,2023,University,רפואה,Medicine,896,medicine,health,False
+2023/24,2023,University,מקצועות עזר רפואיים,Para-medical,2097,paramedical,health,False
+2023/24,2023,University,המדעים הפיסיקליים,Physical sciences,1062,physical,natsci,False
+2023/24,2023,University,מדעי החברה,Social sciences,6048,social,social,False
+2024/25,2024,Academic College,חקלאות,Agriculture,21,agriculture,agriculture,False
+2024/25,2024,Academic College,המדעים הביולוגיים,Biological sciences,347,biological,natsci,False
+2024/25,2024,Academic College,עסקים ומדעי הניהול,Business & management,6355,business,social,False
+2024/25,2024,Academic College,חינוך והכשרה להוראה,Education & teacher training,2399,education,humanities,False
+2024/25,2024,Academic College,הנדסה ואדריכלות,Engineering & architecture,4428,engineering,engineering,False
+2024/25,2024,Academic College,מדעי הרוח,Humanities,1806,humanities,humanities,False
+2024/25,2024,Academic College,משפטים,Law,4145,law,law,False
+2024/25,2024,Academic College,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",2882,math_cs,natsci,False
+2024/25,2024,Academic College,מקצועות עזר רפואיים,Para-medical,2145,paramedical,health,False
+2024/25,2024,Academic College,המדעים הפיסיקליים,Physical sciences,0,physical,natsci,False
+2024/25,2024,Academic College,מדעי החברה,Social sciences,5952,social,social,False
+2024/25,2024,All Institutions,חקלאות,Agriculture,309,agriculture,agriculture,True
+2024/25,2024,All Institutions,המדעים הביולוגיים,Biological sciences,1921,biological,natsci,True
+2024/25,2024,All Institutions,עסקים ומדעי הניהול,Business & management,8338,business,social,True
+2024/25,2024,All Institutions,חינוך והכשרה להוראה,Education & teacher training,9968,education,humanities,True
+2024/25,2024,All Institutions,הנדסה ואדריכלות,Engineering & architecture,10106,engineering,engineering,True
+2024/25,2024,All Institutions,מדעי הרוח,Humanities,4876,humanities,humanities,True
+2024/25,2024,All Institutions,משפטים,Law,5542,law,law,True
+2024/25,2024,All Institutions,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",6192,math_cs,natsci,True
+2024/25,2024,All Institutions,רפואה,Medicine,922,medicine,health,True
+2024/25,2024,All Institutions,מקצועות עזר רפואיים,Para-medical,4278,paramedical,health,True
+2024/25,2024,All Institutions,המדעים הפיסיקליים,Physical sciences,961,physical,natsci,True
+2024/25,2024,All Institutions,מדעי החברה,Social sciences,12367,social,social,True
+2024/25,2024,College of Education,חינוך והכשרה להוראה,Education & teacher training,7326,education,humanities,False
+2024/25,2024,College of Education,מדעי החברה,Social sciences,12,social,social,False
+2024/25,2024,University,חקלאות,Agriculture,288,agriculture,agriculture,False
+2024/25,2024,University,המדעים הביולוגיים,Biological sciences,1574,biological,natsci,False
+2024/25,2024,University,עסקים ומדעי הניהול,Business & management,1983,business,social,False
+2024/25,2024,University,חינוך והכשרה להוראה,Education & teacher training,231,education,humanities,False
+2024/25,2024,University,הנדסה ואדריכלות,Engineering & architecture,5678,engineering,engineering,False
+2024/25,2024,University,מדעי הרוח,Humanities,3070,humanities,humanities,False
+2024/25,2024,University,משפטים,Law,1397,law,law,False
+2024/25,2024,University,מתמטיקה סטטיסטיקה ומדעי המחשב,"Math, statistics & CS",3310,math_cs,natsci,False
+2024/25,2024,University,רפואה,Medicine,922,medicine,health,False
+2024/25,2024,University,מקצועות עזר רפואיים,Para-medical,2133,paramedical,health,False
+2024/25,2024,University,המדעים הפיסיקליים,Physical sciences,961,physical,natsci,False
+2024/25,2024,University,מדעי החברה,Social sciences,6415,social,social,False

@@ -1,0 +1,1585 @@
+/* ══════════════════════════════════════════════════════════════════════
+   University vs College — visual system
+
+   Wide editorial: the two institution colours on a white well — blue for
+   universities, rust for academic colleges — and nothing else coloured.
+   Everything that is not a sector is a neutral graphite.
+
+   TWO HUES, AND ONLY FOR DATA. This is the whole colour rule. Anything
+   that is not a sector is neutral by construction, so it can never be
+   mistaken for one, and the two data colours stay the only saturated
+   things on the page, which is what makes them read.
+
+   Chart geometry that JavaScript needs (line widths, marker radii,
+   dim opacity) lives here too, as custom properties, so the CSS is the
+   single source of truth. compare.js reads them at draw time.
+   ══════════════════════════════════════════════════════════════════════ */
+
+:root {
+  /* ── Institution colours ─────────────────────────────────────────
+     Blue and rust — the only two saturated colours on the page. Opposite
+     ends of the blue-yellow axis, which is the one axis red-green colour
+     blindness leaves intact: ΔE 25.2 apart in normal vision, 18.6 under
+     protanopia, 24.1 under tritanopia. The -dark variants are for small
+     text on light surfaces. */
+  --color-university:       #0A6E8C;
+  --color-university-dark:  #053C4D;
+  --color-college:          #B8790A;
+  --color-college-dark:     #6B4400;
+
+  /* ── The utility tone ───────────────────────────────────────
+     Everything that is NOT a sector — the range brush, instruction pills,
+     ? panels, focus rings, the selected-year rule, section numerals and
+     rules, the equality line in the overview — is one neutral graphite.
+     It has barely any hue, which is its whole defence: nothing neutral
+     can be read as a data series.
+       vs university #0A6E8C : ΔE 18.4 normal
+       vs college    #B8790A : ΔE 32.2 normal
+       contrast 10.9:1 on white */
+  --color-utility:        #33383D;
+  --color-utility-strong: #22262B;
+  --color-utility-mid:    #454B52;
+  --color-utility-soft:   #6C737B;
+  --color-utility-line:   #CFD2D5;
+  --color-utility-wash:   #E6E7E9;
+  --color-utility-bg:     #F2F3F5;
+
+  /* ── Neutrals ───────────────────────────────────────────────
+     White panels on a near-white well, as the project started. */
+  --color-text:      #12181F;
+  --color-muted:     #5D6976;
+  --color-faint:     #84909C;
+  --color-border:    #D7DEE5;
+  --color-grid:      #E7EBEF;
+  --color-axis:      #C9D1D9;
+  --color-surface:   #FFFFFF;
+  --color-page:      #F7F8F6;
+  --color-selection: var(--color-utility);
+
+  /* ── Hero band ────────────────────────────────────────────────
+     One full-bleed band, a deeper tone of the same near-white well,
+     closed with a graphite rule. Light, not the black slab it started as. */
+  --color-ink-surface: #E8ECEE;
+  --color-ink-text:    #12181F;
+  --color-ink-muted:   rgba(18, 24, 31, .68);
+  --color-ink-border:  rgba(18, 24, 31, .22);
+
+  /* ── Interface-action colours ────────────────────────────────
+     These identify guidance, never a university or college series.
+     They are the utility graphite — previously a blue that measured
+     ΔE 6.4 against the university colour, close enough that the range
+     brush read as a third data series. */
+  --color-instruction:        var(--color-utility-mid);
+  --color-instruction-dark:   var(--color-utility-strong);
+  --color-instruction-bg:     var(--color-utility-bg);
+  --color-instruction-border: var(--color-utility-line);
+
+  /* Errors and warnings only — never decoration, never a series. */
+  --color-danger:    #B4453A;
+
+  /* ── Derived tints (selection washes, second stack segments) ─── */
+  --tint-university: #E4EFF2;
+  --tint-college:    #F9EFDC;
+  --tint-neutral:    #F1F4F7;
+  /* Row washes. Zebra banding keeps the eye on one row across a wide
+     chart; hover confirms which row the pointer is on before the
+     tooltip arrives. */
+  --tint-zebra:      #FAFBFC;
+  --tint-hover:      #EDF1F5;
+
+  /* Sequential ramp for the representation heatmap — one hue, light to
+     dark, six quantised steps, monotonic in luminance.
+     Both the university and the college column are painted from this one
+     ramp, because it encodes magnitude rather than sector. It shares a
+     hue with the university colour, so the chart carries its own legend
+     and the column headings stay in their sector inks — the ramp is read
+     against the legend, never mistaken for a series. */
+  --ramp-1: #E4EEF2;
+  --ramp-2: #BBD4DE;
+  --ramp-3: #8DB6C6;
+  --ramp-4: #5B95AB;
+  --ramp-5: #2E7690;
+  --ramp-6: #0C4B60;
+  --ramp-on-dark: #FFFFFF;
+
+  /* ── Surface geometry ───────────────────────────────────────── */
+  --radius:       12px;
+  --radius-sm:    6px;
+  --panel-pad:    28px;
+  --panel-shadow: 0 1px 2px rgba(23, 33, 43, .04);
+
+  /* ── Chart constants, read by compare.js ─────────────────────
+     Kept here so line weight and marker size are set in one place
+     rather than scattered through the drawing code. */
+  --line-width:        2.5;
+  --line-width-active: 4;
+  --line-dim:          0.25;
+  --marker-r:          6;
+  --halo-r:            9;
+  --ref-width:         1.5;
+  --grid-width:        1;
+  --bar-radius:        3;
+
+  /* ── Type ────────────────────────────────────────────────────
+     Source Serif 4 replaces Instrument Serif: the same editorial
+     voice, but a text face rather than a display-only one, so it
+     survives being set at 20px in a chart title. Inter carries the
+     interface; IBM Plex Mono carries figures only. */
+  --font-display: 'Source Serif 4', 'Iowan Old Style', Georgia, serif;
+  --font-body:    'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono:    'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* The focus ring is interface, so it is the utility tone too — a teal
+     ring around a focused control was one more thing wearing a sector
+     colour without meaning one. */
+  --focus-ring: 3px solid rgba(51, 56, 61, .32);
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Base
+   ══════════════════════════════════════════════════════════════ */
+* { box-sizing: border-box; }
+
+/* Several components below set an explicit `display`, which outranks the
+   user-agent's `[hidden] { display: none }`. This keeps the attribute
+   authoritative wherever it is used to show and hide UI. */
+[hidden] { display: none !important; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--color-page);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.wrap { max-width: 1520px; margin: 0 auto; padding-inline: 2.5rem; }
+
+a { color: var(--color-university-dark); }
+
+/* One focus treatment everywhere. Never removed, only replaced. */
+:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+svg :focus-visible { outline: var(--focus-ring); outline-offset: 2px; }
+
+/* ══════════════════════════════════════════════════════════════
+   Hero — one deliberate full-bleed band of deeper paper, closed with
+   a graphite rule. It opens the page with weight without going to a
+   black slab, and the well below it is the same paper, lighter.
+   ══════════════════════════════════════════════════════════════ */
+.hero {
+  padding: 5rem 0 3.5rem;
+  background: var(--color-ink-surface);
+  color: var(--color-ink-text);
+  border-bottom: 4px solid var(--color-utility);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem 4rem;
+  align-items: end;
+}
+@media (min-width: 900px) {
+  .hero-grid { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+}
+
+.eyebrow {
+  margin: 0 0 1.25rem;
+  font-family: var(--font-mono);
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--color-utility-mid);
+}
+
+.hero h1 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(3rem, 7.5vw, 5.75rem);
+  line-height: .98;
+  letter-spacing: -.025em;
+  margin: 0;
+  color: var(--color-ink-text);
+}
+
+.hero-q {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.3rem, 2.8vw, 1.95rem);
+  color: var(--color-ink-muted);
+  margin: .6rem 0 0;
+  letter-spacing: -.01em;
+}
+
+.standfirst {
+  max-width: 46ch;
+  margin: 0;
+  padding-top: .35rem;
+  border-top: 2px solid var(--color-ink-border);
+  color: var(--color-ink-muted);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Sticky control bar — legend, navigation, shared year
+   ══════════════════════════════════════════════════════════════ */
+.sticky-bar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: color-mix(in srgb, var(--color-page) 92%, white);
+  backdrop-filter: blur(10px);
+  border-block: 1px solid var(--color-border);
+}
+@supports not (background: color-mix(in srgb, red 50%, white)) {
+  .sticky-bar { background: var(--color-page); }
+}
+
+.bar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 2rem;
+  padding-block: .8rem;
+  flex-wrap: wrap;
+}
+
+.key { display: flex; gap: 1.25rem; }
+.key-item {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  font-size: .875rem;
+  font-weight: 500;
+  color: var(--color-text);
+}
+/* The legend swatch repeats the chart's own redundant shape cue —
+   circle for universities, diamond for colleges — so the mapping is
+   learnable from the legend, not only from colour. */
+.sw { width: 12px; height: 12px; display: inline-block; flex: none; }
+.sw-uni { background: var(--color-university); border-radius: 50%; }
+.sw-col { background: var(--color-college); transform: rotate(45deg); border-radius: 1px; }
+
+.dash-nav { display: flex; gap: 1.1rem; }
+.dash-nav a {
+  font-size: .8125rem;
+  font-weight: 500;
+  letter-spacing: .01em;
+  color: var(--color-muted);
+  text-decoration: none;
+  padding: .2rem 0;
+  border-bottom: 2px solid transparent;
+}
+.dash-nav a:hover { color: var(--color-text); border-bottom-color: var(--color-border); }
+.dash-nav a:focus-visible { color: var(--color-text); }
+.dash-label { scroll-margin-top: 5.5rem; }
+
+/* ══════════════════════════════════════════════════════════════
+   Year control  (§8)
+   Thicker track, 16px handle on a 24px hit area, visible focus ring,
+   and the academic year always spelled out beside it.
+   ══════════════════════════════════════════════════════════════ */
+.year-control {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  flex-wrap: wrap;
+}
+.year-control label {
+  font-size: .6875rem;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.year-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: clamp(170px, 24vw, 300px);
+  height: 24px;              /* generous invisible hit area */
+  background: transparent;
+  cursor: pointer;
+  margin: 0;
+}
+.year-range::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+  background:
+    linear-gradient(to right,
+      var(--color-university) 0 var(--fill, 100%),
+      var(--color-grid)       var(--fill, 100%) 100%);
+  border: 1px solid var(--color-border);
+}
+.year-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px; height: 16px;
+  margin-top: -5px;
+  border-radius: 50%;
+  background: var(--color-surface);
+  border: 3px solid var(--color-university);
+  box-shadow: 0 1px 2px rgba(23, 33, 43, .28);
+}
+.year-range::-moz-range-track {
+  height: 6px; border-radius: 999px;
+  background: var(--color-grid); border: 1px solid var(--color-border);
+}
+.year-range::-moz-range-progress {
+  height: 8px; border-radius: 999px; background: var(--color-university);
+}
+.year-range::-moz-range-thumb {
+  width: 16px; height: 16px; border-radius: 50%;
+  background: var(--color-surface);
+  border: 3px solid var(--color-university);
+  box-shadow: 0 1px 2px rgba(23, 33, 43, .28);
+}
+.year-range:hover::-webkit-slider-thumb { border-color: var(--color-university-dark); }
+.year-range:hover::-moz-range-thumb     { border-color: var(--color-university-dark); }
+.year-range:active::-webkit-slider-thumb { background: var(--tint-university); }
+.year-range:active::-moz-range-thumb     { background: var(--tint-university); }
+.year-range:focus-visible { outline: none; }
+.year-range:focus-visible::-webkit-slider-thumb {
+  outline: var(--focus-ring); outline-offset: 3px;
+  border-color: var(--color-university-dark);
+}
+.year-range:focus-visible::-moz-range-thumb {
+  outline: var(--focus-ring); outline-offset: 3px;
+  border-color: var(--color-university-dark);
+}
+
+.year-num {
+  width: 5em;
+  padding: .3rem .45rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  font-family: var(--font-mono);
+  font-size: .8125rem;
+  color: var(--color-text);
+  text-align: center;
+}
+.year-num:hover  { border-color: var(--color-faint); }
+.year-num:focus-visible { border-color: var(--color-university); }
+/* Out-of-range entry is an error state, so this is the one place red appears. */
+.year-num.is-invalid {
+  border-color: var(--color-danger);
+  color: var(--color-danger);
+  background: #FDF4F3;
+}
+
+.year-output {
+  font-family: var(--font-mono);
+  font-size: .875rem;
+  font-weight: 600;
+  color: var(--color-text);
+  min-width: 4.8em;
+  font-variant-numeric: tabular-nums;
+}
+
+/* A section-local year control sits inside a panel rather than the bar. */
+.year-control.local {
+  margin: 0 0 .6rem;
+  padding: .75rem .9rem;
+  background: var(--tint-neutral);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  width: fit-content;
+  max-width: 100%;
+}
+.year-control.local label { color: var(--color-muted); }
+
+/* ══════════════════════════════════════════════════════════════
+   Dashboard headers
+   ══════════════════════════════════════════════════════════════ */
+main { counter-reset: sec; padding-block: 2.75rem 4.5rem; }
+
+.dash-head { margin: 0 0 1.5rem; }
+.dash-label {
+  font-size: .6875rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--color-university-dark);
+  margin: 0 0 .5rem;
+}
+.dash-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2rem, 4vw, 2.875rem);
+  line-height: 1.1;
+  margin: 0 0 .5rem;
+  letter-spacing: -.025em;
+  color: var(--color-text);
+  border-top: 2.5px solid var(--color-utility);
+  padding-top: .6rem;
+  display: inline-block;
+}
+
+.dash-dek {
+  max-width: 64ch;
+  margin: 0;
+  color: var(--color-muted);
+  font-size: .9375rem;
+}
+
+#dash2-head, #dash3-head { margin-top: 3.5rem; }
+
+/* ══════════════════════════════════════════════════════════════
+   Analytical sections — the surfaces  (§2)
+   Each major section is one white panel with a 1px border. No
+   per-statistic cards, no strong shadows.
+   ══════════════════════════════════════════════════════════════ */
+.sec {
+  counter-increment: sec;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--panel-shadow);
+  padding: var(--panel-pad);
+  margin-bottom: 1.75rem;
+}
+@media (min-width: 900px) { .sec { padding: 36px; } }
+
+/* A graphite rule opens every section, with the numeral kicker sitting
+   under it — the one recurring graphic device that ties a long page
+   together. The rule is utility, so it is the utility tone: a teal or
+   gold rule would have claimed a sector for a piece of page furniture. */
+.sec > h3:first-child,
+.sec > .sec-head:first-child {
+  border-top: 2.5px solid var(--color-utility);
+  padding-top: .75rem;
+}
+.sec > .sec-head:first-child h3 { border-top: 0; padding-top: 0; }
+
+.sec > h3:first-child::before,
+.sec > .sec-head:first-child h3::before {
+  content: counter(sec, decimal-leading-zero);
+  display: block;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: .75rem;
+  letter-spacing: .16em;
+  color: var(--color-utility-mid);
+  margin-bottom: .6rem;
+}
+
+.sec h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.375rem, 2.4vw, 1.75rem);
+  line-height: 1.18;
+  margin: 0 0 .35rem;
+  letter-spacing: -.015em;
+  color: var(--color-text);
+}
+
+.sub {
+  margin: 0 0 1rem;
+  color: var(--color-muted);
+  font-size: .9375rem;
+  max-width: 74ch;
+  line-height: 1.55;
+}
+
+.sec-head {
+  display: flex;
+  gap: 1.5rem 2rem;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.chart { width: 100%; max-width: 100%; }
+
+/* Supporting explanation — one step below the subtitle, still readable. */
+.read {
+  font-size: .875rem;
+  color: var(--color-text);
+  margin: 0 0 1rem;
+  max-width: 78ch;
+  line-height: 1.6;
+}
+.coverage:empty { display: none; }
+
+/* Source / caveat — the quietest level, but never below 13px. */
+.note {
+  font-size: .8125rem;
+  color: var(--color-muted);
+  max-width: 80ch;
+  margin: 1.25rem 0 0;
+  line-height: 1.6;
+  padding-top: .9rem;
+  border-top: 1px solid var(--color-grid);
+}
+.note strong { color: var(--color-text); font-weight: 600; }
+
+/* Interaction hints. Sentence case, never a wall of tracked capitals.
+   Boxed and tinted so a hint reads as interface guidance, not chart prose —
+   the tint, border and rule keep the distinction non-colour-only. */
+.affordance {
+  width: fit-content;
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  margin: 0 0 1rem;
+  padding: 10px 14px;
+  font-size: .875rem;
+  line-height: 1.45;
+  color: var(--color-instruction-dark);
+  background: var(--color-instruction-bg);
+  border: 1px solid var(--color-instruction-border);
+  border-radius: 8px;
+}
+.affordance::before {
+  content: '';
+  width: 14px; height: 2px;
+  background: var(--color-instruction);
+  flex: none;
+}
+.affordance.plain::before { display: none; }
+
+.affordance-text { min-width: 0; }
+
+.page-intro {
+  font-size: .9375rem;
+  margin: 0 0 1.75rem;
+  max-width: 70ch;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Segmented controls  (§11 — five states)
+   ══════════════════════════════════════════════════════════════ */
+.sortbar { display: flex; align-items: center; gap: .65rem; margin-bottom: 1.5rem; }
+.sortbar > span {
+  font-size: .6875rem;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.seg {
+  display: inline-flex;
+  gap: 2px;
+  padding: 2px;
+  background: var(--tint-neutral);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+.seg button {
+  appearance: none;
+  border: 1px solid transparent;
+  background: none;
+  padding: .35rem .7rem;
+  font: inherit;
+  font-size: .8125rem;
+  font-weight: 500;
+  color: var(--color-muted);
+  cursor: pointer;
+  border-radius: 4px;
+  line-height: 1.3;
+}
+.seg button:hover { color: var(--color-text); background: var(--color-surface); }
+.seg button.is-active {
+  color: var(--color-text);
+  font-weight: 600;
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  box-shadow: inset 0 -2px 0 var(--color-university);
+}
+.seg button:disabled { color: var(--color-faint); cursor: not-allowed; background: none; }
+
+/* ══════════════════════════════════════════════════════════════
+   KPI group  (§2)
+   One related group. Spacing and a shared baseline rule do the
+   grouping; each value gets a 2px accent rule aligned to that rule.
+   ══════════════════════════════════════════════════════════════ */
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0 2rem;
+  margin: 0 0 1.75rem;
+  border-top: 1px solid var(--color-border);
+}
+.kpi {
+  border-top: 3px solid var(--color-border);
+  margin-top: -2px;
+  padding: .85rem 0 0;
+}
+.kpi.uni { border-top-color: var(--color-university); }
+.kpi.col { border-top-color: var(--color-college); }
+.kpi.neutral { border-top-color: var(--color-selection); }
+
+.kpi-label {
+  font-size: .6875rem;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  margin-bottom: .3rem;
+}
+.kpi-value {
+  font-family: var(--font-display);
+  font-size: 2.125rem;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -.02em;
+  color: var(--color-text);
+  font-variant-numeric: proportional-nums;
+}
+.kpi-value.is-text { font-family: var(--font-body); font-size: 1.0625rem; font-weight: 600; line-height: 1.3; }
+.kpi-sub { font-size: .8125rem; color: var(--color-muted); margin-top: .25rem; }
+
+.kpis-stack { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 1.5rem; }
+.kpis-stack .kpi-value { font-size: 1.625rem; }
+
+/* ══════════════════════════════════════════════════════════════
+   Figure headings inside a section
+   ══════════════════════════════════════════════════════════════ */
+.fig-h {
+  font-size: .9375rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 1.75rem 0 .2rem;
+  line-height: 1.35;
+}
+.fig-h:first-of-type { margin-top: 0; }
+/* The Arab-representation trend chart follows the heatmap within the same
+   column, so its heading needs real space above it even though it is
+   technically the first .fig-h in .duo-main. */
+#arab-trend-h { margin-top: 1.75rem; }
+.fig-s {
+  font-size: .8125rem;
+  color: var(--color-muted);
+  margin: 0 0 .85rem;
+  max-width: 68ch;
+}
+.sub-h {
+  font-size: .9375rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 1.25rem 0 .2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--color-grid);
+}
+.side-h {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.125rem;
+  line-height: 1.25;
+  letter-spacing: -.01em;
+  margin: 2rem 0 .2rem;
+  color: var(--color-text);
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Paired layout — a chart and its reading, side by side  (§2)
+   A subtle vertical divider separates them on desktop only.
+   ══════════════════════════════════════════════════════════════ */
+.duo {
+  display: grid;
+  grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+}
+.duo-wide { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); }
+.duo-main { min-width: 0; }
+.duo-side {
+  min-width: 0;
+  border-left: 1px solid var(--color-border);
+  padding-left: 2.25rem;
+}
+.duo-side-tight { display: flex; flex-direction: column; }
+.duo-side .kpis { grid-template-columns: 1fr 1fr; gap: 1.25rem 1.5rem; margin-bottom: .25rem; }
+.duo-side .kpi-value { font-size: 1.375rem; }
+.duo-side .note { margin-top: 1rem; }
+.duo-side .fig-s { margin-bottom: .9rem; }
+
+.mode-charts { display: grid; grid-template-columns: 1fr; gap: 2.5rem; align-items: start; }
+.mode-charts:has(#gap-block:not([hidden])) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.mode-charts > * { min-width: 0; }
+
+#gap-block { margin-top: 0; padding-top: 0; }
+#gap-block[hidden] { display: none; }
+#gap-block .fig-h, #mode-chart-h { font-size: .9375rem; }
+#gap-block .fig-s, #mode-chart-s { margin-bottom: 1rem; max-width: 66ch; }
+
+/* ══════════════════════════════════════════════════════════════
+   Field drawer
+   ══════════════════════════════════════════════════════════════ */
+.drawer {
+  position: relative;
+  margin-top: 2rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--color-border);
+}
+.drawer[hidden] { display: none; }
+.drawer-charts { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin-top: .5rem; }
+.drawer-close {
+  position: absolute; right: 0; top: 1.5rem;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  font-size: 1.05rem;
+  color: var(--color-muted);
+  cursor: pointer;
+  line-height: 1;
+  display: grid; place-items: center;
+}
+.drawer-close:hover { color: var(--color-text); border-color: var(--color-faint); background: var(--tint-neutral); }
+.drawer-eyebrow {
+  font-size: .6875rem; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--color-muted); margin: 0 0 .2rem;
+}
+.drawer h4 {
+  font-family: var(--font-display);
+  font-weight: 600; font-size: 1.25rem;
+  margin: 0 0 1.25rem; line-height: 1.2;
+  letter-spacing: -.01em;
+}
+.drawer-note {
+  font-size: .8125rem; color: var(--color-muted); line-height: 1.6;
+  margin: 1.25rem 0 0; padding-top: .85rem; border-top: 1px solid var(--color-grid);
+}
+.drawer-note:empty { display: none; }
+
+.mini-kpi { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-bottom: 1.5rem; }
+.mk { border-top: 2px solid var(--color-border); padding-top: .6rem; }
+.mk.uni { border-top-color: var(--color-university); }
+.mk.col { border-top-color: var(--color-college); }
+.mk-label {
+  font-size: .6875rem; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--color-muted);
+}
+.mk-row { display: flex; justify-content: space-between; gap: 1rem; font-size: .8125rem; margin-top: .3rem; }
+.mk-row span:last-child {
+  font-family: var(--font-mono); font-weight: 500;
+  color: var(--color-text); font-variant-numeric: tabular-nums;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   SVG text tokens  (§5, §7)
+   Nothing below 11px; axis ticks at 12px.
+   ══════════════════════════════════════════════════════════════ */
+/* Fill is deliberately NOT set here. Every SVG label sets its own fill
+   attribute in compare.js, and a CSS `fill` would silently win over that
+   attribute — which is how white in-bar values ended up muted grey.
+   These rules carry size, family and weight only. */
+.axis line   { stroke: var(--color-axis); }
+.axis path   { stroke: var(--color-axis); }
+.axis text   { font-size: 12px; font-family: var(--font-mono); }
+.grid line   { stroke: var(--color-grid); stroke-width: 1; }
+.row-label   { font-size: 13px; }
+.row-sub     { font-size: 12px; font-family: var(--font-body); }
+.col-head    { font-size: 11px; font-family: var(--font-body); font-weight: 600; letter-spacing: .06em; }
+/* Figures inside charts wear the body sans with tabular figures — a
+   monospace face makes commas and percent signs sit oddly at 12px. The
+   mono face is kept for axis ticks and the year readouts, where columns
+   of digits really do need to align. */
+.bar-val     { font-size: 12px; font-family: var(--font-body); font-weight: 600; font-variant-numeric: tabular-nums; }
+.inbar       { font-size: 13px; font-family: var(--font-body); font-weight: 600; font-variant-numeric: tabular-nums; }
+.axis-note   { font-size: 12px; font-family: var(--font-body); }
+.delta-label { font-size: 12px; font-family: var(--font-mono); font-weight: 600; }
+.end-label   { font-size: 13px; font-family: var(--font-body); font-weight: 600; }
+.end-label .val { font-variant-numeric: tabular-nums; }
+.year-chip   { font-size: 12px; font-family: var(--font-mono); font-weight: 600; }
+
+/* Series emphasis — driven by a class on the <g>, so hover and
+   keyboard focus reach exactly the same visual state. */
+.series { transition: opacity .12s ease, stroke-width .12s ease; }
+@media (prefers-reduced-motion: reduce) { .series { transition: none; } }
+.series-line { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.is-dim  { opacity: var(--line-dim); }
+.hit      { fill: transparent; stroke: none; }
+.hit-line { fill: none; stroke: transparent; }
+.pick-row { cursor: pointer; }
+.pick-row:focus { outline: none; }
+
+/* ══════════════════════════════════════════════════════════════
+   Tooltip  (§9)
+   One style for every visualisation: white, hairline border, 8px
+   radius, restrained shadow, dark text.
+   ══════════════════════════════════════════════════════════════ */
+.tooltip {
+  position: fixed;
+  z-index: 60;
+  pointer-events: none;
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(23, 33, 43, .10);
+  padding: .6rem .75rem;
+  font-size: .8125rem;
+  line-height: 1.5;
+  max-width: 270px;
+}
+.tooltip[hidden] { display: none; }
+.tooltip strong {
+  display: block;
+  font-size: .8125rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: .4rem;
+  padding-bottom: .35rem;
+  border-bottom: 1px solid var(--color-grid);
+}
+.t-row { display: flex; justify-content: space-between; align-items: baseline; gap: 1.25rem; }
+.t-row + .t-row { margin-top: .15rem; }
+.t-row span:first-child { color: var(--color-muted); display: flex; align-items: center; gap: .4rem; }
+.t-val {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--color-text);
+  font-variant-numeric: tabular-nums;
+}
+/* Line key, not a filled box — a swatch is data-weight ink at this size. */
+.t-key { width: 12px; height: 2px; display: inline-block; flex: none; border-radius: 1px; }
+.t-key.dia { width: 8px; height: 8px; transform: rotate(45deg); border-radius: 1px; }
+.t-rule { height: 1px; background: var(--color-grid); margin: .4rem 0; }
+.t-note { color: var(--color-muted); font-size: .75rem; margin-top: .35rem; line-height: 1.45; }
+
+/* ══════════════════════════════════════════════════════════════
+   Footer
+   ══════════════════════════════════════════════════════════════ */
+footer {
+  padding-block: 2rem 3.5rem;
+  margin-top: .5rem;
+}
+footer .note { border-top: 0; padding-top: 0; }
+
+.methodology { margin-top: 1.25rem; }
+.methodology summary {
+  font-size: .8125rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+  color: var(--color-university-dark);
+  cursor: pointer;
+  width: fit-content;
+  padding: .35rem 0;
+}
+.methodology summary:hover { color: var(--color-text); }
+.methodology-body {
+  margin-top: 1rem;
+  max-width: 80ch;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--panel-pad);
+}
+.methodology-body h5 {
+  font-size: .6875rem; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--color-university-dark);
+  margin: 1.5rem 0 .4rem;
+}
+.methodology-body h5:first-child { margin-top: 0; }
+.methodology-body p {
+  font-size: .875rem; color: var(--color-muted); line-height: 1.65; margin: 0;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Responsive  (§2 — divider removed, charts stacked)
+   ══════════════════════════════════════════════════════════════ */
+@media (max-width: 980px) {
+  .duo, .duo-wide { grid-template-columns: 1fr; gap: 1.75rem; }
+  .duo-side {
+    border-left: 0;
+    border-top: 1px solid var(--color-border);
+    padding-left: 0;
+    padding-top: 1.5rem;
+  }
+  .side-h { margin-top: 0; }
+}
+@media (max-width: 900px) {
+  .wrap { padding-inline: 1rem; }
+  .sec { padding: 20px 16px; border-radius: var(--radius-sm); }
+  .methodology-body { padding: 20px 16px; }
+  .mode-charts:has(#gap-block:not([hidden])) { grid-template-columns: 1fr; }
+  .drawer-charts { grid-template-columns: 1fr; gap: 1.5rem; }
+  .sec-head { flex-direction: column; align-items: stretch; }
+  .hero { padding: 3rem 0 2rem; }
+  .bar-inner { gap: .75rem 1.25rem; }
+  .year-range { width: 100%; min-width: 150px; }
+  .year-control { width: 100%; }
+  .dash-nav { display: none; }
+}
+@media (max-width: 560px) {
+  .kpis { grid-template-columns: 1fr 1fr; gap: 1.25rem 1.25rem; }
+  .mini-kpi { grid-template-columns: 1fr; }
+  .kpi-value { font-size: 1.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Forced colours — the redundant shape cues survive, colour does not
+   ══════════════════════════════════════════════════════════════ */
+@media (forced-colors: active) {
+  .sec, .tooltip, .methodology-body { border: 1px solid CanvasText; }
+  :focus-visible { outline: 3px solid Highlight; }
+}
+
+@media (max-width: 900px) {
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   EXPLORE, SELECTION STATE AND LINK HONESTY
+
+   Three related pieces added in the interaction pass:
+
+   1. `.explore` — entry points phrased as questions rather than a filter
+      panel. Each control reaches only the charts whose source tables
+      carry that dimension.
+   2. `.sel-bar` — the persistent selected-field state, always visible
+      while a selection exists and always clearable.
+   3. `.link-note` / `.only-tag` — where a selection or a degree cannot
+      cross into a chart, the chart says so instead of pretending.
+   ══════════════════════════════════════════════════════════════════════ */
+
+/* ── Explore ─────────────────────────────────────────────────────── */
+.explore {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--panel-shadow);
+  padding: 20px var(--panel-pad) 22px;
+  margin-bottom: 1.5rem;
+}
+.explore-h {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.125rem;
+  letter-spacing: -.01em;
+  margin: 0 0 1rem;
+  color: var(--color-text);
+}
+.explore-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 1rem 1.5rem;
+  align-items: start;
+}
+.explore-jumps-q { grid-column: span 2; min-width: 0; }
+@media (max-width: 780px) { .explore-jumps-q { grid-column: auto; } }
+
+.explore-q { min-width: 0; display: flex; flex-direction: column; gap: .4rem; }
+.explore-q > label,
+.explore-q > .explore-label {
+  font-size: .6875rem;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.explore-select,
+.combo-input {
+  width: 100%;
+  padding: .5rem .6rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  font: inherit;
+  font-size: .875rem;
+  color: var(--color-text);
+  line-height: 1.3;
+}
+.explore-select:hover, .combo-input:hover { border-color: var(--color-faint); }
+.explore-select:focus-visible, .combo-input:focus-visible { border-color: var(--color-university); }
+
+.explore-jumps { display: flex; flex-wrap: wrap; gap: .4rem; }
+.explore-jumps button {
+  appearance: none;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  border-radius: 999px;
+  padding: .45rem .8rem;
+  font: inherit;
+  font-size: .8125rem;
+  font-weight: 500;
+  color: var(--color-text);
+  cursor: pointer;
+  line-height: 1.2;
+}
+.explore-jumps button:hover {
+  border-color: var(--color-university);
+  background: var(--tint-university);
+  color: var(--color-university-dark);
+}
+.explore-jumps button:active { background: var(--tint-neutral); }
+
+.explore-note {
+  font-size: .8125rem;
+  color: var(--color-muted);
+  margin: .9rem 0 0;
+  max-width: 90ch;
+  line-height: 1.55;
+}
+.explore-note:empty { display: none; }
+
+/* ── Persistent selected-field state ─────────────────────────────── */
+.sel-bar {
+  border-top: 1px solid var(--color-border);
+  background: var(--tint-neutral);
+}
+.sel-bar[hidden] { display: none; }
+.sel-bar-inner {
+  display: flex;
+  align-items: center;
+  gap: .6rem 1rem;
+  flex-wrap: wrap;
+  padding-block: .55rem;
+}
+.sel-bar-label {
+  font-size: .6875rem;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+.sel-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  padding: .25rem .3rem .25rem .6rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-university);
+  border-radius: 999px;
+  font-size: .875rem;
+  font-weight: 600;
+  color: var(--color-university-dark);
+}
+.sel-clear {
+  appearance: none;
+  border: 0;
+  background: none;
+  width: 20px; height: 20px;
+  border-radius: 50%;
+  display: grid; place-items: center;
+  font-size: 1rem; line-height: 1;
+  color: var(--color-muted);
+  cursor: pointer;
+}
+.sel-clear:hover { background: var(--tint-university); color: var(--color-university-dark); }
+.sel-bar-note {
+  font-size: .8125rem;
+  color: var(--color-muted);
+  flex: 1 1 22ch;
+  min-width: 0;
+}
+
+/* ── "No comparable field here" and "Bachelor only" ──────────────── */
+.link-note {
+  font-size: .8125rem;
+  color: var(--color-instruction-dark, var(--color-muted));
+  background: var(--color-instruction-bg, var(--tint-neutral));
+  border: 1px solid var(--color-instruction-border, var(--color-border));
+  border-radius: var(--radius-sm);
+  padding: .55rem .7rem;
+  margin: 0 0 1rem;
+  max-width: 90ch;
+  line-height: 1.5;
+}
+.link-note[hidden] { display: none; }
+
+.only-tag {
+  display: inline-block;
+  margin-left: .4rem;
+  padding: .1rem .4rem;
+  border: 1px solid var(--color-border);
+  border-radius: 3px;
+  background: var(--tint-neutral);
+  font-size: .6875rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  vertical-align: 1px;
+}
+
+/* ── Missing-year notice ─────────────────────────────────────────── */
+.year-gap {
+  display: flex;
+  align-items: baseline;
+  gap: .6rem;
+  flex-wrap: wrap;
+  font-size: .8125rem;
+  color: var(--color-instruction-dark, var(--color-muted));
+  background: var(--color-instruction-bg, var(--tint-neutral));
+  border: 1px solid var(--color-instruction-border, var(--color-border));
+  border-radius: var(--radius-sm);
+  padding: .5rem .7rem;
+  margin: 0 0 1rem;
+  max-width: 90ch;
+}
+.year-gap[hidden] { display: none; }
+.year-gap button {
+  appearance: none;
+  border: 1px solid currentColor;
+  background: var(--color-surface);
+  border-radius: 999px;
+  padding: .2rem .6rem;
+  font: inherit;
+  font-size: .75rem;
+  font-weight: 600;
+  color: inherit;
+  cursor: pointer;
+}
+.year-gap button:hover { background: var(--tint-university); }
+
+/* ── Drawer additions ────────────────────────────────────────────── */
+.drawer-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  flex-wrap: wrap;
+  padding-right: 2.5rem;
+}
+.drawer-head h4 { margin-bottom: 0; }
+.drawer-head .sortbar { margin-bottom: 0; }
+
+.drawer-range-note {
+  font-size: .8125rem;
+  color: var(--color-muted);
+  margin: .6rem 0 1.1rem;
+  max-width: 92ch;
+  line-height: 1.55;
+}
+.drawer-range-note:empty { display: none; }
+
+/* One descriptive sentence about the selected year — no causal claim. */
+.drawer-insight {
+  font-size: .9375rem;
+  color: var(--color-text);
+  line-height: 1.55;
+  margin: 0 0 1.5rem;
+  padding-left: .85rem;
+  border-left: 3px solid var(--color-university);
+  max-width: 86ch;
+}
+.drawer-insight:empty { display: none; }
+
+.mk-row .mk-help {
+  border-bottom: 1px dotted var(--color-faint);
+  cursor: help;
+}
+
+/* ── Chart-level focus + context ─────────────────────────────────── */
+.pick-row { transition: opacity .14s ease; }
+@media (prefers-reduced-motion: reduce) { .pick-row { transition: none; } }
+.sel-chip-val { font-weight: 600; font-variant-numeric: tabular-nums; }
+
+
+/* ── Narrow screens: keep the bar sticky, but keep it small ──────────
+   The control row plus the selected-field row was taking a third of a
+   phone viewport. The chip stays (it is the persistent state); its
+   explanatory sentence moves into the charts' own notes, which say the
+   same thing where it matters. */
+@media (max-width: 900px) {
+  .bar-inner { padding-block: .5rem; gap: .5rem .9rem; }
+  .key { gap: .9rem; }
+  .key-item { font-size: .8125rem; }
+  .year-control { gap: .4rem .6rem; }
+  .year-control label { flex: 0 0 auto; }
+  .year-range { flex: 1 1 100%; order: 3; }
+  .year-num { padding: .2rem .35rem; font-size: .75rem; width: 4.4em; }
+  .year-output { font-size: .8125rem; min-width: 0; }
+  .sel-bar-inner { padding-block: .4rem; }
+  .sel-bar-note { display: none; }
+  .sel-chip { font-size: .8125rem; }
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   THE "?" AFFORDANCE
+
+   Definitions, caveats and provenance sit behind one small button per
+   section instead of standing permanently beside the charts. The chart
+   stays the thing you look at; the explanation is one click away and
+   the same click away everywhere.
+   ══════════════════════════════════════════════════════════════════════ */
+.info-dot {
+  appearance: none;
+  margin-left: .45rem;
+  width: 20px; height: 20px;
+  padding: 0;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  background: var(--color-surface);
+  color: var(--color-muted);
+  font-family: var(--font-body);
+  font-size: .75rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  vertical-align: middle;
+  display: inline-grid;
+  place-items: center;
+  transform: translateY(-2px);
+}
+.info-dot:hover {
+  border-color: var(--color-university);
+  color: var(--color-university-dark);
+  background: var(--tint-university);
+}
+.info-dot[aria-expanded="true"] {
+  border-color: var(--color-university);
+  background: var(--color-university);
+  color: #fff;
+}
+
+.info-panel {
+  margin: .85rem 0 1.25rem;
+  padding: 1rem 1.1rem;
+  background: var(--tint-neutral);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  max-width: 86ch;
+}
+.info-panel p {
+  margin: 0;
+  font-size: .8125rem;
+  line-height: 1.6;
+  color: var(--color-muted);
+}
+.info-panel p + p { margin-top: .6rem; }
+.info-panel p:empty { display: none; }
+.info-panel strong { color: var(--color-text); font-weight: 600; }
+
+/* ── Focus + context ──────────────────────────────────────────────
+   Marks recede, names do not. Fading a whole row takes its label down
+   with it, and a column of ghost-grey names reads as broken rather than
+   as background. Set on the marks in JS; these keep the transition and
+   the guarantee that a label is never faded by a stylesheet. */
+.pick-row rect, .pick-row circle, .pick-row path, .pick-row line,
+.pick-row text.bar-val {
+  transition: opacity .14s ease;
+}
+.pick-row.is-context text.row-label { opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .pick-row rect, .pick-row circle, .pick-row path, .pick-row line,
+  .pick-row text.bar-val { transition: none; }
+}
+
+
+/* ══════════════════════════════════════════════════════════════════════
+   EMPTY STATE
+
+   Shown in a chart's own place when the selected year has nothing to
+   draw. It replaces the marks — a chart that quietly keeps the previous
+   year's bars under a new year's heading is worse than an empty one —
+   and it carries the way out rather than a paragraph explaining itself.
+   ══════════════════════════════════════════════════════════════════════ */
+.chart-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .35rem;
+  min-height: 220px;
+  padding: 2rem 1.25rem;
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-sm);
+  background: repeating-linear-gradient(
+    135deg,
+    var(--color-surface) 0 10px,
+    var(--tint-neutral) 10px 20px);
+  text-align: center;
+}
+.chart-empty-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+.chart-empty-detail {
+  margin: 0;
+  font-size: .8125rem;
+  color: var(--color-muted);
+}
+.chart-empty-action {
+  appearance: none;
+  margin-top: .6rem;
+  padding: .45rem .9rem;
+  border: 1px solid var(--color-university);
+  border-radius: 999px;
+  background: var(--color-surface);
+  font: inherit;
+  font-size: .8125rem;
+  font-weight: 600;
+  color: var(--color-university-dark);
+  cursor: pointer;
+}
+.chart-empty-action:hover { background: var(--tint-university); }
+
+/* The drawer's period line is now a short span of years, set as data. */
+.drawer-range-note {
+  font-family: var(--font-mono);
+  font-size: .8125rem;
+  color: var(--color-muted);
+  margin: .5rem 0 1.25rem;
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   RANGE BRUSHING
+
+   The year control answers "how many in this year". Dragging across the
+   timeline answers "how much did this change between these years" — a
+   question a single-year dashboard cannot ask at all. The readout below
+   reports the two endpoints and the change between them, nothing fitted
+   or smoothed.
+   ══════════════════════════════════════════════════════════════════════ */
+.range-brush .selection { stroke-width: 1; }
+.range-brush .overlay { cursor: crosshair; }
+
+.range-readout {
+  margin: .25rem 0 1.25rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--tint-neutral);
+  overflow: hidden;
+  max-width: 62ch;
+}
+.range-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .5rem .8rem;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+.range-span {
+  font-family: var(--font-mono);
+  font-size: .8125rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+.range-clear {
+  appearance: none;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  border-radius: 999px;
+  padding: .2rem .6rem;
+  font: inherit;
+  font-size: .75rem;
+  font-weight: 600;
+  color: var(--color-muted);
+  cursor: pointer;
+}
+.range-clear:hover { color: var(--color-text); border-color: var(--color-faint); }
+
+.range-rows { padding: .5rem .8rem .65rem; }
+.range-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: baseline;
+  gap: .75rem;
+  padding: .25rem 0;
+  font-size: .875rem;
+}
+.range-row + .range-row { border-top: 1px solid var(--color-grid); }
+.range-name { color: var(--color-text); display: flex; align-items: center; gap: .45rem; }
+.range-name::before {
+  content: '';
+  width: 10px; height: 10px;
+  flex: none;
+}
+.range-row.uni .range-name::before { background: var(--color-university); border-radius: 50%; }
+.range-row.col .range-name::before { background: var(--color-college); transform: rotate(45deg); }
+.range-values {
+  font-family: var(--font-mono);
+  font-size: .8125rem;
+  color: var(--color-muted);
+  font-variant-numeric: tabular-nums;
+}
+.range-delta {
+  font-family: var(--font-mono);
+  font-size: .875rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  min-width: 5.5em;
+  text-align: right;
+}
+.range-row.uni .range-delta { color: var(--color-university-dark); }
+.range-row.col .range-delta { color: var(--color-college-dark); }
+
+@media (max-width: 560px) {
+  .range-row { grid-template-columns: 1fr auto; }
+  .range-values { grid-column: 1 / -1; }
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   OVERVIEW BOARD
+
+   Three paired-column panels across the top, two dumbbell panels below,
+   and a summary rail down the right spanning both rows. Six content
+   columns make that arithmetic exact: 2 + 2 + 2 on the first row,
+   3 + 3 on the second.
+
+   The overview is a section but not a numbered one: it summarises the
+   numbered sections rather than being another of them, so it neither
+   takes a numeral nor advances the counter the sections below use.
+   ══════════════════════════════════════════════════════════════════════ */
+.overview-sec { counter-increment: none; }
+.overview-sec > .sec-head:first-child h3::before,
+.overview-sec > h3:first-child::before { content: none; }
+
+.ovd-note {
+  margin: 0 0 1.375rem;
+  padding: .8125rem 1rem;
+  max-width: 92ch;
+  font-size: .8125rem;
+  line-height: 1.55;
+  color: var(--color-instruction-dark);
+  background: var(--color-instruction-bg);
+  border: 1px solid var(--color-instruction-border);
+  border-radius: var(--radius-sm);
+}
+.ovd-note strong { font-weight: 700; }
+
+.ovb-board {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr)) 258px;
+  gap: 1.25rem 1.5rem;
+  align-items: start;
+}
+.ovb-panel.is-column   { grid-column: span 2; }
+.ovb-panel.is-dumbbell { grid-column: span 3; }
+.ovb-rail { grid-column: 7; grid-row: 1 / 3; }
+
+@media (max-width: 1180px) {
+  .ovb-board { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .ovb-rail { grid-column: 1 / -1; grid-row: auto; }
+}
+@media (max-width: 820px) {
+  .ovb-panel.is-column, .ovb-panel.is-dumbbell { grid-column: 1 / -1; }
+}
+
+/* ── a measure panel ── */
+.ovb-panel {
+  appearance: none;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  min-width: 0;
+  background: none;
+  border: 0;
+  border-top: 1px solid var(--color-border);
+  padding: .8125rem 0 0;
+  border-radius: 4px;
+  transition: background .14s ease, border-color .14s ease;
+}
+.ovb-panel:hover,
+.ovb-panel.is-flagged {
+  background: var(--tint-zebra);
+  border-top-color: var(--color-utility-line);
+}
+.ovb-panel:focus-visible { outline: var(--focus-ring); outline-offset: 2px; }
+
+.ovb-name {
+  margin: 0 0 1px;
+  font-size: .875rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+.ovb-unit {
+  margin: 0 0 .25rem;
+  font-size: .6875rem;
+  color: var(--color-faint);
+  line-height: 1.4;
+}
+.ovb-chart { width: 100%; }
+
+/* Figures in the figure face, tabular so a pair lines up optically. */
+.ovb-val, .ovb-ratio { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.ovb-who, .ovb-gap { font-family: var(--font-body); }
+
+/* ── the summary rail ──
+   Deliberately not a chart: nothing in it encodes magnitude. */
+.ovb-rail {
+  border-left: 1px solid var(--color-border);
+  padding-left: 1.5rem;
+  align-self: stretch;
+}
+@media (max-width: 1180px) {
+  .ovb-rail {
+    border-left: 0;
+    border-top: 1px solid var(--color-border);
+    padding-left: 0;
+    padding-top: 1.25rem;
+  }
+}
+.ovb-rail-title {
+  margin: 0 0 .5rem;
+  font-family: var(--font-display);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+.ovb-glance { margin: 0; font-size: .875rem; color: var(--color-muted); }
+.ovb-glance-n { font-family: var(--font-mono); font-weight: 700; font-size: 1.25rem; }
+.ovb-glance-sub {
+  margin: .125rem 0 1.125rem;
+  font-size: .6875rem;
+  color: var(--color-faint);
+  line-height: 1.4;
+}
+.ovb-rail-group {
+  margin: 0 0 .375rem;
+  font-family: var(--font-mono);
+  font-size: .65625rem;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--color-utility-soft);
+}
+.ovb-rail-list { list-style: none; margin: 0 0 1.125rem; padding: 0; }
+.ovb-rail-row {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .3125rem .375rem;
+  margin-left: -.375rem;
+  border-radius: 4px;
+  font-size: .78125rem;
+  cursor: pointer;
+  transition: background .12s ease;
+}
+.ovb-rail-row:hover { background: var(--tint-hover); }
+.ovb-rail-row:focus-visible { outline: var(--focus-ring); outline-offset: 1px; }
+/* The badge carries the same circle and diamond the charts use, so the
+   rail is keyed to the marks by shape as well as by colour. */
+.ovb-badge { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.ovb-badge.is-col { border-radius: 2px; transform: rotate(45deg); width: 9px; height: 9px; }
+.ovb-rail-name { flex: 1 1 auto; min-width: 0; color: var(--color-text); }
+.ovb-rail-who { font-weight: 700; white-space: nowrap; }
+.ovb-rail-note {
+  margin: 0;
+  padding-top: .75rem;
+  border-top: 1px solid var(--color-grid);
+  font-size: .6875rem;
+  line-height: 1.45;
+  color: var(--color-faint);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ovb-panel, .ovb-rail-row { transition: none; }
+}

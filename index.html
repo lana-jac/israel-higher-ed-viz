@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>University vs College — Israeli Higher Education</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-main">
+      <p class="eyebrow">Central Bureau of Statistics · 2024/25</p>
+      <h1>University vs College</h1>
+      <p class="hero-q">Who comes out ahead — and on what?</p>
+    </div>
+    <p class="standfirst">
+      Comparing universities and academic colleges across access, demand,
+      representation, and degree outcomes. The result depends on the measure.
+    </p>
+  </div>
+</header>
+
+<div class="sticky-bar">
+  <div class="wrap bar-inner">
+    <div class="key">
+      <span class="key-item"><i class="sw sw-uni"></i>University</span>
+      <span class="key-item"><i class="sw sw-col"></i>Academic college</span>
+    </div>
+    <nav class="dash-nav" aria-label="Dashboards">
+      <a href="#dash1-label">Dashboard 1</a>
+      <a href="#dash2-label">Dashboard 2</a>
+      <a href="#dash3-label">Dashboard 3</a>
+    </nav>
+    <div class="year-control">
+      <label for="year">Year</label>
+      <input type="range" id="year" class="year-range" min="2008" max="2024" step="1" value="2024">
+      <input type="number" id="year-num" class="year-num" min="2008" max="2024" step="1" value="2024"
+             aria-label="Enter an academic year">
+      <output id="year-out" class="year-output" for="year">2024/25</output>
+    </div>
+  </div>
+  <!-- Persistent selected-field state. Always visible while a field is
+       selected, always clearable, and honest about whether the selection
+       carries into every chart. -->
+  <div class="sel-bar" id="sel-bar" hidden>
+    <div class="wrap sel-bar-inner">
+      <span class="sel-bar-label">Selected field</span>
+      <span class="sel-chip" id="sel-chip">
+        <span id="sel-chip-name"></span>
+        <button type="button" class="sel-clear" id="sel-clear"
+                aria-label="Clear the selected field (Escape)">×</button>
+      </span>
+      <span class="sel-bar-note" id="sel-bar-note"></span>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+<p class="page-intro affordance">
+  <span class="affordance-text">Choose a year above—or select a time-series point—to update the dashboard.</span>
+</p>
+
+<!-- EXPLORE — entry points by question, not a filter panel.
+     Each control only reaches the charts whose source tables actually
+     carry that dimension; nothing here cross-filters one table by
+     another. -->
+<section class="explore" aria-labelledby="explore-h">
+  <h2 class="explore-h" id="explore-h">What do you want to explore?</h2>
+  <div class="explore-row">
+    <div class="explore-q">
+      <label for="explore-field">A field of study</label>
+      <select id="explore-field" class="explore-select">
+        <option value="">Choose a field…</option>
+      </select>
+    </div>
+
+    <div class="explore-q">
+      <label for="explore-degree">Bachelor vs Master</label>
+      <select id="explore-degree" class="explore-select">
+        <option value="Bachelor">Bachelor</option>
+        <option value="Master">Master</option>
+      </select>
+    </div>
+
+    <div class="explore-q">
+      <label for="explore-population">Population</label>
+      <select id="explore-population" class="explore-select">
+        <option value="all">All students</option>
+        <option value="arab">Arab students</option>
+      </select>
+    </div>
+
+    <div class="explore-q explore-jumps-q">
+      <span class="explore-label" id="jump-label">Or go straight to</span>
+      <div class="explore-jumps" role="group" aria-labelledby="jump-label">
+        <button type="button" data-jump="mode">Demand &amp; admission pressure</button>
+        <button type="button" data-jump="arab">Arab representation</button>
+        <button type="button" data-jump="rec">Graduation patterns</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="dash-head">
+  <p class="dash-label" id="dash1-label">Dashboard 1</p>
+  <h2 class="dash-title">System Overview &amp; Enrollment</h2>
+  <p class="dash-dek">How large is each sector, and how has that changed? The summary sets out where each one stands across the whole study before the detail begins.</p>
+</div>
+
+<!-- OVERVIEW — six headline measures for the selected year, each on its
+     own scale. No composite score: the measures count different things,
+     and the answer to "which sector is ahead" is genuinely different
+     depending on which one you read. Each strip links to the section
+     that examines it properly, so this doubles as navigation. -->
+<section class="sec overview-sec" id="sec-overview" aria-labelledby="overview-h">
+  <div class="sec-head">
+    <div>
+      <h3 id="overview-h"><span id="overview-title">Summary</span><button type="button" class="info-dot" aria-expanded="false" aria-controls="info-overview" aria-label="About this chart">?</button></h3>
+      <p class="sub" id="overview-sub">Six measures for the selected year — the answer changes with the measure</p>
+    </div>
+  </div>
+  <div class="info-panel" id="info-overview" hidden>
+    <p>This panel does not follow the year control. It is the standing finding
+    of the whole study: each measure averaged over every year in which both
+    sectors report it, so there is nothing here for a year to change.</p>
+    <p><strong>Why two chart forms.</strong> A count and a rate are not the
+    same kind of number. Enrolment and degrees are counts, so they are plotted
+    as themselves — a column's height is the quantity, and each has its own
+    axis from zero because the three are of different orders and one shared
+    axis would flatten the smaller two. Acceptance rate and Arab representation
+    are rates measured inside each sector, so they are plotted on the full
+    0–100% frame, where the distance between the two marks is the gap in
+    points. Putting a count and a rate on one scale would be meaningless, so
+    they never share one.</p>
+    <p><strong>Acceptance rate</strong> is accepted-and-enrolled candidates as
+    a share of all candidates. It counts people who were accepted <em>and</em>
+    took up the place: someone accepted somewhere they did not attend does not
+    appear, so this sits below a pure offer rate. It is the only derived figure
+    here — the tables publish a ratio per field but no sector-wide row, so the
+    counts are summed before dividing. Averaging the published per-field ratios
+    instead would weight a 200-candidate field like a 20,000-candidate one, and
+    those published ratios are never recalculated.</p>
+    <p><strong>Why the window starts at 2008/09.</strong> The measures begin in
+    different years — degrees in 1979, enrolment in 1984, representation in
+    1999, the demand tables only in 2008 — and academic colleges barely existed
+    before the mid-1990s. Averaging each measure over its own full history would
+    compare a bachelor figure drawn largely from an era with one sector in it
+    against a figure drawn entirely from the modern era. The window used here is
+    the intersection, so all five averages describe one era.</p>
+    <p><strong>Why the summary says "higher" and not "leads".</strong> For
+    three of the five the two are interchangeable. For the acceptance rate they
+    are not: a sector that accepts a larger share of its candidates is less
+    selective, and calling that a lead would turn a direction into a verdict
+    the data does not support. The measures are never combined into a score
+    either — the answer changes with the measure, and that is the finding.</p>
+  </div>
+  <div id="chart-overview" class="chart"></div>
+</section>
+
+<!-- 1 · ENTRY -->
+<section class="sec" id="sec-entry" aria-labelledby="entry-h">
+  <div class="sec-head">
+    <div>
+      <h3 id="entry-h">Enrollment by Institution Type<button type="button" class="info-dot" aria-expanded="false" aria-controls="info-entry" aria-label="About this chart">?</button></h3>
+      <p class="sub" id="entry-sub">Bachelor students enrolled in universities and academic colleges, 1984/85–2024/25</p>
+      <div class="info-panel" id="info-entry" hidden>
+        <p>Students enrolled in a given year, not new entrants. Universities here means
+        universities only; colleges of education and the Open University are excluded
+        throughout, including from every denominator.</p>
+      </div>
+    </div>
+    <div class="seg" id="entry-degree" role="group" aria-labelledby="entry-h">
+      <button type="button" class="is-active" data-v="Bachelor">Bachelor</button>
+      <button type="button" data-v="Master">Master</button>
+    </div>
+  </div>
+  <p class="affordance">
+    <span class="affordance-text">Hover or focus to isolate a line. Select a point to change the year, or drag across the chart to compare a range of years.</span>
+  </p>
+  <div id="chart-entry-line" class="chart"></div>
+  <!-- Filled by the brush: the change across a dragged span of years,
+       rather than the level in a single year. -->
+  <div class="range-readout" id="entry-range" hidden>
+    <div class="range-head">
+      <span class="range-span" id="entry-range-span"></span>
+      <button type="button" class="range-clear" id="entry-range-clear">Clear range</button>
+    </div>
+    <div class="range-rows" id="entry-range-rows"></div>
+  </div>
+
+</section>
+
+<div class="dash-head" id="dash2-head">
+  <p class="dash-label" id="dash2-label">Dashboard 2</p>
+  <h2 class="dash-title">Fields &amp; Demand</h2>
+  <p class="dash-dek">What do the two institution types teach, what do applicants choose, and how does demand compare with the places available?</p>
+</div>
+
+<!-- 2 · FIELDS -->
+<section class="sec" id="sec-fields" aria-labelledby="fields-h">
+  <h3 id="fields-h">How Do Universities and Colleges Differ by Field?<button type="button" class="info-dot" aria-expanded="false" aria-controls="info-fields" aria-label="About this chart">?</button></h3>
+  <p class="sub">Share of each institution type's first-year students by field
+    <span class="only-tag">Bachelor only</span></p>
+  <div class="info-panel" id="info-fields" hidden>
+    <p>Each institution type is measured against its own first-year total, so the two
+    sides are comparable even though the sectors are different sizes.</p>
+    <p>This chart groups Arts, General humanities and Languages &amp; regional studies
+    into a single Humanities row. The applicant charts keep them apart, so a selection
+    cannot travel between the two in either direction.</p>
+    <p>In the scatter, a point's <strong>position</strong> carries both shares and its
+    distance from the diagonal is how lopsided the field is. Colour only repeats the
+    direction the diagonal already shows — gold for a field that leans to colleges,
+    teal for one that leans to universities. Selecting a point selects the same field
+    in the bars, and the other way round.</p>
+  </div>
+  <p class="affordance">
+    <span class="affordance-text">Select a field to open its history.</span>
+  </p>
+  <p class="link-note" id="fields-link-note" hidden></p>
+  <div class="duo duo-wide">
+    <div class="duo-main">
+      <p class="fig-h">Each field, side by side</p>
+      <p class="fig-s">The share of first-year students in every field, at each institution type</p>
+      <div id="chart-fields" class="chart"></div>
+    </div>
+    <aside class="duo-side">
+      <p class="fig-h">Which side is each field's home?</p>
+      <p class="fig-s">The same two shares as one position. Points above the diagonal lean to colleges, below it to universities.</p>
+      <div id="chart-field-scatter" class="chart"></div>
+    </aside>
+  </div>
+</section>
+
+<!-- 3 · DEMAND / PRESSURE -->
+<section class="sec" id="sec-mode" aria-labelledby="mode-title">
+  <div class="sec-head">
+    <div>
+      <h3><span id="mode-title"></span><button type="button" class="info-dot" aria-expanded="false" aria-controls="info-mode" aria-label="About this chart">?</button></h3>
+      <p class="sub"><span id="mode-sub"></span><span class="only-tag">Bachelor only</span></p>
+    </div>
+    <div class="sortbar">
+      <span id="mode-label">View</span>
+      <div class="seg" id="mode" role="group" aria-labelledby="mode-label">
+        <button type="button" class="is-active" data-mode="demand">Demand</button>
+        <button type="button" data-mode="pressure">Admission pressure</button>
+      </div>
+    </div>
+  </div>
+  <div class="info-panel" id="info-mode" hidden>
+    <p id="mode-read"></p>
+    <p><strong>Admission pressure</strong> is candidates per accepted-and-enrolled
+    student, as published. It reflects how many places were on offer, not academic
+    selectivity. Hollow marks flag fields with fewer than 200 candidates, where the
+    ratio rests on very few places.</p>
+    <p>Candidates are counted by first preference and are not the same population as
+    the first-year students in the chart above; there is no valid conversion between
+    them and none is computed.</p>
+  </div>
+  <p class="affordance">
+    <span class="affordance-text">Select a field to open its history.</span>
+  </p>
+  <p class="link-note" id="mode-link-note" hidden></p>
+  <div class="mode-charts">
+    <div>
+      <p class="fig-h" id="mode-chart-h" hidden>Applicants per Place, by Field</p>
+      <p class="fig-s" id="mode-chart-s" hidden>Universities against academic colleges, same field</p>
+      <div id="chart-mode" class="chart"></div>
+      <p class="note coverage" id="mode-coverage"></p>
+    </div>
+    <div id="gap-block" hidden>
+      <p class="fig-h">Where Is the Gap Between Institution Types Widest?</p>
+      <p class="fig-s">The same two numbers, subtracted: applicants per place at universities minus academic colleges</p>
+      <div id="chart-gap" class="chart"></div>
+      <p class="fig-s">The difference between institution types, not the level of pressure itself.</p>
+    </div>
+  </div>
+  <aside class="drawer" id="drawer" hidden>
+    <button class="drawer-close" id="drawer-close" type="button" aria-label="Close the selected field">×</button>
+    <div class="drawer-head">
+      <div>
+        <p class="drawer-eyebrow">Selected field</p>
+        <h4 id="drawer-title"></h4>
+      </div>
+      <!-- The comparison window. Default is the period both institution
+           types report, because this drawer exists to compare them. -->
+      <div class="sortbar" id="drawer-range-bar" hidden>
+        <span id="range-label">Period</span>
+        <div class="seg" id="drawer-range" role="group" aria-labelledby="range-label">
+          <button type="button" class="is-active" data-range="comparable">Comparable period</button>
+          <button type="button" data-range="full">Full history</button>
+        </div>
+      </div>
+    </div>
+    <p class="drawer-range-note" id="drawer-range-note"></p>
+    <p class="year-gap" id="drawer-year-gap" hidden>
+      <span class="year-gap-text"></span>
+      <button type="button"></button>
+    </p>
+    <div class="mini-kpi" id="drawer-kpi"></div>
+    <div class="drawer-charts">
+      <div>
+        <p class="fig-h">How Has Demand for This Field Changed?</p>
+        <p class="fig-s">Share of the institution type's candidates</p>
+        <div id="chart-detail-a" class="chart"></div>
+      </div>
+      <div>
+        <p class="fig-h">Where Has Admission Been More Competitive?</p>
+        <p class="fig-s">Admission pressure — candidates per accepted-and-enrolled student</p>
+        <div id="chart-detail-b" class="chart"></div>
+      </div>
+    </div>
+    <p class="drawer-note" id="drawer-note"></p>
+  </aside>
+</section>
+
+<div class="dash-head" id="dash3-head">
+  <p class="dash-label" id="dash3-label">Dashboard 3</p>
+  <h2 class="dash-title">Representation &amp; Degree Distribution</h2>
+  <p class="dash-dek">How are Arab students represented at each institution type, does that representation hold at advanced degrees, and where are students graduating from?</p>
+</div>
+
+<!-- 4 · ARAB REPRESENTATION: over time, and up the degree ladder -->
+<section class="sec" id="sec-arab" aria-labelledby="arab-h">
+  <div class="sec-head">
+    <div>
+      <h3 id="arab-h">Where Are Arab Students Represented?<button type="button" class="info-dot" aria-expanded="false" aria-controls="info-arab" aria-label="About this chart">?</button></h3>
+      <p class="sub">Arab students as a share of all students at that institution type, by academic year</p>
+    </div>
+    <div class="sortbar">
+      <span id="deg-label">Degree</span>
+      <div class="seg" id="arab-degree" role="group" aria-labelledby="deg-label">
+        <button type="button" class="is-active" data-deg="Bachelor">Bachelor</button>
+        <button type="button" data-deg="Master">Master's</button>
+      </div>
+    </div>
+  </div>
+
+  <p class="year-gap" id="arab-year-gap" hidden>
+    <span class="year-gap-text"></span>
+    <button type="button"></button>
+  </p>
+
+  <div class="duo">
+    <div class="duo-main">
+      <p class="affordance">
+        <span class="affordance-text">Darker cells mean a higher share. Select a year to update the dashboard.</span>
+      </p>
+      <div id="chart-heat" class="chart"></div>
+
+      <h4 class="fig-h" id="arab-trend-h">Is Arab Representation Rising?</h4>
+      <p class="fig-s">The same shares as a line, read precisely year to year</p>
+      <div id="chart-arab-trend" class="chart"></div>
+    </div>
+
+    <aside class="duo-side">
+      <div class="kpis kpis-stack" id="arab-kpis"></div>
+
+      <h4 class="side-h">Does Representation Hold at Advanced Degrees?</h4>
+      <p class="fig-s" id="ladder-sub"></p>
+      <div id="chart-ladder" class="chart"></div>
+    </aside>
+  </div>
+
+  <div class="info-panel" id="info-arab" hidden>
+    <p>Shares use the total for that institution type and degree level.</p>
+    <p id="heat-note"></p>
+    <p>Representation is reported by institution type and degree level only, never by
+    field, so it cannot be combined with the field charts above.</p>
+    <p>Bachelor's and master's are separate populations measured in the same year, not
+    one cohort moving through degrees.</p>
+  </div>
+</section>
+
+<!-- 5 · DEGREE RECIPIENTS -->
+<section class="sec" id="sec-rec" aria-labelledby="rec-h">
+  <h3 id="rec-h">Where Are Students Graduating From?<button type="button" class="info-dot" aria-expanded="false" aria-controls="info-rec" aria-label="About this chart">?</button></h3>
+  <p class="sub">Bachelor degrees awarded each year, by institution type
+    <span class="only-tag">Bachelor only</span></p>
+  <div class="info-panel" id="info-rec" hidden>
+    <p>Counts of degrees awarded, not completion rates — nothing here divides graduates
+    by the students who started.</p>
+    <p>This section has its own year control because its record begins in 1979/80,
+    earlier than the shared control can reach. Shares compare universities and academic
+    colleges only.</p>
+  </div>
+
+  <div class="year-control local">
+    <label for="rec-year">Selected year</label>
+    <input type="range" id="rec-year" class="year-range" step="1">
+    <input type="number" id="rec-year-num" class="year-num" step="1" aria-label="Enter a year for degree data">
+    <output id="rec-year-out" class="year-output" for="rec-year"></output>
+  </div>
+  <p class="affordance">
+    <span class="affordance-text">Use the slider or select a point to change this chart’s year.</span>
+  </p>
+
+  <div class="kpis" id="rec-kpis"></div>
+
+  <div class="duo duo-wide">
+    <div class="duo-main">
+      <p class="fig-h">How many degrees, each year</p>
+      <p class="fig-s">Counts, not shares — both institution types grew</p>
+      <div id="chart-recipients" class="chart"></div>
+    </div>
+
+    <aside class="duo-side duo-side-tight">
+      <p class="fig-h" id="recipients-year-h"></p>
+      <p class="fig-s">The selected year, divided between the two institution types</p>
+      <div id="chart-rec-dial" class="chart"></div>
+    </aside>
+  </div>
+
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p class="note">
+    Source: Israel Central Bureau of Statistics, 2024/25. Colleges of education and the
+    Open University are excluded from institution-type comparisons throughout.
+  </p>
+</footer>
+
+<div class="tooltip" id="tooltip" role="status" aria-live="polite" hidden></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

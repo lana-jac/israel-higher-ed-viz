@@ -1,0 +1,668 @@
+start_year,institution_type,field_key,field_en,freshmen,sector_share,comparable_field
+1996,Academic College,agriculture,Agriculture,0,0.0,True
+1996,Academic College,biological,Biological sciences,46,0.7288860719378862,True
+1996,Academic College,business,Business & management,1529,24.22753921723974,True
+1996,Academic College,education,Education & teacher training,0,0.0,True
+1996,Academic College,engineering,Engineering & architecture,983,15.575978450324829,True
+1996,Academic College,humanities,Humanities,592,9.380446838852796,True
+1996,Academic College,law,Law,683,10.822373633338616,True
+1996,Academic College,math_cs,"Math, statistics & CS",637,10.093487561400728,True
+1996,Academic College,paramedical,Para-medical,76,1.2042465536365077,True
+1996,Academic College,physical,Physical sciences,15,0.23768024084931072,True
+1996,Academic College,social,Social sciences,1750,27.729361432419587,True
+1996,University,agriculture,Agriculture,252,1.1512631915574032,True
+1996,University,biological,Biological sciences,825,3.7690164009319753,True
+1996,University,business,Business & management,780,3.563433688153867,True
+1996,University,education,Education & teacher training,991,4.527388185846772,True
+1996,University,engineering,Engineering & architecture,2732,12.48115491799534,True
+1996,University,humanities,Humanities,5697,26.02677143770844,True
+1996,University,law,Law,942,4.303531454155055,True
+1996,University,math_cs,"Math, statistics & CS",2093,9.56188039654621,True
+1996,University,medicine,Medicine,390,,False
+1996,University,paramedical,Para-medical,1121,5.121293800539084,True
+1996,University,physical,Physical sciences,583,2.663438256658596,True
+1996,University,social,Social sciences,5873,26.830828269907258,True
+1997,Academic College,agriculture,Agriculture,23,0.27932960893854747,True
+1997,Academic College,biological,Biological sciences,47,0.5708039834831188,True
+1997,Academic College,business,Business & management,1503,18.253582705853777,True
+1997,Academic College,education,Education & teacher training,88,1.0687393733300947,True
+1997,Academic College,engineering,Engineering & architecture,1685,20.463930046150107,True
+1997,Academic College,humanities,Humanities,626,7.6026232693709,True
+1997,Academic College,law,Law,1088,13.2135049793539,True
+1997,Academic College,math_cs,"Math, statistics & CS",903,10.966723342239494,True
+1997,Academic College,paramedical,Para-medical,155,1.8824386689336896,True
+1997,Academic College,physical,Physical sciences,6,0.07286859363614283,True
+1997,Academic College,social,Social sciences,2110,25.625455428710225,True
+1997,University,agriculture,Agriculture,274,1.2168043343103296,True
+1997,University,biological,Biological sciences,1018,4.520827782218669,True
+1997,University,business,Business & management,563,2.500222044586553,True
+1997,University,education,Education & teacher training,1119,4.969357847055688,True
+1997,University,engineering,Engineering & architecture,3013,13.380406785682563,True
+1997,University,humanities,Humanities,5982,26.565414335198508,True
+1997,University,law,Law,785,3.4861000088817833,True
+1997,University,math_cs,"Math, statistics & CS",2165,9.614530597744027,True
+1997,University,medicine,Medicine,398,,False
+1997,University,paramedical,Para-medical,1157,5.138111732835954,True
+1997,University,physical,Physical sciences,765,3.3972821742605914,True
+1997,University,social,Social sciences,5677,25.21094235722533,True
+1998,Academic College,agriculture,Agriculture,21,0.20441935169862746,True
+1998,Academic College,biological,Biological sciences,62,0.6035238002530906,True
+1998,Academic College,business,Business & management,1495,14.552710989973717,True
+1998,Academic College,education,Education & teacher training,102,0.992893993964762,True
+1998,Academic College,engineering,Engineering & architecture,2536,24.686070281319967,True
+1998,Academic College,humanities,Humanities,791,7.699795580648301,True
+1998,Academic College,law,Law,1422,13.842110386449919,True
+1998,Academic College,math_cs,"Math, statistics & CS",1327,12.917356176384697,True
+1998,Academic College,paramedical,Para-medical,259,2.521172004283072,True
+1998,Academic College,physical,Physical sciences,10,0.09734254842791784,True
+1998,Academic College,social,Social sciences,2248,21.88260488659593,True
+1998,University,agriculture,Agriculture,287,1.2930257704090828,True
+1998,University,biological,Biological sciences,993,4.473779059289963,True
+1998,University,business,Business & management,548,2.468913317714904,True
+1998,University,education,Education & teacher training,1136,5.118039286357902,True
+1998,University,engineering,Engineering & architecture,3014,13.579023247431971,True
+1998,University,humanities,Humanities,5703,25.693818706073166,True
+1998,University,law,Law,757,3.4105244188142008,True
+1998,University,math_cs,"Math, statistics & CS",2060,9.2809515227969,True
+1998,University,medicine,Medicine,407,,False
+1998,University,paramedical,Para-medical,1456,6.559740493782663,True
+1998,University,physical,Physical sciences,793,3.5727158046494867,True
+1998,University,social,Social sciences,5449,24.549468372679762,True
+1999,Academic College,agriculture,Agriculture,20,0.16844942306072602,True
+1999,Academic College,biological,Biological sciences,68,0.5727280384064685,True
+1999,Academic College,business,Business & management,1446,12.17889328729049,True
+1999,Academic College,education,Education & teacher training,0,0.0,True
+1999,Academic College,engineering,Engineering & architecture,3395,28.59428956455824,True
+1999,Academic College,humanities,Humanities,1002,8.439316095342374,True
+1999,Academic College,law,Law,1786,15.042533479322834,True
+1999,Academic College,math_cs,"Math, statistics & CS",1309,11.025014739324519,True
+1999,Academic College,paramedical,Para-medical,154,1.2970605575675904,True
+1999,Academic College,physical,Physical sciences,21,0.17687189421376232,True
+1999,Academic College,social,Social sciences,2672,22.504842920912996,True
+1999,University,agriculture,Agriculture,268,1.2410280157443851,True
+1999,University,biological,Biological sciences,1252,5.797638342208844,True
+1999,University,business,Business & management,582,2.6950683028478815,True
+1999,University,education,Education & teacher training,993,4.598286640426025,True
+1999,University,engineering,Engineering & architecture,3021,13.989349386432046,True
+1999,University,humanities,Humanities,5144,23.82032877981014,True
+1999,University,law,Law,787,3.64436212086131,True
+1999,University,math_cs,"Math, statistics & CS",2068,9.57629080805742,True
+1999,University,medicine,Medicine,411,,False
+1999,University,paramedical,Para-medical,1408,6.520027784209308,True
+1999,University,physical,Physical sciences,776,3.5934244037971754,True
+1999,University,social,Social sciences,5296,24.524195415605465,True
+2000,Academic College,agriculture,Agriculture,16,0.12124886329190664,True
+2000,Academic College,biological,Biological sciences,85,0.6441345862382539,True
+2000,Academic College,business,Business & management,2018,15.292512882691724,True
+2000,Academic College,education,Education & teacher training,0,0.0,True
+2000,Academic College,engineering,Engineering & architecture,3550,26.90209154289179,True
+2000,Academic College,humanities,Humanities,1073,8.131251894513488,True
+2000,Academic College,law,Law,1817,13.769324037587147,True
+2000,Academic College,math_cs,"Math, statistics & CS",1708,12.943316156411033,True
+2000,Academic College,paramedical,Para-medical,149,1.1291300394058805,True
+2000,Academic College,physical,Physical sciences,13,0.09851470142467414,True
+2000,Academic College,social,Social sciences,2767,20.968475295544103,True
+2000,University,agriculture,Agriculture,262,1.190097660685896,True
+2000,University,biological,Biological sciences,1437,6.5273677038382925,True
+2000,University,business,Business & management,519,2.357483533954122,True
+2000,University,education,Education & teacher training,791,3.5930047694753573,True
+2000,University,engineering,Engineering & architecture,3258,14.799000681353622,True
+2000,University,humanities,Humanities,5115,23.234158528276176,True
+2000,University,law,Law,770,3.4976152623211445,True
+2000,University,math_cs,"Math, statistics & CS",2416,10.974335680218033,True
+2000,University,medicine,Medicine,400,,False
+2000,University,paramedical,Para-medical,1349,6.127640245287304,True
+2000,University,physical,Physical sciences,815,3.702021349080173,True
+2000,University,social,Social sciences,5283,23.997274585509878,True
+2001,Academic College,agriculture,Agriculture,14,0.09014229605305518,True
+2001,Academic College,biological,Biological sciences,211,1.3585731762281887,True
+2001,Academic College,business,Business & management,3101,19.96651857575172,True
+2001,Academic College,education,Education & teacher training,19,0.12233597321486062,True
+2001,Academic College,engineering,Engineering & architecture,4125,26.559783658489472,True
+2001,Academic College,humanities,Humanities,1085,6.986027944111776,True
+2001,Academic College,law,Law,2225,14.326186337003413,True
+2001,Academic College,math_cs,"Math, statistics & CS",1326,8.537763183310798,True
+2001,Academic College,paramedical,Para-medical,220,1.4165217951194387,True
+2001,Academic College,physical,Physical sciences,26,0.16740712124138818,True
+2001,Academic College,social,Social sciences,3179,20.468739939475885,True
+2001,University,agriculture,Agriculture,265,1.1488273290848399,True
+2001,University,biological,Biological sciences,1503,6.515801794771751,True
+2001,University,business,Business & management,624,2.7051632201846796,True
+2001,University,education,Education & teacher training,777,3.3684484328261153,True
+2001,University,engineering,Engineering & architecture,3512,15.22521350847531,True
+2001,University,humanities,Humanities,5493,23.81323969306802,True
+2001,University,law,Law,865,3.749945810031647,True
+2001,University,math_cs,"Math, statistics & CS",2148,9.31200416178957,True
+2001,University,medicine,Medicine,452,,False
+2001,University,paramedical,Para-medical,1437,6.2296787618676035,True
+2001,University,physical,Physical sciences,1011,4.38288464039537,True
+2001,University,social,Social sciences,5432,23.548792647505092,True
+2002,Academic College,agriculture,Agriculture,20,0.12186947778928768,True
+2002,Academic College,biological,Biological sciences,209,1.2735360428980562,True
+2002,Academic College,business,Business & management,3341,20.358296264700506,True
+2002,Academic College,education,Education & teacher training,19,0.11577600389982329,True
+2002,Academic College,engineering,Engineering & architecture,3925,23.916885016147706,True
+2002,Academic College,humanities,Humanities,1255,7.647309731277802,True
+2002,Academic College,law,Law,2600,15.843032112607396,True
+2002,Academic College,math_cs,"Math, statistics & CS",1001,6.099567363353848,True
+2002,Academic College,paramedical,Para-medical,285,1.7366400584973494,True
+2002,Academic College,physical,Physical sciences,46,0.28029979891536166,True
+2002,Academic College,social,Social sciences,3710,22.606788129912864,True
+2002,University,agriculture,Agriculture,314,1.302202131630241,True
+2002,University,biological,Biological sciences,1375,5.702318251565545,True
+2002,University,business,Business & management,753,3.122796831584622,True
+2002,University,education,Education & teacher training,808,3.350889561647244,True
+2002,University,engineering,Engineering & architecture,3215,13.333056857296894,True
+2002,University,humanities,Humanities,6136,25.446854393895407,True
+2002,University,law,Law,698,2.8947041015220005,True
+2002,University,math_cs,"Math, statistics & CS",1734,7.191141707792477,True
+2002,University,medicine,Medicine,441,,False
+2002,University,paramedical,Para-medical,1642,6.80960477750591,True
+2002,University,physical,Physical sciences,1089,4.5162360552399115,True
+2002,University,social,Social sciences,6349,26.330195330319743,True
+2003,Academic College,agriculture,Agriculture,23,0.12658227848101267,True
+2003,Academic College,biological,Biological sciences,362,1.992294991744634,True
+2003,Academic College,business,Business & management,4089,22.504127682993946,True
+2003,Academic College,education,Education & teacher training,17,0.09356081452944413,True
+2003,Academic College,engineering,Engineering & architecture,3843,21.150247660979637,True
+2003,Academic College,humanities,Humanities,1458,8.02421574023115,True
+2003,Academic College,law,Law,3212,17.677490368739683,True
+2003,Academic College,math_cs,"Math, statistics & CS",717,3.9460649422124376,True
+2003,Academic College,paramedical,Para-medical,256,1.4089157952669236,True
+2003,Academic College,physical,Physical sciences,0,0.0,True
+2003,Academic College,social,Social sciences,4193,23.076499724821133,True
+2003,University,agriculture,Agriculture,364,1.4989293361884368,True
+2003,University,biological,Biological sciences,1348,5.550980069181354,True
+2003,University,business,Business & management,967,3.982045791467633,True
+2003,University,education,Education & teacher training,846,3.483775325317081,True
+2003,University,engineering,Engineering & architecture,3156,12.996211497282161,True
+2003,University,humanities,Humanities,5692,23.439301597759844,True
+2003,University,law,Law,732,3.014330423323999,True
+2003,University,math_cs,"Math, statistics & CS",1595,6.568110690166365,True
+2003,University,medicine,Medicine,452,,False
+2003,University,paramedical,Para-medical,1705,7.021083841212321,True
+2003,University,physical,Physical sciences,1213,4.995058474715862,True
+2003,University,social,Social sciences,6666,27.450172953384943,True
+2004,Academic College,agriculture,Agriculture,15,0.0779544745868413,True
+2004,Academic College,biological,Biological sciences,396,2.05799812909261,True
+2004,Academic College,business,Business & management,4170,21.671343935141877,True
+2004,Academic College,education,Education & teacher training,42,0.2182725288431556,True
+2004,Academic College,engineering,Engineering & architecture,4042,21.006132418667498,True
+2004,Academic College,humanities,Humanities,1719,8.93358278765201,True
+2004,Academic College,law,Law,3617,18.79742230537366,True
+2004,Academic College,math_cs,"Math, statistics & CS",712,3.7002390603887334,True
+2004,Academic College,paramedical,Para-medical,273,1.4187714374805114,True
+2004,Academic College,physical,Physical sciences,14,0.0727575096143852,True
+2004,Academic College,social,Social sciences,4242,22.045525413158714,True
+2004,University,agriculture,Agriculture,320,1.4267879436418762,True
+2004,University,biological,Biological sciences,1346,6.001426787943641,True
+2004,University,business,Business & management,974,4.342785803459961,True
+2004,University,education,Education & teacher training,662,2.9516675584091314,True
+2004,University,engineering,Engineering & architecture,3172,14.143035491350098,True
+2004,University,humanities,Humanities,5076,22.632423756019264,True
+2004,University,law,Law,734,3.2726948457285534,True
+2004,University,math_cs,"Math, statistics & CS",1418,6.322454075263064,True
+2004,University,medicine,Medicine,414,,False
+2004,University,paramedical,Para-medical,1705,7.602104512216871,True
+2004,University,physical,Physical sciences,975,4.347244515783841,True
+2004,University,social,Social sciences,6046,26.9573747101837,True
+2005,Academic College,agriculture,Agriculture,0,0.0,True
+2005,Academic College,biological,Biological sciences,383,1.8808623483769584,True
+2005,Academic College,business,Business & management,4467,21.936846240730738,True
+2005,Academic College,education,Education & teacher training,173,0.8495801208073467,True
+2005,Academic College,engineering,Engineering & architecture,4169,20.473407651131957,True
+2005,Academic College,humanities,Humanities,1635,8.029268771791976,True
+2005,Academic College,law,Law,3459,16.9866915483966,True
+2005,Academic College,math_cs,"Math, statistics & CS",820,4.026911555271816,True
+2005,Academic College,paramedical,Para-medical,329,1.615675489859058,True
+2005,Academic College,physical,Physical sciences,16,0.07857388400530374,True
+2005,Academic College,social,Social sciences,4912,24.122182389628247,True
+2005,University,agriculture,Agriculture,305,1.36986301369863,True
+2005,University,biological,Biological sciences,1419,6.373231529306085,True
+2005,University,business,Business & management,843,3.786211542780148,True
+2005,University,education,Education & teacher training,535,2.4028744666516952,True
+2005,University,engineering,Engineering & architecture,3065,13.766000449135415,True
+2005,University,humanities,Humanities,4844,21.75611947002021,True
+2005,University,law,Law,657,2.9508196721311477,True
+2005,University,math_cs,"Math, statistics & CS",1458,6.548394340893779,True
+2005,University,medicine,Medicine,428,,False
+2005,University,paramedical,Para-medical,1984,8.910846620256008,True
+2005,University,physical,Physical sciences,981,4.406018414551988,True
+2005,University,social,Social sciences,6174,27.729620480574894,True
+2006,Academic College,agriculture,Agriculture,0,0.0,True
+2006,Academic College,biological,Biological sciences,409,1.911304266554512,True
+2006,Academic College,business,Business & management,4100,19.1597738212066,True
+2006,Academic College,education,Education & teacher training,119,0.5561007523716062,True
+2006,Academic College,engineering,Engineering & architecture,4424,20.673863264638534,True
+2006,Academic College,humanities,Humanities,1712,8.000373849245292,True
+2006,Academic College,law,Law,3501,16.360577597083974,True
+2006,Academic College,math_cs,"Math, statistics & CS",880,4.112341698210196,True
+2006,Academic College,paramedical,Para-medical,452,2.112248235898874,True
+2006,Academic College,physical,Physical sciences,25,0.11682788915369877,True
+2006,Academic College,social,Social sciences,5777,26.996588625636715,True
+2006,University,agriculture,Agriculture,288,1.2073446801375032,True
+2006,University,biological,Biological sciences,1484,6.221178837930745,True
+2006,University,business,Business & management,835,3.500461138593108,True
+2006,University,education,Education & teacher training,508,2.1296218663536512,True
+2006,University,engineering,Engineering & architecture,3494,14.647438584723735,True
+2006,University,humanities,Humanities,5151,21.593862664542634,True
+2006,University,law,Law,784,3.286660518152092,True
+2006,University,math_cs,"Math, statistics & CS",1696,7.109918671920852,True
+2006,University,medicine,Medicine,440,,False
+2006,University,paramedical,Para-medical,1936,8.116039238702104,True
+2006,University,physical,Physical sciences,917,3.8442189989100357,True
+2006,University,social,Social sciences,6761,28.343254800033534,True
+2007,Academic College,agriculture,Agriculture,46,0.18689310526957298,True
+2007,Academic College,biological,Biological sciences,381,1.5479624588632024,True
+2007,Academic College,business,Business & management,4928,20.02193962540121,True
+2007,Academic College,education,Education & teacher training,154,0.6256856132937878,True
+2007,Academic College,engineering,Engineering & architecture,5345,21.716166253605817,True
+2007,Academic College,humanities,Humanities,1964,7.9795230162922035,True
+2007,Academic College,law,Law,3597,14.614228253362043,True
+2007,Academic College,math_cs,"Math, statistics & CS",1125,4.570755291918905,True
+2007,Academic College,paramedical,Para-medical,590,2.397107219761914,True
+2007,Academic College,physical,Physical sciences,20,0.08125787185633608,True
+2007,Academic College,social,Social sciences,6463,26.25848129037501,True
+2007,University,agriculture,Agriculture,290,1.259172419782033,True
+2007,University,biological,Biological sciences,1233,5.353653771004298,True
+2007,University,business,Business & management,774,3.360687768659633,True
+2007,University,education,Education & teacher training,469,2.0363857409578396,True
+2007,University,engineering,Engineering & architecture,3620,15.717945377968826,True
+2007,University,humanities,Humanities,4816,20.91094611610438,True
+2007,University,law,Law,732,3.1783248664843033,True
+2007,University,math_cs,"Math, statistics & CS",1661,7.212018583648126,True
+2007,University,medicine,Medicine,425,,False
+2007,University,paramedical,Para-medical,1800,7.815552950371239,True
+2007,University,physical,Physical sciences,898,3.899092527462985,True
+2007,University,social,Social sciences,6738,29.25621987755634,True
+2008,Academic College,agriculture,Agriculture,75,0.2944409547738694,True
+2008,Academic College,biological,Biological sciences,381,1.4957600502512562,True
+2008,Academic College,business,Business & management,5249,20.60694095477387,True
+2008,Academic College,education,Education & teacher training,239,0.938285175879397,True
+2008,Academic College,engineering,Engineering & architecture,5315,20.866048994974875,True
+2008,Academic College,humanities,Humanities,2003,7.863536432160805,True
+2008,Academic College,law,Law,3565,13.995760050251258,True
+2008,Academic College,math_cs,"Math, statistics & CS",1298,5.095791457286432,True
+2008,Academic College,paramedical,Para-medical,691,2.712782663316583,True
+2008,Academic College,physical,Physical sciences,11,0.043184673366834174,True
+2008,Academic College,social,Social sciences,6645,26.087468592964825,True
+2008,University,agriculture,Agriculture,324,1.39420801239296,True
+2008,University,biological,Biological sciences,1284,5.5251947157795085,True
+2008,University,business,Business & management,804,3.4597013640862344,True
+2008,University,education,Education & teacher training,444,1.9105813503162785,True
+2008,University,engineering,Engineering & architecture,3914,16.842377038598908,True
+2008,University,humanities,Humanities,4311,18.55071216489522,True
+2008,University,law,Law,777,3.343517363053488,True
+2008,University,math_cs,"Math, statistics & CS",1831,7.878996514479969,True
+2008,University,medicine,Medicine,424,,False
+2008,University,paramedical,Para-medical,1722,7.409957399199621,True
+2008,University,physical,Physical sciences,764,3.2875769181117946,True
+2008,University,social,Social sciences,7064,30.39717715908602,True
+2009,Academic College,agriculture,Agriculture,65,0.2463614311704063,True
+2009,Academic College,biological,Biological sciences,415,1.5729229836264402,True
+2009,Academic College,business,Business & management,5897,22.350667070952092,True
+2009,Academic College,education,Education & teacher training,235,0.8906913280776227,True
+2009,Academic College,engineering,Engineering & architecture,5509,20.880078835657976,True
+2009,Academic College,humanities,Humanities,1893,7.174802910855063,True
+2009,Academic College,law,Law,3837,14.542904790782293,True
+2009,Academic College,math_cs,"Math, statistics & CS",1225,4.642965433596119,True
+2009,Academic College,paramedical,Para-medical,738,2.797149787750152,True
+2009,Academic College,physical,Physical sciences,11,0.041691934505761065,True
+2009,Academic College,social,Social sciences,6559,24.859763493026076,True
+2009,University,agriculture,Agriculture,272,1.204605845881311,True
+2009,University,biological,Biological sciences,1294,5.730735163861825,True
+2009,University,business,Business & management,785,3.4765279007971652,True
+2009,University,education,Education & teacher training,443,1.961913197519929,True
+2009,University,engineering,Engineering & architecture,3756,16.634189548272808,True
+2009,University,humanities,Humanities,4181,18.516386182462355,True
+2009,University,law,Law,714,3.162090345438441,True
+2009,University,math_cs,"Math, statistics & CS",1676,7.422497785651018,True
+2009,University,medicine,Medicine,542,,False
+2009,University,paramedical,Para-medical,1770,7.838795394154118,True
+2009,University,physical,Physical sciences,819,3.6271036315323295,True
+2009,University,social,Social sciences,6870,30.4251550044287,True
+2010,Academic College,agriculture,Agriculture,47,0.1763866996922615,True
+2010,Academic College,biological,Biological sciences,420,1.5762215717180814,True
+2010,Academic College,business,Business & management,6080,22.817683704871275,True
+2010,Academic College,education,Education & teacher training,299,1.1221196427231104,True
+2010,Academic College,engineering,Engineering & architecture,4963,18.625684905801997,True
+2010,Academic College,humanities,Humanities,1889,7.089244164227276,True
+2010,Academic College,law,Law,3825,14.354875028146813,True
+2010,Academic College,math_cs,"Math, statistics & CS",1270,4.7661938001951505,True
+2010,Academic College,paramedical,Para-medical,878,3.2950536665916084,True
+2010,Academic College,physical,Physical sciences,26,0.09757562110635744,True
+2010,Academic College,social,Social sciences,6949,26.07896119492607,True
+2010,University,agriculture,Agriculture,310,1.3775328830430147,True
+2010,University,biological,Biological sciences,1346,5.98115890508354,True
+2010,University,business,Business & management,968,4.301457518663349,True
+2010,University,education,Education & teacher training,509,2.261820120867401,True
+2010,University,engineering,Engineering & architecture,3584,15.926057589761818,True
+2010,University,humanities,Humanities,4172,18.53892641308212,True
+2010,University,law,Law,760,3.3771773906861,True
+2010,University,math_cs,"Math, statistics & CS",1680,7.465339495200853,True
+2010,University,medicine,Medicine,556,,False
+2010,University,paramedical,Para-medical,1743,7.745289726270885,True
+2010,University,physical,Physical sciences,815,3.6215783860646997,True
+2010,University,social,Social sciences,6617,29.403661571276217,True
+2011,Academic College,agriculture,Agriculture,49,0.17079121645172535,True
+2011,Academic College,biological,Biological sciences,448,1.5615196932729174,True
+2011,Academic College,business,Business & management,6743,23.502962704775182,True
+2011,Academic College,education,Education & teacher training,552,1.9240153363541304,True
+2011,Academic College,engineering,Engineering & architecture,5040,17.567096549320322,True
+2011,Academic College,humanities,Humanities,2003,6.981526664342977,True
+2011,Academic College,law,Law,3907,13.617985360752877,True
+2011,Academic College,math_cs,"Math, statistics & CS",1577,5.496688741721854,True
+2011,Academic College,paramedical,Para-medical,1037,3.6144998257232483,True
+2011,Academic College,physical,Physical sciences,22,0.07668177065179506,True
+2011,Academic College,social,Social sciences,7312,25.486232136632974,True
+2011,University,agriculture,Agriculture,334,1.4804964539007093,True
+2011,University,biological,Biological sciences,1383,6.13031914893617,True
+2011,University,business,Business & management,955,4.233156028368795,True
+2011,University,education,Education & teacher training,519,2.3005319148936167,True
+2011,University,engineering,Engineering & architecture,3616,16.02836879432624,True
+2011,University,humanities,Humanities,4208,18.652482269503544,True
+2011,University,law,Law,790,3.50177304964539,True
+2011,University,math_cs,"Math, statistics & CS",1697,7.522163120567376,True
+2011,University,medicine,Medicine,581,,False
+2011,University,paramedical,Para-medical,1721,7.62854609929078,True
+2011,University,physical,Physical sciences,743,3.293439716312057,True
+2011,University,social,Social sciences,6594,29.22872340425532,True
+2012,Academic College,agriculture,Agriculture,41,0.1336506177266356,True
+2012,Academic College,biological,Biological sciences,467,1.52231313361802,True
+2012,Academic College,business,Business & management,7025,22.899892427551585,True
+2012,Academic College,education,Education & teacher training,992,3.233692994751768,True
+2012,Academic College,engineering,Engineering & architecture,5228,17.04208364572807,True
+2012,Academic College,humanities,Humanities,2097,6.835740131042802,True
+2012,Academic College,law,Law,4193,13.668220490921538,True
+2012,Academic College,math_cs,"Math, statistics & CS",1906,6.213123838706522,True
+2012,Academic College,paramedical,Para-medical,1308,4.2637806825960824,True
+2012,Academic College,physical,Physical sciences,28,0.09127359259379991,True
+2012,Academic College,social,Social sciences,7392,24.096228444763177,True
+2012,University,agriculture,Agriculture,363,1.6394923445192178,True
+2012,University,biological,Biological sciences,1405,6.34569350977824,True
+2012,University,business,Business & management,848,3.829998645047649,True
+2012,University,education,Education & teacher training,537,2.4253647080077685,True
+2012,University,engineering,Engineering & architecture,3638,16.431055507881307,True
+2012,University,humanities,Humanities,4422,19.971997651415926,True
+2012,University,law,Law,668,3.017027234542252,True
+2012,University,math_cs,"Math, statistics & CS",1782,8.048416964003433,True
+2012,University,medicine,Medicine,626,,False
+2012,University,paramedical,Para-medical,1878,8.482001716272977,True
+2012,University,physical,Physical sciences,790,3.5680411905514657,True
+2012,University,social,Social sciences,5810,26.240910527979764,True
+2013,Academic College,agriculture,Agriculture,41,0.1422475106685633,True
+2013,Academic College,biological,Biological sciences,531,1.842278735731881,True
+2013,Academic College,business,Business & management,6170,21.406515629878918,True
+2013,Academic College,education,Education & teacher training,1079,3.7435381466190196,True
+2013,Academic College,engineering,Engineering & architecture,5184,17.985636470873956,True
+2013,Academic College,humanities,Humanities,2088,7.244214689657564,True
+2013,Academic College,law,Law,3568,12.379002879644728,True
+2013,Academic College,math_cs,"Math, statistics & CS",1975,6.852166672449085,True
+2013,Academic College,paramedical,Para-medical,1584,5.495611143878152,True
+2013,Academic College,physical,Physical sciences,23,0.07979738403358429,True
+2013,Academic College,social,Social sciences,6580,22.82899073656455,True
+2013,University,agriculture,Agriculture,350,1.6421131650558318,True
+2013,University,biological,Biological sciences,1340,6.286947546213756,True
+2013,University,business,Business & management,610,2.861968659097307,True
+2013,University,education,Education & teacher training,562,2.63676456788965,True
+2013,University,engineering,Engineering & architecture,3708,17.3970160457915,True
+2013,University,humanities,Humanities,4225,19.82265177817397,True
+2013,University,law,Law,663,3.1106315098057613,True
+2013,University,math_cs,"Math, statistics & CS",1704,7.994745237871821,True
+2013,University,medicine,Medicine,629,,False
+2013,University,paramedical,Para-medical,1795,8.421694660786336,True
+2013,University,physical,Physical sciences,815,3.8237777986300086,True
+2013,University,social,Social sciences,5542,26.001689030684055,True
+2014,Academic College,agriculture,Agriculture,29,0.09682481386264231,True
+2014,Academic College,biological,Biological sciences,493,1.6460218356649194,True
+2014,Academic College,business,Business & management,6137,20.490133885346065,True
+2014,Academic College,education,Education & teacher training,1225,4.090013689025408,True
+2014,Academic College,engineering,Engineering & architecture,5162,17.234816867550332,True
+2014,Academic College,humanities,Humanities,1933,6.4538746619478475,True
+2014,Academic College,law,Law,4256,14.20987613101399,True
+2014,Academic College,math_cs,"Math, statistics & CS",2249,7.508931254382158,True
+2014,Academic College,paramedical,Para-medical,1811,6.046542686387767,True
+2014,Academic College,physical,Physical sciences,5,0.016693933424593504,True
+2014,Academic College,social,Social sciences,6651,22.20627024139428,True
+2014,University,agriculture,Agriculture,395,1.9228896894168048,True
+2014,University,biological,Biological sciences,1276,6.211663908090741,True
+2014,University,business,Business & management,670,3.261610359263947,True
+2014,University,education,Education & teacher training,519,2.526531009638789,True
+2014,University,engineering,Engineering & architecture,3660,17.817155096874696,True
+2014,University,humanities,Humanities,3847,18.72748515237075,True
+2014,University,law,Law,638,3.1058319540453705,True
+2014,University,math_cs,"Math, statistics & CS",1789,8.708986466751046,True
+2014,University,medicine,Medicine,658,,False
+2014,University,paramedical,Para-medical,2022,9.843247979748808,True
+2014,University,physical,Physical sciences,893,4.347191120630903,True
+2014,University,social,Social sciences,4833,23.527407263168143,True
+2015,Academic College,agriculture,Agriculture,26,0.0925365697405417,True
+2015,Academic College,biological,Biological sciences,406,1.4449941274869202,True
+2015,Academic College,business,Business & management,5352,19.04829697120689,True
+2015,Academic College,education,Education & teacher training,1808,6.434850695803822,True
+2015,Academic College,engineering,Engineering & architecture,4270,15.197352030465886,True
+2015,Academic College,humanities,Humanities,2055,7.313948108338969,True
+2015,Academic College,law,Law,3630,12.91952877531409,True
+2015,Academic College,math_cs,"Math, statistics & CS",2081,7.40648467807951,True
+2015,Academic College,paramedical,Para-medical,1803,6.41705520162295,True
+2015,Academic College,physical,Physical sciences,0,0.0,True
+2015,Academic College,social,Social sciences,6666,23.724952841940418,True
+2015,University,agriculture,Agriculture,312,1.4508253894443153,True
+2015,University,biological,Biological sciences,1280,5.952104161822832,True
+2015,University,business,Business & management,844,3.9246686817019296,True
+2015,University,education,Education & teacher training,477,2.21808881655429,True
+2015,University,engineering,Engineering & architecture,4699,21.850732387816787,True
+2015,University,humanities,Humanities,3366,15.65217391304348,True
+2015,University,law,Law,635,2.9528016740292955,True
+2015,University,math_cs,"Math, statistics & CS",1977,9.19321088119042,True
+2015,University,medicine,Medicine,700,,False
+2015,University,paramedical,Para-medical,2112,9.820971867007673,True
+2015,University,physical,Physical sciences,908,4.222273889793071,True
+2015,University,social,Social sciences,4895,22.762148337595907,True
+2016,Academic College,agriculture,Agriculture,26,0.09337738830627783,True
+2016,Academic College,biological,Biological sciences,406,1.4581238327826462,True
+2016,Academic College,business,Business & management,5262,18.89814681798592,True
+2016,Academic College,education,Education & teacher training,1999,7.179284585548053,True
+2016,Academic College,engineering,Engineering & architecture,4358,15.651486855336877,True
+2016,Academic College,humanities,Humanities,2041,7.33012498204281,True
+2016,Academic College,law,Law,3043,10.928745869846287,True
+2016,Academic College,math_cs,"Math, statistics & CS",2315,8.314178997270508,True
+2016,Academic College,paramedical,Para-medical,1619,5.814538141071686,True
+2016,Academic College,physical,Physical sciences,0,0.0,True
+2016,Academic College,social,Social sciences,6775,24.331992529808936,True
+2016,University,agriculture,Agriculture,269,1.2251776279832391,True
+2016,University,biological,Biological sciences,1371,6.244306795409,True
+2016,University,business,Business & management,1092,4.973583530697759,True
+2016,University,education,Education & teacher training,386,1.7580615777008561,True
+2016,University,engineering,Engineering & architecture,5114,23.292038622699945,True
+2016,University,humanities,Humanities,3330,15.166697030424487,True
+2016,University,law,Law,708,3.2246310803425033,True
+2016,University,math_cs,"Math, statistics & CS",2084,9.491710694115504,True
+2016,University,medicine,Medicine,785,,False
+2016,University,paramedical,Para-medical,1845,8.403169976316269,True
+2016,University,physical,Physical sciences,914,4.162871196939333,True
+2016,University,social,Social sciences,4843,22.057751867371106,True
+2017,Academic College,agriculture,Agriculture,27,0.09643545967569112,True
+2017,Academic College,biological,Biological sciences,419,1.4965354668190585,True
+2017,Academic College,business,Business & management,5318,18.994213872419458,True
+2017,Academic College,education,Education & teacher training,1855,6.625473248089149,True
+2017,Academic College,engineering,Engineering & architecture,4327,15.454675333952425,True
+2017,Academic College,humanities,Humanities,1995,7.125508964926067,True
+2017,Academic College,law,Law,2974,10.622187299092792,True
+2017,Academic College,math_cs,"Math, statistics & CS",2537,9.061361525823273,True
+2017,Academic College,paramedical,Para-medical,1627,5.811129366383313,True
+2017,Academic College,physical,Physical sciences,0,0.0,True
+2017,Academic College,social,Social sciences,6919,24.712479462818774,True
+2017,University,agriculture,Agriculture,291,1.35241901752103,True
+2017,University,biological,Biological sciences,1222,5.679230375981781,True
+2017,University,business,Business & management,1170,5.437560998280429,True
+2017,University,education,Education & teacher training,471,2.1889668634103265,True
+2017,University,engineering,Engineering & architecture,4871,22.637914207370915,True
+2017,University,humanities,Humanities,3061,14.225960868150764,True
+2017,University,law,Law,692,3.2160617186410745,True
+2017,University,math_cs,"Math, statistics & CS",2484,11.544360273272297,True
+2017,University,medicine,Medicine,683,,False
+2017,University,paramedical,Para-medical,1831,8.509550587907237,True
+2017,University,physical,Physical sciences,936,4.350048798624344,True
+2017,University,social,Social sciences,4488,20.8579262908398,True
+2018,Academic College,agriculture,Agriculture,34,0.11619958988380041,True
+2018,Academic College,biological,Biological sciences,430,1.469583048530417,True
+2018,Academic College,business,Business & management,5859,20.023923444976077,True
+2018,Academic College,education,Education & teacher training,2126,7.265892002734107,True
+2018,Academic College,engineering,Engineering & architecture,4412,15.078605604921394,True
+2018,Academic College,humanities,Humanities,2005,6.852358168147641,True
+2018,Academic College,law,Law,2732,9.336978810663021,True
+2018,Academic College,math_cs,"Math, statistics & CS",2723,9.30622009569378,True
+2018,Academic College,paramedical,Para-medical,1859,6.353383458646617,True
+2018,Academic College,physical,Physical sciences,0,0.0,True
+2018,Academic College,social,Social sciences,7080,24.196855775803144,True
+2018,University,agriculture,Agriculture,260,1.199760047990402,True
+2018,University,biological,Biological sciences,1292,5.961884546167689,True
+2018,University,business,Business & management,1192,5.500438373863688,True
+2018,University,education,Education & teacher training,441,2.0349776198606433,True
+2018,University,engineering,Engineering & architecture,4929,22.744681832864195,True
+2018,University,humanities,Humanities,3150,14.535554427576022,True
+2018,University,law,Law,617,2.8471228831156847,True
+2018,University,math_cs,"Math, statistics & CS",2675,12.34368510913202,True
+2018,University,medicine,Medicine,643,,False
+2018,University,paramedical,Para-medical,1793,8.273729869410733,True
+2018,University,physical,Physical sciences,847,3.9084490794148863,True
+2018,University,social,Social sciences,4475,20.649716210604034,True
+2019,Academic College,agriculture,Agriculture,39,0.1271476542887882,True
+2019,Academic College,biological,Biological sciences,457,1.4899096925634923,True
+2019,Academic College,business,Business & management,6390,20.832654125778372,True
+2019,Academic College,education,Education & teacher training,2004,6.533433312685423,True
+2019,Academic College,engineering,Engineering & architecture,4733,15.430508916636782,True
+2019,Academic College,humanities,Humanities,2013,6.56277507905976,True
+2019,Academic College,law,Law,3181,10.370684315195774,True
+2019,Academic College,math_cs,"Math, statistics & CS",2942,9.59149740814397,True
+2019,Academic College,paramedical,Para-medical,2033,6.627979004336061,True
+2019,Academic College,physical,Physical sciences,0,0.0,True
+2019,Academic College,social,Social sciences,6881,22.433410491311577,True
+2019,University,agriculture,Agriculture,325,1.3883549062326455,True
+2019,University,biological,Biological sciences,1479,6.318082788671024,True
+2019,University,business,Business & management,1233,5.26720492118416,True
+2019,University,education,Education & teacher training,436,1.8625315049767184,True
+2019,University,engineering,Engineering & architecture,5212,22.26494083472169,True
+2019,University,humanities,Humanities,2976,12.713059079841088,True
+2019,University,law,Law,665,2.84078773121449,True
+2019,University,math_cs,"Math, statistics & CS",3281,14.0159767610748,True
+2019,University,medicine,Medicine,625,,False
+2019,University,paramedical,Para-medical,1942,8.2959545473963,True
+2019,University,physical,Physical sciences,908,3.8788500149515146,True
+2019,University,social,Social sciences,4952,21.154256909735572,True
+2020,Academic College,agriculture,Agriculture,45,0.12684989429175475,True
+2020,Academic College,biological,Biological sciences,648,1.8266384778012685,True
+2020,Academic College,business,Business & management,7235,20.394644115574348,True
+2020,Academic College,education,Education & teacher training,2545,7.174066243833686,True
+2020,Academic College,engineering,Engineering & architecture,5428,15.300916138125439,True
+2020,Academic College,humanities,Humanities,2234,6.2973925299506694,True
+2020,Academic College,law,Law,4061,11.447498238195912,True
+2020,Academic College,math_cs,"Math, statistics & CS",3309,9.3276955602537,True
+2020,Academic College,paramedical,Para-medical,2227,6.277660324171952,True
+2020,Academic College,physical,Physical sciences,0,0.0,True
+2020,Academic College,social,Social sciences,7743,21.826638477801268,True
+2020,University,agriculture,Agriculture,386,1.4544632427747843,True
+2020,University,biological,Biological sciences,1815,6.838991672632728,True
+2020,University,business,Business & management,1559,5.874373563434944,True
+2020,University,education,Education & teacher training,478,1.801122875767738,True
+2020,University,engineering,Engineering & architecture,5988,22.563020460454425,True
+2020,University,humanities,Humanities,2960,11.153396887599381,True
+2020,University,law,Law,786,2.9616790383963223,True
+2020,University,math_cs,"Math, statistics & CS",3360,12.66061268322092,True
+2020,University,medicine,Medicine,655,,False
+2020,University,paramedical,Para-medical,2178,8.206790007159274,True
+2020,University,physical,Physical sciences,1035,3.8999208711707296,True
+2020,University,social,Social sciences,5994,22.58562869738875,True
+2021,Academic College,agriculture,Agriculture,53,0.16350959461960882,True
+2021,Academic College,biological,Biological sciences,517,1.5949898192139198,True
+2021,Academic College,business,Business & management,7118,21.959647066082557,True
+2021,Academic College,education,Education & teacher training,2496,7.700376380576294,True
+2021,Academic College,engineering,Engineering & architecture,4716,14.54926883445425,True
+2021,Academic College,humanities,Humanities,1939,5.981983093724934,True
+2021,Academic College,law,Law,4014,12.383537977417165,True
+2021,Academic College,math_cs,"Math, statistics & CS",2896,8.934411056950701,True
+2021,Academic College,paramedical,Para-medical,2328,7.182081816499044,True
+2021,Academic College,physical,Physical sciences,0,0.0,True
+2021,Academic College,social,Social sciences,6337,19.55019436046153,True
+2021,University,agriculture,Agriculture,309,1.233434456330832,True
+2021,University,biological,Biological sciences,1553,6.199105859811592,True
+2021,University,business,Business & management,1739,6.941561551971899,True
+2021,University,education,Education & teacher training,336,1.3412102826121666,True
+2021,University,engineering,Engineering & architecture,5241,20.920485390387995,True
+2021,University,humanities,Humanities,2427,9.687849273511096,True
+2021,University,law,Law,1085,4.330991537601788,True
+2021,University,math_cs,"Math, statistics & CS",3404,13.587737505987546,True
+2021,University,medicine,Medicine,716,,False
+2021,University,paramedical,Para-medical,1958,7.815743254031614,True
+2021,University,physical,Physical sciences,943,3.7641705253073607,True
+2021,University,social,Social sciences,6057,24.17771036244611,True
+2022,Academic College,agriculture,Agriculture,36,0.11461682957114204,True
+2022,Academic College,biological,Biological sciences,491,1.5632462033175205,True
+2022,Academic College,business,Business & management,6441,20.506861090770162,True
+2022,Academic College,education,Education & teacher training,2478,7.889458435480276,True
+2022,Academic College,engineering,Engineering & architecture,4598,14.639116176891973,True
+2022,Academic College,humanities,Humanities,1898,6.0428539590563215,True
+2022,Academic College,law,Law,3619,11.522175172721195,True
+2022,Academic College,math_cs,"Math, statistics & CS",3713,11.821452449934732,True
+2022,Academic College,paramedical,Para-medical,2096,6.673246521697602,True
+2022,Academic College,physical,Physical sciences,0,0.0,True
+2022,Academic College,social,Social sciences,6039,19.226973160559073,True
+2022,University,agriculture,Agriculture,268,1.1309925725860905,True
+2022,University,biological,Biological sciences,1427,6.022113436866982,True
+2022,University,business,Business & management,1731,7.305030384875084,True
+2022,University,education,Education & teacher training,256,1.0803511141120865,True
+2022,University,engineering,Engineering & architecture,4881,20.598413234301148,True
+2022,University,humanities,Humanities,2136,9.014179608372721,True
+2022,University,law,Law,1107,4.671674544226874,True
+2022,University,math_cs,"Math, statistics & CS",3588,15.141796083727211,True
+2022,University,medicine,Medicine,738,,False
+2022,University,paramedical,Para-medical,1949,8.225016880486159,True
+2022,University,physical,Physical sciences,979,4.131498987170831,True
+2022,University,social,Social sciences,5374,22.678933153274812,True
+2023,Academic College,agriculture,Agriculture,39,0.12544629933416965,True
+2023,Academic College,biological,Biological sciences,450,1.4474573000096496,True
+2023,Academic College,business,Business & management,6281,20.20328733635691,True
+2023,Academic College,education,Education & teacher training,2684,8.63327865161311,True
+2023,Academic College,engineering,Engineering & architecture,4468,14.371642703206922,True
+2023,Academic College,humanities,Humanities,1874,6.0278555115957415,True
+2023,Academic College,law,Law,3574,11.496027533854418,True
+2023,Academic College,math_cs,"Math, statistics & CS",3497,11.248351506963877,True
+2023,Academic College,paramedical,Para-medical,2127,6.841648171378944,True
+2023,Academic College,physical,Physical sciences,0,0.0,True
+2023,Academic College,social,Social sciences,6095,19.605004985686257,True
+2023,University,agriculture,Agriculture,310,1.1839743344918459,True
+2023,University,biological,Biological sciences,1577,6.022992017721422,True
+2023,University,business,Business & management,1905,7.27571324905473,True
+2023,University,education,Education & teacher training,471,1.7988771340182559,True
+2023,University,engineering,Engineering & architecture,5325,20.337623648932514,True
+2023,University,humanities,Humanities,2616,9.99121567429248,True
+2023,University,law,Law,1227,4.686246801359661,True
+2023,University,math_cs,"Math, statistics & CS",3545,13.53931940572127,True
+2023,University,medicine,Medicine,896,,False
+2023,University,paramedical,Para-medical,2097,8.009013482030324,True
+2023,University,physical,Physical sciences,1062,4.0560669136462595,True
+2023,University,social,Social sciences,6048,23.09895733873124,True
+2024,Academic College,agriculture,Agriculture,21,0.0688976377952756,True
+2024,Academic College,biological,Biological sciences,347,1.1384514435695539,True
+2024,Academic College,business,Business & management,6355,20.849737532808398,True
+2024,Academic College,education,Education & teacher training,2399,7.870734908136483,True
+2024,Academic College,engineering,Engineering & architecture,4428,14.527559055118111,True
+2024,Academic College,humanities,Humanities,1806,5.925196850393701,True
+2024,Academic College,law,Law,4145,13.599081364829397,True
+2024,Academic College,math_cs,"Math, statistics & CS",2882,9.455380577427821,True
+2024,Academic College,paramedical,Para-medical,2145,7.03740157480315,True
+2024,Academic College,physical,Physical sciences,0,0.0,True
+2024,Academic College,social,Social sciences,5952,19.52755905511811,True
+2024,University,agriculture,Agriculture,288,1.0650887573964496,True
+2024,University,biological,Biological sciences,1574,5.821005917159764,True
+2024,University,business,Business & management,1983,7.333579881656805,True
+2024,University,education,Education & teacher training,231,0.8542899408284024,True
+2024,University,engineering,Engineering & architecture,5678,20.99852071005917,True
+2024,University,humanities,Humanities,3070,11.353550295857987,True
+2024,University,law,Law,1397,5.166420118343195,True
+2024,University,math_cs,"Math, statistics & CS",3310,12.24112426035503,True
+2024,University,medicine,Medicine,922,,False
+2024,University,paramedical,Para-medical,2133,7.888313609467455,True
+2024,University,physical,Physical sciences,961,3.5539940828402368,True
+2024,University,social,Social sciences,6415,23.724112426035504,True

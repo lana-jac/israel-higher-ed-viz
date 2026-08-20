@@ -1,0 +1,366 @@
+start_year,degree,students,institution_type,is_core_comparison,comparison_available
+1984,Bachelor,1848,Academic College,True,True
+1984,Bachelor,1033,College of Education,False,True
+1984,Bachelor,12034,Open University,False,True
+1984,Bachelor,44355,university_core,True,True
+1984,Bachelor,44355,university_table11_aligned,False,True
+1985,Bachelor,1909,Academic College,True,True
+1985,Bachelor,3967,College of Education,False,True
+1985,Bachelor,11914,Open University,False,True
+1985,Bachelor,44945,university_core,True,True
+1985,Bachelor,44945,university_table11_aligned,False,True
+1986,Bachelor,1879,Academic College,True,True
+1986,Bachelor,4058,College of Education,False,True
+1986,Bachelor,13504,Open University,False,True
+1986,Bachelor,45480,university_core,True,True
+1986,Bachelor,45480,university_table11_aligned,False,True
+1987,Bachelor,2648,Academic College,True,True
+1987,Bachelor,5143,College of Education,False,True
+1987,Bachelor,10853,Open University,False,True
+1987,Bachelor,45730,university_core,True,True
+1987,Bachelor,45730,university_table11_aligned,False,True
+1988,Bachelor,3329,Academic College,True,True
+1988,Bachelor,4767,College of Education,False,True
+1988,Bachelor,11872,Open University,False,True
+1988,Bachelor,45880,university_core,True,True
+1988,Bachelor,45880,university_table11_aligned,False,True
+1989,Bachelor,3540,Academic College,True,True
+1989,Bachelor,4746,College of Education,False,True
+1989,Bachelor,13007,Open University,False,True
+1989,Bachelor,46960,university_core,True,True
+1989,Bachelor,46960,university_table11_aligned,False,True
+1990,Bachelor,4269,Academic College,True,True
+1990,Bachelor,5289,College of Education,False,True
+1990,Bachelor,15761,Open University,False,True
+1990,Bachelor,48750,university_core,True,True
+1990,Bachelor,48750,university_table11_aligned,False,True
+1991,Bachelor,5129,Academic College,True,True
+1991,Bachelor,7182,College of Education,False,True
+1991,Bachelor,17929,Open University,False,True
+1991,Bachelor,53950,university_core,True,True
+1991,Bachelor,53950,university_table11_aligned,False,True
+1992,Bachelor,6550,Academic College,True,True
+1992,Bachelor,7438,College of Education,False,True
+1992,Bachelor,19039,Open University,False,True
+1992,Bachelor,57197,university_core,True,True
+1992,Bachelor,59442,university_table11_aligned,False,True
+1993,Bachelor,8647,Academic College,True,True
+1993,Bachelor,8201,College of Education,False,True
+1993,Bachelor,19747,Open University,False,True
+1993,Bachelor,59951,university_core,True,True
+1993,Bachelor,63180,university_table11_aligned,False,True
+1994,Bachelor,9440,Academic College,True,True
+1994,Bachelor,10127,College of Education,False,True
+1994,Bachelor,23636,Open University,False,True
+1994,Bachelor,62860,university_core,True,True
+1994,Bachelor,66750,university_table11_aligned,False,True
+1995,Bachelor,13041,Academic College,True,True
+1995,Bachelor,10538,College of Education,False,True
+1995,Bachelor,27342,Open University,False,True
+1995,Bachelor,63563,university_core,True,True
+1995,Bachelor,68950,university_table11_aligned,False,True
+1996,Bachelor,18020,Academic College,True,True
+1996,Bachelor,12966,College of Education,False,True
+1996,Bachelor,28478,Open University,False,True
+1996,Bachelor,64190,university_core,True,True
+1996,Bachelor,70300,university_table11_aligned,False,True
+1997,Bachelor,23350,Academic College,True,True
+1997,Bachelor,18073,College of Education,False,True
+1997,Bachelor,30473,Open University,False,True
+1997,Bachelor,65570,university_core,True,True
+1997,Bachelor,72540,university_table11_aligned,False,True
+1998,Bachelor,28366,Academic College,True,True
+1998,Bachelor,18151,College of Education,False,True
+1998,Bachelor,32336,Open University,False,True
+1998,Bachelor,66536,university_core,True,True
+1998,Bachelor,73830,university_table11_aligned,False,True
+1999,Bachelor,33369,Academic College,True,True
+1999,Bachelor,19317,College of Education,False,True
+1999,Bachelor,32661,Open University,False,True
+1999,Bachelor,66931,university_core,True,True
+1999,Bachelor,74210,university_table11_aligned,False,True
+2000,Bachelor,37325,Academic College,True,True
+2000,Bachelor,19646,College of Education,False,True
+2000,Bachelor,34762,Open University,False,True
+2000,Bachelor,66716,university_core,True,True
+2000,Bachelor,74090,university_table11_aligned,False,True
+2001,Bachelor,42371,Academic College,True,True
+2001,Bachelor,19998,College of Education,False,True
+2001,Bachelor,36110,Open University,False,True
+2001,Bachelor,67543,university_core,True,True
+2001,Bachelor,75430,university_table11_aligned,False,True
+2002,Bachelor,47046,Academic College,True,True
+2002,Bachelor,20701,College of Education,False,True
+2002,Bachelor,37413,Open University,False,True
+2002,Bachelor,68496,university_core,True,True
+2002,Bachelor,76695,university_table11_aligned,False,True
+2003,Bachelor,51057,Academic College,True,True
+2003,Bachelor,21714,College of Education,False,True
+2003,Bachelor,36499,Open University,False,True
+2003,Bachelor,70204,university_core,True,True
+2003,Bachelor,78715,university_table11_aligned,False,True
+2004,Bachelor,54987,Academic College,True,True
+2004,Bachelor,22458,College of Education,False,True
+2004,Bachelor,36953,Open University,False,True
+2004,Bachelor,69910,university_core,True,True
+2004,Bachelor,78450,university_table11_aligned,False,True
+2005,Bachelor,60825,Academic College,True,True
+2005,Bachelor,21069,College of Education,False,True
+2005,Bachelor,38628,Open University,False,True
+2005,Bachelor,68672,university_core,True,True
+2005,Bachelor,76815,university_table11_aligned,False,True
+2006,Bachelor,65926,Academic College,True,True
+2006,Bachelor,21215,College of Education,False,True
+2006,Bachelor,40006,Open University,False,True
+2006,Bachelor,67925,university_core,True,True
+2006,Bachelor,76385,university_table11_aligned,False,True
+2007,Bachelor,71178,Academic College,True,True
+2007,Bachelor,20950,College of Education,False,True
+2007,Bachelor,41800,Open University,False,True
+2007,Bachelor,67294,university_core,True,True
+2007,Bachelor,75882,university_table11_aligned,False,True
+2008,Bachelor,77526,Academic College,True,True
+2008,Bachelor,18898,College of Education,False,True
+2008,Bachelor,43280,Open University,False,True
+2008,Bachelor,66743,university_core,True,True
+2008,Bachelor,75437,university_table11_aligned,False,True
+2009,Bachelor,83371,Academic College,True,True
+2009,Bachelor,20100,College of Education,False,True
+2009,Bachelor,43070,Open University,False,True
+2009,Bachelor,66742,university_core,True,True
+2009,Bachelor,75268,university_table11_aligned,False,True
+2010,Bachelor,87409,Academic College,True,True
+2010,Bachelor,20826,College of Education,False,True
+2010,Bachelor,42855,Open University,False,True
+2010,Bachelor,66417,university_core,True,True
+2010,Bachelor,74923,university_table11_aligned,False,True
+2011,Bachelor,91665,Academic College,True,True
+2011,Bachelor,21953,College of Education,False,True
+2011,Bachelor,41441,Open University,False,True
+2011,Bachelor,66344,university_core,True,True
+2011,Bachelor,74636,university_table11_aligned,False,True
+2012,Bachelor,94515,Academic College,True,True
+2012,Bachelor,22295,College of Education,False,True
+2012,Bachelor,42760,Open University,False,True
+2012,Bachelor,66131,university_core,True,True
+2012,Bachelor,74000,university_table11_aligned,False,True
+2013,Bachelor,96245,Academic College,True,True
+2013,Bachelor,23812,College of Education,False,True
+2013,Bachelor,44011,Open University,False,True
+2013,Bachelor,65460,university_core,True,True
+2013,Bachelor,72651,university_table11_aligned,False,True
+2014,Bachelor,96328,Academic College,True,True
+2014,Bachelor,24578,College of Education,False,True
+2014,Bachelor,43611,Open University,False,True
+2014,Bachelor,64733,university_core,True,True
+2014,Bachelor,70785,university_table11_aligned,False,True
+2015,Bachelor,87944,Academic College,True,True
+2015,Bachelor,25062,College of Education,False,True
+2015,Bachelor,42726,Open University,False,True
+2015,Bachelor,74374,university_core,True,True
+2015,Bachelor,78610,university_table11_aligned,False,True
+2016,Bachelor,88918,Academic College,True,True
+2016,Bachelor,25678,College of Education,False,True
+2016,Bachelor,41267,Open University,False,True
+2016,Bachelor,74381,university_core,True,True
+2016,Bachelor,76645,university_table11_aligned,False,True
+2017,Bachelor,90120,Academic College,True,True
+2017,Bachelor,24978,College of Education,False,True
+2017,Bachelor,41049,Open University,False,True
+2017,Bachelor,74146,university_core,True,True
+2017,Bachelor,74748,university_table11_aligned,False,True
+2018,Bachelor,92044,Academic College,True,True
+2018,Bachelor,24219,College of Education,False,True
+2018,Bachelor,41715,Open University,False,True
+2018,Bachelor,74276,university_core,True,True
+2018,Bachelor,74385,university_table11_aligned,False,True
+2019,Bachelor,94742,Academic College,True,True
+2019,Bachelor,23253,College of Education,False,True
+2019,Bachelor,42580,Open University,False,True
+2019,Bachelor,76230,university_core,True,True
+2019,Bachelor,76278,university_table11_aligned,False,True
+2020,Bachelor,104252,Academic College,True,True
+2020,Bachelor,22579,College of Education,False,True
+2020,Bachelor,46171,Open University,False,True
+2020,Bachelor,81630,university_core,True,True
+2020,Bachelor,81630,university_table11_aligned,False,True
+2021,Bachelor,100959,Academic College,True,True
+2021,Bachelor,21714,College of Education,False,True
+2021,Bachelor,44839,Open University,False,True
+2021,Bachelor,88661,university_core,True,True
+2021,Bachelor,88661,university_table11_aligned,False,True
+2022,Bachelor,101705,Academic College,True,True
+2022,Bachelor,21171,College of Education,False,True
+2022,Bachelor,42873,Open University,False,True
+2022,Bachelor,88325,university_core,True,True
+2022,Bachelor,88325,university_table11_aligned,False,True
+2023,Bachelor,102245,Academic College,True,True
+2023,Bachelor,21430,College of Education,False,True
+2023,Bachelor,40642,Open University,False,True
+2023,Bachelor,89541,university_core,True,True
+2023,Bachelor,89541,university_table11_aligned,False,True
+2024,Bachelor,99526,Academic College,True,True
+2024,Bachelor,22328,College of Education,False,True
+2024,Bachelor,41651,Open University,False,True
+2024,Bachelor,90031,university_core,True,True
+2024,Bachelor,90031,university_table11_aligned,False,True
+1984,Master,12765,university_core,True,False
+1984,Master,12765,university_table11_aligned,False,False
+1985,Master,13165,university_core,True,False
+1985,Master,13165,university_table11_aligned,False,False
+1986,Master,13660,university_core,True,False
+1986,Master,13660,university_table11_aligned,False,False
+1987,Master,14065,university_core,True,False
+1987,Master,14065,university_table11_aligned,False,False
+1988,Master,14510,university_core,True,False
+1988,Master,14510,university_table11_aligned,False,False
+1989,Master,16100,university_core,True,False
+1989,Master,16100,university_table11_aligned,False,False
+1990,Master,17140,university_core,True,False
+1990,Master,17140,university_table11_aligned,False,False
+1991,Master,18860,university_core,True,False
+1991,Master,18860,university_table11_aligned,False,False
+1992,Master,20330,university_core,True,False
+1992,Master,20330,university_table11_aligned,False,False
+1993,Master,21980,university_core,True,False
+1993,Master,21980,university_table11_aligned,False,False
+1994,Master,23550,university_core,True,False
+1994,Master,23550,university_table11_aligned,False,False
+1995,Master,25720,university_core,True,False
+1995,Master,25720,university_table11_aligned,False,False
+1996,Master,120,Open University,False,False
+1996,Master,27480,university_core,True,False
+1996,Master,27480,university_table11_aligned,False,False
+1997,Master,161,Open University,False,False
+1997,Master,29070,university_core,True,False
+1997,Master,29070,university_table11_aligned,False,False
+1998,Master,413,Academic College,True,True
+1998,Master,152,Open University,False,True
+1998,Master,29580,university_core,True,True
+1998,Master,29580,university_table11_aligned,False,True
+1999,Master,459,Academic College,True,True
+1999,Master,426,Open University,False,True
+1999,Master,30460,university_core,True,True
+1999,Master,30460,university_table11_aligned,False,True
+2000,Master,585,Academic College,True,True
+2000,Master,453,Open University,False,True
+2000,Master,31085,university_core,True,True
+2000,Master,31085,university_table11_aligned,False,True
+2001,Master,846,Academic College,True,True
+2001,Master,600,Open University,False,True
+2001,Master,33165,university_core,True,True
+2001,Master,33165,university_table11_aligned,False,True
+2002,Master,1280,Academic College,True,True
+2002,Master,1208,Open University,False,True
+2002,Master,34695,university_core,True,True
+2002,Master,34695,university_table11_aligned,False,True
+2003,Master,2662,Academic College,True,True
+2003,Master,163,College of Education,False,True
+2003,Master,1854,Open University,False,True
+2003,Master,35840,university_core,True,True
+2003,Master,35840,university_table11_aligned,False,True
+2004,Master,3211,Academic College,True,True
+2004,Master,479,College of Education,False,True
+2004,Master,2303,Open University,False,True
+2004,Master,35290,university_core,True,True
+2004,Master,35290,university_table11_aligned,False,True
+2005,Master,3710,Academic College,True,True
+2005,Master,585,College of Education,False,True
+2005,Master,2479,Open University,False,True
+2005,Master,35020,university_core,True,True
+2005,Master,35020,university_table11_aligned,False,True
+2006,Master,4120,Academic College,True,True
+2006,Master,994,College of Education,False,True
+2006,Master,2597,Open University,False,True
+2006,Master,33940,university_core,True,True
+2006,Master,33940,university_table11_aligned,False,True
+2007,Master,5540,Academic College,True,True
+2007,Master,1402,College of Education,False,True
+2007,Master,2516,Open University,False,True
+2007,Master,34005,university_core,True,True
+2007,Master,34005,university_table11_aligned,False,True
+2008,Master,7261,Academic College,True,True
+2008,Master,1587,College of Education,False,True
+2008,Master,2640,Open University,False,True
+2008,Master,34336,university_core,True,True
+2008,Master,34336,university_table11_aligned,False,True
+2009,Master,8198,Academic College,True,True
+2009,Master,2116,College of Education,False,True
+2009,Master,3030,Open University,False,True
+2009,Master,36923,university_core,True,True
+2009,Master,36923,university_table11_aligned,False,True
+2010,Master,9324,Academic College,True,True
+2010,Master,3101,College of Education,False,True
+2010,Master,3213,Open University,False,True
+2010,Master,38340,university_core,True,True
+2010,Master,38340,university_table11_aligned,False,True
+2011,Master,10156,Academic College,True,True
+2011,Master,3440,College of Education,False,True
+2011,Master,3243,Open University,False,True
+2011,Master,39072,university_core,True,True
+2011,Master,39072,university_table11_aligned,False,True
+2012,Master,11365,Academic College,True,True
+2012,Master,4013,College of Education,False,True
+2012,Master,3414,Open University,False,True
+2012,Master,39088,university_core,True,True
+2012,Master,39088,university_table11_aligned,False,True
+2013,Master,11220,Academic College,True,True
+2013,Master,4663,College of Education,False,True
+2013,Master,3371,Open University,False,True
+2013,Master,38855,university_core,True,True
+2013,Master,38855,university_table11_aligned,False,True
+2014,Master,12432,Academic College,True,True
+2014,Master,6077,College of Education,False,True
+2014,Master,3097,Open University,False,True
+2014,Master,38091,university_core,True,True
+2014,Master,38091,university_table11_aligned,False,True
+2015,Master,12977,Academic College,True,True
+2015,Master,6548,College of Education,False,True
+2015,Master,2910,Open University,False,True
+2015,Master,38778,university_core,True,True
+2015,Master,38778,university_table11_aligned,False,True
+2016,Master,13956,Academic College,True,True
+2016,Master,7152,College of Education,False,True
+2016,Master,2812,Open University,False,True
+2016,Master,39038,university_core,True,True
+2016,Master,39038,university_table11_aligned,False,True
+2017,Master,14463,Academic College,True,True
+2017,Master,7625,College of Education,False,True
+2017,Master,2301,Open University,False,True
+2017,Master,38268,university_core,True,True
+2017,Master,38268,university_table11_aligned,False,True
+2018,Master,15089,Academic College,True,True
+2018,Master,7777,College of Education,False,True
+2018,Master,2187,Open University,False,True
+2018,Master,38148,university_core,True,True
+2018,Master,38148,university_table11_aligned,False,True
+2019,Master,14515,Academic College,True,True
+2019,Master,7926,College of Education,False,True
+2019,Master,2174,Open University,False,True
+2019,Master,38603,university_core,True,True
+2019,Master,38603,university_table11_aligned,False,True
+2020,Master,17753,Academic College,True,True
+2020,Master,9044,College of Education,False,True
+2020,Master,2496,Open University,False,True
+2020,Master,39590,university_core,True,True
+2020,Master,39590,university_table11_aligned,False,True
+2021,Master,17161,Academic College,True,True
+2021,Master,9302,College of Education,False,True
+2021,Master,2500,Open University,False,True
+2021,Master,39582,university_core,True,True
+2021,Master,39582,university_table11_aligned,False,True
+2022,Master,15734,Academic College,True,True
+2022,Master,8967,College of Education,False,True
+2022,Master,2394,Open University,False,True
+2022,Master,38219,university_core,True,True
+2022,Master,38219,university_table11_aligned,False,True
+2023,Master,16904,Academic College,True,True
+2023,Master,9364,College of Education,False,True
+2023,Master,2369,Open University,False,True
+2023,Master,38581,university_core,True,True
+2023,Master,38581,university_table11_aligned,False,True
+2024,Master,17179,Academic College,True,True
+2024,Master,9169,College of Education,False,True
+2024,Master,2379,Open University,False,True
+2024,Master,39131,university_core,True,True
+2024,Master,39131,university_table11_aligned,False,True

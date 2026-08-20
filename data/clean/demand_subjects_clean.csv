@@ -1,0 +1,596 @@
+﻿year,start_year,subject_he,subject_en,applicants,accepted_first,competition,field_key,institution_type
+2008/09,2008,ארכיטקטורה ובינוי ערים,Architecture & town planning,691,156,4.42948717948718,engineering,University
+2008/09,2008,הנדסה ביוטכנולוגית,Biotechnological engineering,87,37,2.3513513513513513,engineering,University
+2008/09,2008,הנדסה אזרחית,Civil engineering,426,200,2.13,engineering,University
+2008/09,2008,הנדסת חשמל ואלקטרוניקה,Electronic engineering,2276,967,2.3536711478800414,engineering,University
+2008/09,2008,לימודים כלליים,General studies,1036,769,1.3472041612483745,other,University
+2008/09,2008,הנדסת תעשיה וניהול,Industrial & management eng.,1158,513,2.257309941520468,engineering,University
+2008/09,2008,הנדסת מכונות,Mechanical engineering,692,347,1.994236311239193,engineering,University
+2008/09,2008,חינוך,Education,568,305,1.862295081967213,education,University
+2008/09,2008,שפה וספרות עברית,Hebrew lang. & lit.,198,115,1.7217391304347827,languages,University
+2008/09,2008,היסטוריה,History,490,340,1.4411764705882353,humanities_general,University
+2008/09,2008,תולדות האמנות,History of art,223,139,1.60431654676259,arts,University
+2008/09,2008,שפות וספרויות אחרות,Other lang.& lit.,564,282,2.0,languages,University
+2008/09,2008,לימודים רגיונליים,Regional studies,377,267,1.4119850187265917,languages,University
+2008/09,2008,ביולוגיה,Biology,1181,682,1.7316715542521994,biological,University
+2008/09,2008,כימיה,Chemistry,338,195,1.7333333333333334,physical,University
+2008/09,2008,מדעי המחשב,Computer science,1767,853,2.0715123094958967,math_cs,University
+2008/09,2008,מתמטיקה,Mathematics,561,348,1.6120689655172413,math_cs,University
+2008/09,2008,פיזיקה,Physics,436,251,1.7370517928286853,physical,University
+2008/09,2008,סטטיסטיקה,Statistics,164,114,1.4385964912280702,math_cs,University
+2008/09,2008,רפואה כללית,General medicine,2086,390,5.348717948717948,medicine,University
+2008/09,2008,סיעוד,Nursing,1328,626,2.121405750798722,paramedical,University
+2008/09,2008,ריפוי בעיסוק,Occupational therapy,410,177,2.3163841807909606,paramedical,University
+2008/09,2008,רוקחות,Pharmaceutics,296,65,4.553846153846154,paramedical,University
+2008/09,2008,פיסיותרפיה,Physiotherapy,459,153,3.0,paramedical,University
+2008/09,2008,חשבונאות,Accounting,607,280,2.1678571428571427,business,University
+2008/09,2008,מינהל עסקים,Business administration,387,124,3.120967741935484,business,University
+2008/09,2008,תקשורת,Communication,315,142,2.2183098591549295,social,University
+2008/09,2008,כלכלה,Economics,1740,832,2.0913461538461537,social,University
+2008/09,2008,מינהל כללי וציבורי,General & public admin.,624,368,1.6956521739130435,business,University
+2008/09,2008,גיאוגרפיה,Geography,257,176,1.4602272727272727,social,University
+2008/09,2008,משפטים,Law,1618,778,2.0796915167095116,law,University
+2008/09,2008,מדע המדינה,Political science,972,570,1.7052631578947368,social,University
+2008/09,2008,פסיכולוגיה,Psychology,1224,617,1.9837925445705025,social,University
+2008/09,2008,עבודה סוציאלית,Social work,1045,499,2.094188376753507,social,University
+2008/09,2008,סוציולוגיה,Sociology,411,254,1.6181102362204725,social,University
+2009/10,2009,ארכיטקטורה ובינוי ערים,Architecture & town planning,657,186,3.532258064516129,engineering,University
+2009/10,2009,הנדסה ביוטכנולוגית,Biotechnological engineering,54,13,4.153846153846154,engineering,University
+2009/10,2009,הנדסה אזרחית,Civil engineering,518,290,1.7862068965517242,engineering,University
+2009/10,2009,הנדסת חשמל ואלקטרוניקה,Electronic engineering,1836,950,1.9326315789473685,engineering,University
+2009/10,2009,לימודים כלליים,General studies,1033,719,1.4367176634214187,other,University
+2009/10,2009,הנדסת תעשיה וניהול,Industrial & management eng.,920,471,1.9532908704883227,engineering,University
+2009/10,2009,הנדסת מכונות,Mechanical engineering,667,359,1.8579387186629526,engineering,University
+2009/10,2009,חינוך,Education,592,291,2.0343642611683848,education,University
+2009/10,2009,שפה וספרות עברית,Hebrew lang. & lit.,180,105,1.7142857142857142,languages,University
+2009/10,2009,היסטוריה,History,518,372,1.39247311827957,humanities_general,University
+2009/10,2009,תולדות האמנות,History of art,229,134,1.708955223880597,arts,University
+2009/10,2009,שפות וספרויות אחרות,Other lang.& lit.,536,297,1.8047138047138047,languages,University
+2009/10,2009,לימודים רגיונליים,Regional studies,333,247,1.3481781376518218,languages,University
+2009/10,2009,ביולוגיה,Biology,1199,758,1.5817941952506596,biological,University
+2009/10,2009,כימיה,Chemistry,322,188,1.7127659574468086,physical,University
+2009/10,2009,מדעי המחשב,Computer science,1535,817,1.8788249694002448,math_cs,University
+2009/10,2009,מתמטיקה,Mathematics,543,340,1.5970588235294119,math_cs,University
+2009/10,2009,פיזיקה,Physics,400,265,1.509433962264151,physical,University
+2009/10,2009,סטטיסטיקה,Statistics,130,79,1.6455696202531647,math_cs,University
+2009/10,2009,רפואה כללית,General medicine,1605,422,3.8033175355450237,medicine,University
+2009/10,2009,סיעוד,Nursing,1341,648,2.0694444444444446,paramedical,University
+2009/10,2009,ריפוי בעיסוק,Occupational therapy,403,180,2.238888888888889,paramedical,University
+2009/10,2009,רוקחות,Pharmaceutics,307,107,2.869158878504673,paramedical,University
+2009/10,2009,פיסיותרפיה,Physiotherapy,454,154,2.948051948051948,paramedical,University
+2009/10,2009,חשבונאות,Accounting,615,345,1.7826086956521738,business,University
+2009/10,2009,מינהל עסקים,Business administration,296,139,2.129496402877698,business,University
+2009/10,2009,תקשורת,Communication,243,125,1.944,social,University
+2009/10,2009,כלכלה,Economics,1468,747,1.965194109772423,social,University
+2009/10,2009,מינהל כללי וציבורי,General & public admin.,552,302,1.8278145695364238,business,University
+2009/10,2009,גיאוגרפיה,Geography,259,184,1.4076086956521738,social,University
+2009/10,2009,משפטים,Law,1511,720,2.098611111111111,law,University
+2009/10,2009,מדע המדינה,Political science,972,585,1.6615384615384616,social,University
+2009/10,2009,פסיכולוגיה,Psychology,1368,796,1.7185929648241205,social,University
+2009/10,2009,עבודה סוציאלית,Social work,1103,507,2.175542406311637,social,University
+2009/10,2009,סוציולוגיה,Sociology,464,305,1.521311475409836,social,University
+2010/11,2010,ארכיטקטורה ובינוי ערים,Architecture & town planning,720,184,3.9130434782608696,engineering,University
+2010/11,2010,הנדסה ביוטכנולוגית,Biotechnological engineering,58,25,2.32,engineering,University
+2010/11,2010,הנדסה אזרחית,Civil engineering,544,280,1.9428571428571428,engineering,University
+2010/11,2010,הנדסת חשמל ואלקטרוניקה,Electronic engineering,1738,916,1.8973799126637554,engineering,University
+2010/11,2010,לימודים כלליים,General studies,979,732,1.3374316939890711,other,University
+2010/11,2010,הנדסת תעשיה וניהול,Industrial & management eng.,815,452,1.8030973451327434,engineering,University
+2010/11,2010,הנדסת מכונות,Mechanical engineering,679,377,1.8010610079575597,engineering,University
+2010/11,2010,חינוך,Education,568,326,1.7423312883435582,education,University
+2010/11,2010,שפה וספרות עברית,Hebrew lang. & lit.,198,121,1.6363636363636365,languages,University
+2010/11,2010,היסטוריה,History,558,400,1.395,humanities_general,University
+2010/11,2010,תולדות האמנות,History of art,258,184,1.4021739130434783,arts,University
+2010/11,2010,שפות וספרויות אחרות,Other lang.& lit.,519,279,1.8602150537634408,languages,University
+2010/11,2010,לימודים רגיונליים,Regional studies,299,227,1.3171806167400881,languages,University
+2010/11,2010,ביולוגיה,Biology,1178,733,1.6070941336971352,biological,University
+2010/11,2010,כימיה,Chemistry,330,206,1.6019417475728155,physical,University
+2010/11,2010,מדעי המחשב,Computer science,1399,822,1.7019464720194648,math_cs,University
+2010/11,2010,מתמטיקה,Mathematics,524,341,1.5366568914956011,math_cs,University
+2010/11,2010,פיזיקה,Physics,411,277,1.483754512635379,physical,University
+2010/11,2010,סטטיסטיקה,Statistics,128,86,1.4883720930232558,math_cs,University
+2010/11,2010,רפואה כללית,General medicine,1865,455,4.0989010989010985,medicine,University
+2010/11,2010,סיעוד,Nursing,1421,679,2.0927835051546393,paramedical,University
+2010/11,2010,ריפוי בעיסוק,Occupational therapy,391,173,2.260115606936416,paramedical,University
+2010/11,2010,רוקחות,Pharmaceutics,299,108,2.7685185185185186,paramedical,University
+2010/11,2010,פיסיותרפיה,Physiotherapy,370,159,2.3270440251572326,paramedical,University
+2010/11,2010,חשבונאות,Accounting,596,322,1.8509316770186335,business,University
+2010/11,2010,מינהל עסקים,Business administration,260,132,1.9696969696969697,business,University
+2010/11,2010,תקשורת,Communication,225,121,1.859504132231405,social,University
+2010/11,2010,כלכלה,Economics,1381,795,1.7371069182389938,social,University
+2010/11,2010,מינהל כללי וציבורי,General & public admin.,810,513,1.5789473684210527,business,University
+2010/11,2010,גיאוגרפיה,Geography,273,186,1.467741935483871,social,University
+2010/11,2010,משפטים,Law,1451,750,1.9346666666666668,law,University
+2010/11,2010,מדע המדינה,Political science,780,519,1.5028901734104045,social,University
+2010/11,2010,פסיכולוגיה,Psychology,1309,788,1.6611675126903553,social,University
+2010/11,2010,עבודה סוציאלית,Social work,959,484,1.9814049586776858,social,University
+2010/11,2010,סוציולוגיה,Sociology,447,308,1.4512987012987013,social,University
+2011/12,2011,ארכיטקטורה ובינוי ערים,Architecture & town planning,650,165,3.9393939393939394,engineering,University
+2011/12,2011,הנדסה ביוטכנולוגית,Biotechnological engineering,69,31,2.225806451612903,engineering,University
+2011/12,2011,הנדסה אזרחית,Civil engineering,541,291,1.859106529209622,engineering,University
+2011/12,2011,הנדסת חשמל ואלקטרוניקה,Electronic engineering,1753,932,1.8809012875536482,engineering,University
+2011/12,2011,לימודים כלליים,General studies,1057,835,1.2658682634730538,other,University
+2011/12,2011,הנדסת תעשיה וניהול,Industrial & management eng.,784,442,1.7737556561085972,engineering,University
+2011/12,2011,הנדסת מכונות,Mechanical engineering,696,418,1.6650717703349283,engineering,University
+2011/12,2011,חינוך,Education,618,331,1.8670694864048338,education,University
+2011/12,2011,שפה וספרות עברית,Hebrew lang. & lit.,262,143,1.832167832167832,languages,University
+2011/12,2011,היסטוריה,History,535,388,1.3788659793814433,humanities_general,University
+2011/12,2011,תולדות האמנות,History of art,209,140,1.4928571428571429,arts,University
+2011/12,2011,שפות וספרויות אחרות,Other lang.& lit.,440,244,1.8032786885245902,languages,University
+2011/12,2011,לימודים רגיונליים,Regional studies,315,232,1.3577586206896552,languages,University
+2011/12,2011,ביולוגיה,Biology,1526,966,1.5797101449275361,biological,University
+2011/12,2011,כימיה,Chemistry,300,174,1.7241379310344827,physical,University
+2011/12,2011,מדעי המחשב,Computer science,1526,852,1.7910798122065728,math_cs,University
+2011/12,2011,מתמטיקה,Mathematics,540,345,1.565217391304348,math_cs,University
+2011/12,2011,פיזיקה,Physics,382,252,1.5158730158730158,physical,University
+2011/12,2011,סטטיסטיקה,Statistics,114,83,1.3734939759036144,math_cs,University
+2011/12,2011,רפואה כללית,General medicine,1600,440,3.6363636363636362,medicine,University
+2011/12,2011,סיעוד,Nursing,1366,680,2.0088235294117647,paramedical,University
+2011/12,2011,ריפוי בעיסוק,Occupational therapy,366,166,2.2048192771084336,paramedical,University
+2011/12,2011,רוקחות,Pharmaceutics,194,79,2.4556962025316458,paramedical,University
+2011/12,2011,פיסיותרפיה,Physiotherapy,391,162,2.4135802469135803,paramedical,University
+2011/12,2011,חשבונאות,Accounting,555,330,1.6818181818181819,business,University
+2011/12,2011,מינהל עסקים,Business administration,229,122,1.8770491803278688,business,University
+2011/12,2011,תקשורת,Communication,299,188,1.5904255319148937,social,University
+2011/12,2011,כלכלה,Economics,1335,784,1.7028061224489797,social,University
+2011/12,2011,מינהל כללי וציבורי,General & public admin.,798,525,1.52,business,University
+2011/12,2011,גיאוגרפיה,Geography,247,178,1.3876404494382022,social,University
+2011/12,2011,משפטים,Law,1406,783,1.7956577266922094,law,University
+2011/12,2011,מדע המדינה,Political science,765,539,1.4192949907235621,social,University
+2011/12,2011,פסיכולוגיה,Psychology,1333,853,1.5627198124267292,social,University
+2011/12,2011,עבודה סוציאלית,Social work,810,450,1.8,social,University
+2011/12,2011,סוציולוגיה,Sociology,440,332,1.3253012048192772,social,University
+2012/13,2012,ארכיטקטורה ובינוי ערים,Architecture & town planning,603,165,3.6545454545454548,engineering,University
+2012/13,2012,הנדסה ביוטכנולוגית,Biotechnological engineering,65,33,1.9696969696969697,engineering,University
+2012/13,2012,הנדסה אזרחית,Civil engineering,489,316,1.5474683544303798,engineering,University
+2012/13,2012,הנדסת חשמל ואלקטרוניקה,Electronic engineering,1658,943,1.7582184517497348,engineering,University
+2012/13,2012,לימודים כלליים,General studies,1195,923,1.294691224268689,other,University
+2012/13,2012,הנדסת תעשיה וניהול,Industrial & management eng.,713,429,1.662004662004662,engineering,University
+2012/13,2012,הנדסת מכונות,Mechanical engineering,627,358,1.7513966480446927,engineering,University
+2012/13,2012,חינוך,Education,526,327,1.6085626911314985,education,University
+2012/13,2012,שפה וספרות עברית,Hebrew lang. & lit.,184,106,1.7358490566037736,languages,University
+2012/13,2012,היסטוריה,History,433,338,1.2810650887573964,humanities_general,University
+2012/13,2012,תולדות האמנות,History of art,166,116,1.4310344827586208,arts,University
+2012/13,2012,שפות וספרויות אחרות,Other lang.& lit.,445,227,1.960352422907489,languages,University
+2012/13,2012,לימודים רגיונליים,Regional studies,309,228,1.355263157894737,languages,University
+2012/13,2012,ביולוגיה,Biology,1060,661,1.6036308623298032,biological,University
+2012/13,2012,כימיה,Chemistry,276,168,1.6428571428571428,physical,University
+2012/13,2012,מדעי המחשב,Computer science,1611,953,1.6904512067156348,math_cs,University
+2012/13,2012,מתמטיקה,Mathematics,515,344,1.497093023255814,math_cs,University
+2012/13,2012,פיזיקה,Physics,400,275,1.4545454545454546,physical,University
+2012/13,2012,סטטיסטיקה,Statistics,86,58,1.4827586206896552,math_cs,University
+2012/13,2012,רפואה כללית,General medicine,1451,433,3.351039260969977,medicine,University
+2012/13,2012,סיעוד,Nursing,1352,699,1.9341917024320459,paramedical,University
+2012/13,2012,ריפוי בעיסוק,Occupational therapy,343,167,2.053892215568862,paramedical,University
+2012/13,2012,רוקחות,Pharmaceutics,172,90,1.9111111111111112,paramedical,University
+2012/13,2012,פיסיותרפיה,Physiotherapy,346,162,2.1358024691358026,paramedical,University
+2012/13,2012,חשבונאות,Accounting,469,277,1.6931407942238268,business,University
+2012/13,2012,מינהל עסקים,Business administration,184,103,1.7864077669902914,business,University
+2012/13,2012,תקשורת,Communication,270,189,1.4285714285714286,social,University
+2012/13,2012,כלכלה,Economics,1192,732,1.6284153005464481,social,University
+2012/13,2012,מינהל כללי וציבורי,General & public admin.,718,477,1.5052410901467506,business,University
+2012/13,2012,גיאוגרפיה,Geography,212,149,1.4228187919463087,social,University
+2012/13,2012,משפטים,Law,1332,762,1.7480314960629921,law,University
+2012/13,2012,מדע המדינה,Political science,772,563,1.3712255772646536,social,University
+2012/13,2012,פסיכולוגיה,Psychology,1153,738,1.562330623306233,social,University
+2012/13,2012,עבודה סוציאלית,Social work,710,438,1.6210045662100456,social,University
+2012/13,2012,סוציולוגיה,Sociology,322,224,1.4375,social,University
+2013/14,2013,ארכיטקטורה ובינוי ערים,Architecture & town planning,420,181,2.320441988950276,engineering,University
+2013/14,2013,הנדסה ביוטכנולוגית,Biotechnological engineering,41,21,1.9523809523809523,engineering,University
+2013/14,2013,הנדסה אזרחית,Civil engineering,549,361,1.520775623268698,engineering,University
+2013/14,2013,הנדסת חשמל ואלקטרוניקה,Electronic engineering,1677,1021,1.6425073457394712,engineering,University
+2013/14,2013,לימודים כלליים,General studies,1274,950,1.3410526315789473,other,University
+2013/14,2013,הנדסת תעשיה וניהול,Industrial & management eng.,637,383,1.6631853785900783,engineering,University
+2013/14,2013,הנדסת מכונות,Mechanical engineering,631,400,1.5775,engineering,University
+2013/14,2013,חינוך,Education,501,321,1.560747663551402,education,University
+2013/14,2013,שפה וספרות עברית,Hebrew lang. & lit.,184,106,1.7358490566037736,languages,University
+2013/14,2013,היסטוריה,History,398,302,1.3178807947019868,humanities_general,University
+2013/14,2013,תולדות האמנות,History of art,174,118,1.4745762711864407,arts,University
+2013/14,2013,שפות וספרויות אחרות,Other lang.& lit.,423,229,1.8471615720524017,languages,University
+2013/14,2013,לימודים רגיונליים,Regional studies,276,222,1.2432432432432432,languages,University
+2013/14,2013,ביולוגיה,Biology,1001,620,1.614516129032258,biological,University
+2013/14,2013,כימיה,Chemistry,274,196,1.3979591836734695,physical,University
+2013/14,2013,מדעי המחשב,Computer science,1616,988,1.6356275303643724,math_cs,University
+2013/14,2013,מתמטיקה,Mathematics,485,310,1.564516129032258,math_cs,University
+2013/14,2013,פיזיקה,Physics,391,267,1.4644194756554307,physical,University
+2013/14,2013,סטטיסטיקה,Statistics,87,58,1.5,math_cs,University
+2013/14,2013,רפואה כללית,General medicine,1214,351,3.4586894586894585,medicine,University
+2013/14,2013,סיעוד,Nursing,1300,699,1.859799713876967,paramedical,University
+2013/14,2013,ריפוי בעיסוק,Occupational therapy,339,192,1.765625,paramedical,University
+2013/14,2013,רוקחות,Pharmaceutics,132,63,2.0952380952380953,paramedical,University
+2013/14,2013,פיסיותרפיה,Physiotherapy,285,174,1.6379310344827587,paramedical,University
+2013/14,2013,חשבונאות,Accounting,411,302,1.3609271523178808,business,University
+2013/14,2013,מינהל עסקים,Business administration,120,56,2.142857142857143,business,University
+2013/14,2013,תקשורת,Communication,223,154,1.448051948051948,social,University
+2013/14,2013,כלכלה,Economics,1028,703,1.4623044096728308,social,University
+2013/14,2013,מינהל כללי וציבורי,General & public admin.,596,407,1.4643734643734643,business,University
+2013/14,2013,גיאוגרפיה,Geography,223,165,1.3515151515151516,social,University
+2013/14,2013,משפטים,Law,1278,749,1.7062750333778371,law,University
+2013/14,2013,מדע המדינה,Political science,836,583,1.4339622641509433,social,University
+2013/14,2013,פסיכולוגיה,Psychology,977,680,1.436764705882353,social,University
+2013/14,2013,עבודה סוציאלית,Social work,730,480,1.5208333333333333,social,University
+2013/14,2013,סוציולוגיה,Sociology,328,247,1.3279352226720649,social,University
+2014/15,2014,ארכיטקטורה ובינוי ערים,Architecture & town planning,443,177,2.5028248587570623,engineering,University
+2014/15,2014,הנדסה ביוטכנולוגית,Biotechnological engineering,46,22,2.090909090909091,engineering,University
+2014/15,2014,הנדסה אזרחית,Civil engineering,626,351,1.7834757834757835,engineering,University
+2014/15,2014,הנדסת חשמל ואלקטרוניקה,Electronic engineering,1825,1060,1.721698113207547,engineering,University
+2014/15,2014,לימודים כלליים,General studies,1140,909,1.2541254125412542,other,University
+2014/15,2014,הנדסת תעשיה וניהול,Industrial & management eng.,591,329,1.796352583586626,engineering,University
+2014/15,2014,הנדסת מכונות,Mechanical engineering,617,363,1.699724517906336,engineering,University
+2014/15,2014,חינוך,Education,473,293,1.6143344709897611,education,University
+2014/15,2014,שפה וספרות עברית,Hebrew lang. & lit.,158,93,1.6989247311827957,languages,University
+2014/15,2014,היסטוריה,History,374,281,1.3309608540925266,humanities_general,University
+2014/15,2014,תולדות האמנות,History of art,226,145,1.5586206896551724,arts,University
+2014/15,2014,שפות וספרויות אחרות,Other lang.& lit.,432,197,2.1928934010152283,languages,University
+2014/15,2014,לימודים רגיונליים,Regional studies,286,215,1.330232558139535,languages,University
+2014/15,2014,ביולוגיה,Biology,1043,643,1.6220839813374806,biological,University
+2014/15,2014,כימיה,Chemistry,320,210,1.5238095238095237,physical,University
+2014/15,2014,מדעי המחשב,Computer science,1821,1063,1.7130761994355597,math_cs,University
+2014/15,2014,מתמטיקה,Mathematics,546,329,1.6595744680851063,math_cs,University
+2014/15,2014,פיזיקה,Physics,412,300,1.3733333333333333,physical,University
+2014/15,2014,סטטיסטיקה,Statistics,86,61,1.4098360655737705,math_cs,University
+2014/15,2014,רפואה כללית,General medicine,1717,453,3.7902869757174393,medicine,University
+2014/15,2014,סיעוד,Nursing,1721,859,2.0034924330616994,paramedical,University
+2014/15,2014,ריפוי בעיסוק,Occupational therapy,384,197,1.9492385786802031,paramedical,University
+2014/15,2014,רוקחות,Pharmaceutics,145,61,2.377049180327869,paramedical,University
+2014/15,2014,פיסיותרפיה,Physiotherapy,279,162,1.7222222222222223,paramedical,University
+2014/15,2014,חשבונאות,Accounting,324,220,1.4727272727272727,business,University
+2014/15,2014,מינהל עסקים,Business administration,132,84,1.5714285714285714,business,University
+2014/15,2014,תקשורת,Communication,214,153,1.3986928104575163,social,University
+2014/15,2014,כלכלה,Economics,996,681,1.4625550660792952,social,University
+2014/15,2014,מינהל כללי וציבורי,General & public admin.,640,466,1.3733905579399142,business,University
+2014/15,2014,גיאוגרפיה,Geography,203,150,1.3533333333333333,social,University
+2014/15,2014,משפטים,Law,1212,704,1.7215909090909092,law,University
+2014/15,2014,מדע המדינה,Political science,647,491,1.3177189409368635,social,University
+2014/15,2014,פסיכולוגיה,Psychology,1002,674,1.486646884272997,social,University
+2014/15,2014,עבודה סוציאלית,Social work,783,488,1.6045081967213115,social,University
+2014/15,2014,סוציולוגיה,Sociology,272,187,1.4545454545454546,social,University
+2015/16,2015,ארכיטקטורה ובינוי ערים,Architecture & town planning,507,252,2.011904761904762,engineering,University
+2015/16,2015,הנדסה ביוטכנולוגית,Biotechnological engineering,42,25,1.68,engineering,University
+2015/16,2015,הנדסה אזרחית,Civil engineering,1279,701,1.8245363766048501,engineering,University
+2015/16,2015,הנדסת חשמל ואלקטרוניקה,Electronic engineering,2082,1189,1.7510513036164845,engineering,University
+2015/16,2015,לימודים כלליים,General studies,1046,826,1.2663438256658595,other,University
+2015/16,2015,הנדסת תעשיה וניהול,Industrial & management eng.,875,469,1.8656716417910448,engineering,University
+2015/16,2015,הנדסת מכונות,Mechanical engineering,791,458,1.7270742358078603,engineering,University
+2015/16,2015,חינוך,Education,423,271,1.5608856088560885,education,University
+2015/16,2015,שפה וספרות עברית,Hebrew lang. & lit.,153,84,1.8214285714285714,languages,University
+2015/16,2015,היסטוריה,History,317,224,1.4151785714285714,humanities_general,University
+2015/16,2015,תולדות האמנות,History of art,249,143,1.7412587412587412,arts,University
+2015/16,2015,שפות וספרויות אחרות,Other lang.& lit.,459,244,1.8811475409836065,languages,University
+2015/16,2015,לימודים רגיונליים,Regional studies,284,207,1.3719806763285025,languages,University
+2015/16,2015,ביולוגיה,Biology,1045,668,1.56437125748503,biological,University
+2015/16,2015,כימיה,Chemistry,262,176,1.4886363636363635,physical,University
+2015/16,2015,מדעי המחשב,Computer science,2093,1287,1.6262626262626263,math_cs,University
+2015/16,2015,מתמטיקה,Mathematics,575,370,1.554054054054054,math_cs,University
+2015/16,2015,פיזיקה,Physics,389,269,1.446096654275093,physical,University
+2015/16,2015,סטטיסטיקה,Statistics,80,56,1.4285714285714286,math_cs,University
+2015/16,2015,רפואה כללית,General medicine,2035,518,3.9285714285714284,medicine,University
+2015/16,2015,סיעוד,Nursing,1967,875,2.248,paramedical,University
+2015/16,2015,ריפוי בעיסוק,Occupational therapy,433,217,1.9953917050691243,paramedical,University
+2015/16,2015,רוקחות,Pharmaceutics,162,80,2.025,paramedical,University
+2015/16,2015,פיסיותרפיה,Physiotherapy,355,206,1.7233009708737863,paramedical,University
+2015/16,2015,חשבונאות,Accounting,364,247,1.4736842105263157,business,University
+2015/16,2015,מינהל עסקים,Business administration,122,81,1.5061728395061729,business,University
+2015/16,2015,תקשורת,Communication,303,212,1.429245283018868,social,University
+2015/16,2015,כלכלה,Economics,1222,778,1.570694087403599,social,University
+2015/16,2015,מינהל כללי וציבורי,General & public admin.,885,616,1.4366883116883118,business,University
+2015/16,2015,גיאוגרפיה,Geography,213,169,1.2603550295857988,social,University
+2015/16,2015,משפטים,Law,1179,678,1.738938053097345,law,University
+2015/16,2015,מדע המדינה,Political science,750,591,1.2690355329949239,social,University
+2015/16,2015,פסיכולוגיה,Psychology,976,733,1.3315143246930423,social,University
+2015/16,2015,עבודה סוציאלית,Social work,1027,654,1.570336391437309,social,University
+2015/16,2015,סוציולוגיה,Sociology,206,140,1.4714285714285715,social,University
+2016/17,2016,ארכיטקטורה ובינוי ערים,Architecture & town planning,514,261,1.9693486590038314,engineering,University
+2016/17,2016,הנדסה ביוטכנולוגית,Biotechnological engineering,37,18,2.0555555555555554,engineering,University
+2016/17,2016,הנדסה אזרחית,Civil engineering,1473,715,2.06013986013986,engineering,University
+2016/17,2016,הנדסת חשמל ואלקטרוניקה,Electronic engineering,2330,1325,1.758490566037736,engineering,University
+2016/17,2016,לימודים כלליים,General studies,1055,845,1.2485207100591715,other,University
+2016/17,2016,הנדסת תעשיה וניהול,Industrial & management eng.,939,543,1.729281767955801,engineering,University
+2016/17,2016,הנדסת מכונות,Mechanical engineering,739,443,1.6681715575620768,engineering,University
+2016/17,2016,חינוך,Education,418,214,1.9532710280373833,education,University
+2016/17,2016,שפה וספרות עברית,Hebrew lang. & lit.,93,46,2.0217391304347827,languages,University
+2016/17,2016,היסטוריה,History,343,225,1.5244444444444445,humanities_general,University
+2016/17,2016,תולדות האמנות,History of art,221,123,1.7967479674796747,arts,University
+2016/17,2016,שפות וספרויות אחרות,Other lang.& lit.,436,232,1.8793103448275863,languages,University
+2016/17,2016,לימודים רגיונליים,Regional studies,266,202,1.316831683168317,languages,University
+2016/17,2016,ביולוגיה,Biology,1113,696,1.5991379310344827,biological,University
+2016/17,2016,כימיה,Chemistry,318,186,1.7096774193548387,physical,University
+2016/17,2016,מדעי המחשב,Computer science,2410,1414,1.7043847241867043,math_cs,University
+2016/17,2016,מתמטיקה,Mathematics,550,328,1.6768292682926829,math_cs,University
+2016/17,2016,פיזיקה,Physics,423,284,1.4894366197183098,physical,University
+2016/17,2016,סטטיסטיקה,Statistics,74,53,1.3962264150943395,math_cs,University
+2016/17,2016,רפואה כללית,General medicine,2110,570,3.7017543859649122,medicine,University
+2016/17,2016,סיעוד,Nursing,1800,697,2.582496413199426,paramedical,University
+2016/17,2016,ריפוי בעיסוק,Occupational therapy,424,211,2.009478672985782,paramedical,University
+2016/17,2016,רוקחות,Pharmaceutics,169,80,2.1125,paramedical,University
+2016/17,2016,פיסיותרפיה,Physiotherapy,372,191,1.9476439790575917,paramedical,University
+2016/17,2016,חשבונאות,Accounting,431,288,1.4965277777777777,business,University
+2016/17,2016,מינהל עסקים,Business administration,141,92,1.5326086956521738,business,University
+2016/17,2016,תקשורת,Communication,357,253,1.4110671936758894,social,University
+2016/17,2016,כלכלה,Economics,1058,714,1.4817927170868348,social,University
+2016/17,2016,מינהל כללי וציבורי,General & public admin.,977,696,1.403735632183908,business,University
+2016/17,2016,גיאוגרפיה,Geography,167,110,1.518181818181818,social,University
+2016/17,2016,משפטים,Law,1239,740,1.6743243243243244,law,University
+2016/17,2016,מדע המדינה,Political science,701,516,1.3585271317829457,social,University
+2016/17,2016,פסיכולוגיה,Psychology,999,642,1.5560747663551402,social,University
+2016/17,2016,עבודה סוציאלית,Social work,1166,674,1.7299703264094954,social,University
+2016/17,2016,סוציולוגיה,Sociology,226,142,1.591549295774648,social,University
+2017/18,2017,ארכיטקטורה ובינוי ערים,Architecture & town planning,502,249,2.0160642570281126,engineering,University
+2017/18,2017,הנדסה ביוטכנולוגית,Biotechnological engineering,38,18,2.111111111111111,engineering,University
+2017/18,2017,הנדסה אזרחית,Civil engineering,1453,799,1.818523153942428,engineering,University
+2017/18,2017,הנדסת חשמל ואלקטרוניקה,Electronic engineering,2145,1239,1.7312348668280872,engineering,University
+2017/18,2017,לימודים כלליים,General studies,873,694,1.2579250720461095,other,University
+2017/18,2017,הנדסת תעשיה וניהול,Industrial & management eng.,968,560,1.7285714285714286,engineering,University
+2017/18,2017,הנדסת מכונות,Mechanical engineering,774,502,1.5418326693227091,engineering,University
+2017/18,2017,חינוך,Education,421,235,1.7914893617021277,education,University
+2017/18,2017,שפה וספרות עברית,Hebrew lang. & lit.,131,77,1.7012987012987013,languages,University
+2017/18,2017,היסטוריה,History,320,240,1.3333333333333333,humanities_general,University
+2017/18,2017,תולדות האמנות,History of art,225,131,1.717557251908397,arts,University
+2017/18,2017,שפות וספרויות אחרות,Other lang.& lit.,442,228,1.9385964912280702,languages,University
+2017/18,2017,לימודים רגיונליים,Regional studies,231,163,1.4171779141104295,languages,University
+2017/18,2017,ביולוגיה,Biology,859,515,1.6679611650485437,biological,University
+2017/18,2017,כימיה,Chemistry,330,182,1.8131868131868132,physical,University
+2017/18,2017,מדעי המחשב,Computer science,2831,1686,1.6791221826809015,math_cs,University
+2017/18,2017,מתמטיקה,Mathematics,546,319,1.7115987460815048,math_cs,University
+2017/18,2017,פיזיקה,Physics,415,285,1.456140350877193,physical,University
+2017/18,2017,סטטיסטיקה,Statistics,61,41,1.4878048780487805,math_cs,University
+2017/18,2017,רפואה כללית,General medicine,2051,555,3.6954954954954955,medicine,University
+2017/18,2017,סיעוד,Nursing,1620,653,2.4808575803981623,paramedical,University
+2017/18,2017,ריפוי בעיסוק,Occupational therapy,399,198,2.015151515151515,paramedical,University
+2017/18,2017,רוקחות,Pharmaceutics,173,90,1.9222222222222223,paramedical,University
+2017/18,2017,פיסיותרפיה,Physiotherapy,365,187,1.9518716577540107,paramedical,University
+2017/18,2017,חשבונאות,Accounting,406,263,1.543726235741445,business,University
+2017/18,2017,מינהל עסקים,Business administration,318,221,1.4389140271493213,business,University
+2017/18,2017,תקשורת,Communication,356,264,1.3484848484848484,social,University
+2017/18,2017,כלכלה,Economics,751,546,1.3754578754578755,social,University
+2017/18,2017,מינהל כללי וציבורי,General & public admin.,974,677,1.4387001477104875,business,University
+2017/18,2017,גיאוגרפיה,Geography,139,98,1.4183673469387754,social,University
+2017/18,2017,משפטים,Law,1227,773,1.5873221216041398,law,University
+2017/18,2017,מדע המדינה,Political science,650,488,1.3319672131147542,social,University
+2017/18,2017,פסיכולוגיה,Psychology,1385,964,1.4367219917012448,social,University
+2017/18,2017,עבודה סוציאלית,Social work,1090,656,1.6615853658536586,social,University
+2017/18,2017,סוציולוגיה,Sociology,255,184,1.3858695652173914,social,University
+2018/19,2018,ארכיטקטורה ובינוי ערים,Architecture & town planning,524,249,2.104417670682731,engineering,University
+2018/19,2018,הנדסה ביוטכנולוגית,Biotechnological engineering,25,8,3.125,engineering,University
+2018/19,2018,הנדסה אזרחית,Civil engineering,1461,853,1.712778429073857,engineering,University
+2018/19,2018,הנדסת חשמל ואלקטרוניקה,Electronic engineering,2118,1287,1.6456876456876457,engineering,University
+2018/19,2018,לימודים כלליים,General studies,1127,953,1.1825813221406085,other,University
+2018/19,2018,הנדסת תעשיה וניהול,Industrial & management eng.,956,602,1.5880398671096345,engineering,University
+2018/19,2018,הנדסת מכונות,Mechanical engineering,663,394,1.6827411167512691,engineering,University
+2018/19,2018,חינוך,Education,438,263,1.6653992395437263,education,University
+2018/19,2018,שפה וספרות עברית,Hebrew lang. & lit.,135,77,1.7532467532467533,languages,University
+2018/19,2018,היסטוריה,History,274,189,1.4497354497354498,humanities_general,University
+2018/19,2018,תולדות האמנות,History of art,228,131,1.7404580152671756,arts,University
+2018/19,2018,שפות וספרויות אחרות,Other lang.& lit.,450,224,2.0089285714285716,languages,University
+2018/19,2018,לימודים רגיונליים,Regional studies,231,169,1.3668639053254439,languages,University
+2018/19,2018,ביולוגיה,Biology,935,608,1.537828947368421,biological,University
+2018/19,2018,כימיה,Chemistry,311,201,1.5472636815920398,physical,University
+2018/19,2018,מדעי המחשב,Computer science,3173,1885,1.683289124668435,math_cs,University
+2018/19,2018,מתמטיקה,Mathematics,700,406,1.7241379310344827,math_cs,University
+2018/19,2018,פיזיקה,Physics,476,337,1.4124629080118694,physical,University
+2018/19,2018,סטטיסטיקה,Statistics,100,66,1.5151515151515151,math_cs,University
+2018/19,2018,רפואה כללית,General medicine,2226,481,4.627858627858628,medicine,University
+2018/19,2018,סיעוד,Nursing,1702,722,2.3573407202216066,paramedical,University
+2018/19,2018,ריפוי בעיסוק,Occupational therapy,400,196,2.0408163265306123,paramedical,University
+2018/19,2018,רוקחות,Pharmaceutics,194,108,1.7962962962962963,paramedical,University
+2018/19,2018,פיסיותרפיה,Physiotherapy,372,200,1.86,paramedical,University
+2018/19,2018,חשבונאות,Accounting,427,265,1.6113207547169812,business,University
+2018/19,2018,מינהל עסקים,Business administration,343,237,1.4472573839662448,business,University
+2018/19,2018,תקשורת,Communication,366,245,1.493877551020408,social,University
+2018/19,2018,כלכלה,Economics,859,592,1.4510135135135136,social,University
+2018/19,2018,מינהל כללי וציבורי,General & public admin.,922,643,1.4339035769828927,business,University
+2018/19,2018,גיאוגרפיה,Geography,159,112,1.4196428571428572,social,University
+2018/19,2018,משפטים,Law,1276,800,1.595,law,University
+2018/19,2018,מדע המדינה,Political science,670,518,1.2934362934362935,social,University
+2018/19,2018,פסיכולוגיה,Psychology,1441,1012,1.423913043478261,social,University
+2018/19,2018,עבודה סוציאלית,Social work,994,613,1.6215334420880914,social,University
+2018/19,2018,סוציולוגיה,Sociology,241,166,1.4518072289156627,social,University
+2019/20,2019,ארכיטקטורה ובינוי ערים,Architecture & town planning,566,268,2.111940298507463,engineering,University
+2019/20,2019,הנדסה ביוטכנולוגית,Biotechnological engineering,33,12,2.75,engineering,University
+2019/20,2019,הנדסה אזרחית,Civil engineering,1404,668,2.1017964071856285,engineering,University
+2019/20,2019,הנדסת חשמל ואלקטרוניקה,Electronic engineering,2330,1421,1.6396903589021816,engineering,University
+2019/20,2019,לימודים כלליים,General studies,1060,694,1.5273775216138328,other,University
+2019/20,2019,הנדסת תעשיה וניהול,Industrial & management eng.,1052,636,1.6540880503144655,engineering,University
+2019/20,2019,הנדסת מכונות,Mechanical engineering,790,471,1.6772823779193207,engineering,University
+2019/20,2019,חינוך,Education,332,199,1.6683417085427135,education,University
+2019/20,2019,שפה וספרות עברית,Hebrew lang. & lit.,123,69,1.7826086956521738,languages,University
+2019/20,2019,היסטוריה,History,323,238,1.3571428571428572,humanities_general,University
+2019/20,2019,תולדות האמנות,History of art,222,131,1.6946564885496183,arts,University
+2019/20,2019,שפות וספרויות אחרות,Other lang.& lit.,450,226,1.991150442477876,languages,University
+2019/20,2019,לימודים רגיונליים,Regional studies,366,217,1.6866359447004609,languages,University
+2019/20,2019,ביולוגיה,Biology,1050,675,1.5555555555555556,biological,University
+2019/20,2019,כימיה,Chemistry,300,203,1.477832512315271,physical,University
+2019/20,2019,מדעי המחשב,Computer science,3687,2216,1.663808664259928,math_cs,University
+2019/20,2019,מתמטיקה,Mathematics,734,481,1.525987525987526,math_cs,University
+2019/20,2019,פיזיקה,Physics,395,265,1.490566037735849,physical,University
+2019/20,2019,סטטיסטיקה,Statistics,139,92,1.5108695652173914,math_cs,University
+2019/20,2019,רפואה כללית,General medicine,2241,484,4.630165289256198,medicine,University
+2019/20,2019,סיעוד,Nursing,1681,757,2.2206076618229855,paramedical,University
+2019/20,2019,ריפוי בעיסוק,Occupational therapy,394,193,2.0414507772020727,paramedical,University
+2019/20,2019,רוקחות,Pharmaceutics,248,150,1.6533333333333333,paramedical,University
+2019/20,2019,פיסיותרפיה,Physiotherapy,395,200,1.975,paramedical,University
+2019/20,2019,חשבונאות,Accounting,478,334,1.4311377245508983,business,University
+2019/20,2019,מינהל עסקים,Business administration,375,260,1.4423076923076923,business,University
+2019/20,2019,תקשורת,Communication,427,278,1.5359712230215827,social,University
+2019/20,2019,כלכלה,Economics,904,605,1.4942148760330578,social,University
+2019/20,2019,מינהל כללי וציבורי,General & public admin.,842,593,1.4198988195615514,business,University
+2019/20,2019,גיאוגרפיה,Geography,180,134,1.3432835820895523,social,University
+2019/20,2019,משפטים,Law,1469,850,1.728235294117647,law,University
+2019/20,2019,מדע המדינה,Political science,753,591,1.2741116751269035,social,University
+2019/20,2019,פסיכולוגיה,Psychology,1447,975,1.484102564102564,social,University
+2019/20,2019,עבודה סוציאלית,Social work,958,608,1.575657894736842,social,University
+2019/20,2019,סוציולוגיה,Sociology,352,260,1.353846153846154,social,University
+2020/21,2020,ארכיטקטורה ובינוי ערים,Architecture & town planning,818,286,2.86013986013986,engineering,University
+2020/21,2020,הנדסה ביוטכנולוגית,Biotechnological engineering,63,11,5.7272727272727275,engineering,University
+2020/21,2020,הנדסה אזרחית,Civil engineering,1692,821,2.0609013398294764,engineering,University
+2020/21,2020,הנדסת חשמל ואלקטרוניקה,Electronic engineering,2912,1599,1.8211382113821137,engineering,University
+2020/21,2020,לימודים כלליים,General studies,781,579,1.3488773747841105,other,University
+2020/21,2020,הנדסת תעשיה וניהול,Industrial & management eng.,1554,801,1.9400749063670413,engineering,University
+2020/21,2020,הנדסת מכונות,Mechanical engineering,997,560,1.7803571428571427,engineering,University
+2020/21,2020,חינוך,Education,428,263,1.6273764258555132,education,University
+2020/21,2020,שפה וספרות עברית,Hebrew lang. & lit.,139,79,1.759493670886076,languages,University
+2020/21,2020,היסטוריה,History,382,285,1.3403508771929824,humanities_general,University
+2020/21,2020,תולדות האמנות,History of art,296,161,1.8385093167701863,arts,University
+2020/21,2020,שפות וספרויות אחרות,Other lang.& lit.,472,222,2.126126126126126,languages,University
+2020/21,2020,לימודים רגיונליים,Regional studies,321,249,1.2891566265060241,languages,University
+2020/21,2020,ביולוגיה,Biology,1435,878,1.6343963553530751,biological,University
+2020/21,2020,כימיה,Chemistry,450,297,1.5151515151515151,physical,University
+2020/21,2020,מדעי המחשב,Computer science,4373,2280,1.917982456140351,math_cs,University
+2020/21,2020,מתמטיקה,Mathematics,821,543,1.5119705340699816,math_cs,University
+2020/21,2020,פיזיקה,Physics,489,339,1.4424778761061947,physical,University
+2020/21,2020,סטטיסטיקה,Statistics,178,112,1.5892857142857142,math_cs,University
+2020/21,2020,רפואה כללית,General medicine,2476,526,4.7072243346007605,medicine,University
+2020/21,2020,סיעוד,Nursing,2221,900,2.4677777777777776,paramedical,University
+2020/21,2020,ריפוי בעיסוק,Occupational therapy,508,225,2.2577777777777777,paramedical,University
+2020/21,2020,רוקחות,Pharmaceutics,453,221,2.0497737556561084,paramedical,University
+2020/21,2020,פיסיותרפיה,Physiotherapy,426,201,2.1194029850746268,paramedical,University
+2020/21,2020,חשבונאות,Accounting,668,457,1.461706783369803,business,University
+2020/21,2020,מינהל עסקים,Business administration,579,416,1.3918269230769231,business,University
+2020/21,2020,תקשורת,Communication,586,390,1.5025641025641026,social,University
+2020/21,2020,כלכלה,Economics,1370,749,1.829105473965287,social,University
+2020/21,2020,מינהל כללי וציבורי,General & public admin.,1086,702,1.547008547008547,business,University
+2020/21,2020,גיאוגרפיה,Geography,194,136,1.4264705882352942,social,University
+2020/21,2020,משפטים,Law,2334,992,2.3528225806451615,law,University
+2020/21,2020,מדע המדינה,Political science,883,648,1.3626543209876543,social,University
+2020/21,2020,פסיכולוגיה,Psychology,2249,1376,1.6344476744186047,social,University
+2020/21,2020,עבודה סוציאלית,Social work,1153,626,1.84185303514377,social,University
+2020/21,2020,סוציולוגיה,Sociology,425,289,1.4705882352941178,social,University
+2021/22,2021,ארכיטקטורה ובינוי ערים,Architecture & town planning,803,258,3.112403100775194,engineering,University
+2021/22,2021,הנדסה ביוטכנולוגית,Biotechnological engineering,39,15,2.6,engineering,University
+2021/22,2021,הנדסה אזרחית,Civil engineering,1281,578,2.216262975778547,engineering,University
+2021/22,2021,הנדסת חשמל ואלקטרוניקה,Electronic engineering,2515,1517,1.6578773895847068,engineering,University
+2021/22,2021,לימודים כלליים,General studies,786,612,1.2843137254901962,other,University
+2021/22,2021,הנדסת תעשיה וניהול,Industrial & management eng.,1168,657,1.7777777777777777,engineering,University
+2021/22,2021,הנדסת מכונות,Mechanical engineering,966,582,1.6597938144329898,engineering,University
+2021/22,2021,חינוך,Education,343,202,1.698019801980198,education,University
+2021/22,2021,שפה וספרות עברית,Hebrew lang. & lit.,73,49,1.489795918367347,languages,University
+2021/22,2021,היסטוריה,History,301,233,1.2918454935622317,humanities_general,University
+2021/22,2021,תולדות האמנות,History of art,193,115,1.6782608695652175,arts,University
+2021/22,2021,שפות וספרויות אחרות,Other lang.& lit.,374,207,1.8067632850241546,languages,University
+2021/22,2021,לימודים רגיונליים,Regional studies,248,192,1.2916666666666667,languages,University
+2021/22,2021,ביולוגיה,Biology,1169,751,1.5565912117177096,biological,University
+2021/22,2021,כימיה,Chemistry,354,210,1.6857142857142857,physical,University
+2021/22,2021,מדעי המחשב,Computer science,4371,2385,1.8327044025157233,math_cs,University
+2021/22,2021,מתמטיקה,Mathematics,726,498,1.4578313253012047,math_cs,University
+2021/22,2021,פיזיקה,Physics,453,321,1.411214953271028,physical,University
+2021/22,2021,סטטיסטיקה,Statistics,183,116,1.5775862068965518,math_cs,University
+2021/22,2021,רפואה כללית,General medicine,2390,558,4.2831541218638,medicine,University
+2021/22,2021,סיעוד,Nursing,1856,847,2.191263282172373,paramedical,University
+2021/22,2021,ריפוי בעיסוק,Occupational therapy,452,211,2.1421800947867298,paramedical,University
+2021/22,2021,רוקחות,Pharmaceutics,349,176,1.9829545454545454,paramedical,University
+2021/22,2021,פיסיותרפיה,Physiotherapy,483,206,2.3446601941747574,paramedical,University
+2021/22,2021,חשבונאות,Accounting,600,391,1.5345268542199488,business,University
+2021/22,2021,מינהל עסקים,Business administration,1558,735,2.1197278911564625,business,University
+2021/22,2021,תקשורת,Communication,837,516,1.622093023255814,social,University
+2021/22,2021,כלכלה,Economics,1446,785,1.8420382165605096,social,University
+2021/22,2021,מינהל כללי וציבורי,General & public admin.,740,523,1.4149139579349905,business,University
+2021/22,2021,גיאוגרפיה,Geography,272,163,1.6687116564417177,social,University
+2021/22,2021,משפטים,Law,2389,1307,1.8278500382555471,law,University
+2021/22,2021,מדע המדינה,Political science,871,596,1.4614093959731544,social,University
+2021/22,2021,פסיכולוגיה,Psychology,2190,1378,1.5892597968069666,social,University
+2021/22,2021,עבודה סוציאלית,Social work,957,559,1.7119856887298748,social,University
+2021/22,2021,סוציולוגיה,Sociology,298,208,1.4326923076923077,social,University
+2022/23,2022,ארכיטקטורה ובינוי ערים,Architecture & town planning,640,229,2.7947598253275108,engineering,University
+2022/23,2022,הנדסה ביוטכנולוגית,Biotechnological engineering,26,9,2.888888888888889,engineering,University
+2022/23,2022,הנדסה אזרחית,Civil engineering,831,394,2.1091370558375635,engineering,University
+2022/23,2022,הנדסת חשמל ואלקטרוניקה,Electronic engineering,2654,1588,1.6712846347607053,engineering,University
+2022/23,2022,לימודים כלליים,General studies,727,577,1.2599653379549394,other,University
+2022/23,2022,הנדסת תעשיה וניהול,Industrial & management eng.,1058,641,1.6505460218408736,engineering,University
+2022/23,2022,הנדסת מכונות,Mechanical engineering,786,483,1.6273291925465838,engineering,University
+2022/23,2022,חינוך,Education,270,134,2.014925373134328,education,University
+2022/23,2022,שפה וספרות עברית,Hebrew lang. & lit.,70,45,1.5555555555555556,languages,University
+2022/23,2022,היסטוריה,History,221,153,1.4444444444444444,humanities_general,University
+2022/23,2022,תולדות האמנות,History of art,186,105,1.7714285714285714,arts,University
+2022/23,2022,שפות וספרויות אחרות,Other lang.& lit.,343,174,1.971264367816092,languages,University
+2022/23,2022,לימודים רגיונליים,Regional studies,198,160,1.2375,languages,University
+2022/23,2022,ביולוגיה,Biology,1017,637,1.596546310832025,biological,University
+2022/23,2022,כימיה,Chemistry,333,211,1.5781990521327014,physical,University
+2022/23,2022,מדעי המחשב,Computer science,4732,2587,1.829145728643216,math_cs,University
+2022/23,2022,מתמטיקה,Mathematics,596,393,1.5165394402035624,math_cs,University
+2022/23,2022,פיזיקה,Physics,493,357,1.380952380952381,physical,University
+2022/23,2022,סטטיסטיקה,Statistics,217,134,1.6194029850746268,math_cs,University
+2022/23,2022,רפואה כללית,General medicine,2074,539,3.8478664192949905,medicine,University
+2022/23,2022,סיעוד,Nursing,1531,708,2.1624293785310735,paramedical,University
+2022/23,2022,ריפוי בעיסוק,Occupational therapy,385,199,1.934673366834171,paramedical,University
+2022/23,2022,רוקחות,Pharmaceutics,477,193,2.471502590673575,paramedical,University
+2022/23,2022,פיסיותרפיה,Physiotherapy,406,212,1.9150943396226414,paramedical,University
+2022/23,2022,חשבונאות,Accounting,632,416,1.5192307692307692,business,University
+2022/23,2022,מינהל עסקים,Business administration,1591,783,2.0319284802043422,business,University
+2022/23,2022,תקשורת,Communication,809,518,1.5617760617760619,social,University
+2022/23,2022,כלכלה,Economics,1358,810,1.6765432098765432,social,University
+2022/23,2022,מינהל כללי וציבורי,General & public admin.,628,468,1.3418803418803418,business,University
+2022/23,2022,גיאוגרפיה,Geography,250,182,1.3736263736263736,social,University
+2022/23,2022,משפטים,Law,2272,1254,1.8118022328548644,law,University
+2022/23,2022,מדע המדינה,Political science,729,510,1.4294117647058824,social,University
+2022/23,2022,פסיכולוגיה,Psychology,1967,1276,1.54153605015674,social,University
+2022/23,2022,עבודה סוציאלית,Social work,795,484,1.6425619834710743,social,University
+2022/23,2022,סוציולוגיה,Sociology,277,186,1.489247311827957,social,University
+2023/24,2023,ארכיטקטורה ובינוי ערים,Architecture & town planning,610,257,2.3735408560311284,engineering,University
+2023/24,2023,הנדסה ביוטכנולוגית,Biotechnological engineering,31,10,3.1,engineering,University
+2023/24,2023,הנדסה אזרחית,Civil engineering,874,477,1.8322851153039832,engineering,University
+2023/24,2023,הנדסת חשמל ואלקטרוניקה,Electronic engineering,2961,1944,1.5231481481481481,engineering,University
+2023/24,2023,לימודים כלליים,General studies,1249,947,1.3189017951425555,other,University
+2023/24,2023,הנדסת תעשיה וניהול,Industrial & management eng.,859,529,1.6238185255198487,engineering,University
+2023/24,2023,הנדסת מכונות,Mechanical engineering,725,443,1.636568848758465,engineering,University
+2023/24,2023,חינוך,Education,271,170,1.5941176470588236,education,University
+2023/24,2023,שפה וספרות עברית,Hebrew lang. & lit.,76,42,1.8095238095238095,languages,University
+2023/24,2023,היסטוריה,History,335,250,1.34,humanities_general,University
+2023/24,2023,תולדות האמנות,History of art,211,121,1.743801652892562,arts,University
+2023/24,2023,שפות וספרויות אחרות,Other lang.& lit.,349,201,1.736318407960199,languages,University
+2023/24,2023,לימודים רגיונליים,Regional studies,242,190,1.2736842105263158,languages,University
+2023/24,2023,ביולוגיה,Biology,1022,716,1.4273743016759777,biological,University
+2023/24,2023,כימיה,Chemistry,311,201,1.5472636815920398,physical,University
+2023/24,2023,מדעי המחשב,Computer science,4026,2492,1.615569823434992,math_cs,University
+2023/24,2023,מתמטיקה,Mathematics,617,411,1.5012165450121655,math_cs,University
+2023/24,2023,פיזיקה,Physics,554,425,1.3035294117647058,physical,University
+2023/24,2023,סטטיסטיקה,Statistics,297,163,1.822085889570552,math_cs,University
+2023/24,2023,רפואה כללית,General medicine,1879,718,2.616991643454039,medicine,University
+2023/24,2023,סיעוד,Nursing,1310,695,1.8848920863309353,paramedical,University
+2023/24,2023,ריפוי בעיסוק,Occupational therapy,449,240,1.8708333333333333,paramedical,University
+2023/24,2023,רוקחות,Pharmaceutics,497,203,2.4482758620689653,paramedical,University
+2023/24,2023,פיסיותרפיה,Physiotherapy,403,232,1.7370689655172413,paramedical,University
+2023/24,2023,חשבונאות,Accounting,690,473,1.4587737843551798,business,University
+2023/24,2023,מינהל עסקים,Business administration,1627,680,2.3926470588235293,business,University
+2023/24,2023,תקשורת,Communication,910,600,1.5166666666666666,social,University
+2023/24,2023,כלכלה,Economics,1571,915,1.7169398907103826,social,University
+2023/24,2023,מינהל כללי וציבורי,General & public admin.,746,548,1.3613138686131387,business,University
+2023/24,2023,גיאוגרפיה,Geography,253,163,1.5521472392638036,social,University
+2023/24,2023,משפטים,Law,2387,1408,1.6953125,law,University
+2023/24,2023,מדע המדינה,Political science,756,516,1.4651162790697674,social,University
+2023/24,2023,פסיכולוגיה,Psychology,2126,1417,1.5003528581510233,social,University
+2023/24,2023,עבודה סוציאלית,Social work,915,538,1.7007434944237918,social,University
+2023/24,2023,סוציולוגיה,Sociology,261,178,1.4662921348314606,social,University
+2024/25,2024,ארכיטקטורה ובינוי ערים,Architecture & town planning,712,325,2.190769230769231,engineering,University
+2024/25,2024,הנדסה ביוטכנולוגית,Biotechnological engineering,60,22,2.727272727272727,engineering,University
+2024/25,2024,הנדסה אזרחית,Civil engineering,866,472,1.8347457627118644,engineering,University
+2024/25,2024,הנדסת חשמל ואלקטרוניקה,Electronic engineering,3265,2068,1.5788201160541586,engineering,University
+2024/25,2024,לימודים כלליים,General studies,1857,1410,1.3170212765957447,other,University
+2024/25,2024,הנדסת תעשיה וניהול,Industrial & management eng.,891,502,1.7749003984063745,engineering,University
+2024/25,2024,הנדסת מכונות,Mechanical engineering,717,452,1.586283185840708,engineering,University
+2024/25,2024,חינוך,Education,267,171,1.5614035087719298,education,University
+2024/25,2024,שפה וספרות עברית,Hebrew lang. & lit.,59,33,1.7878787878787878,languages,University
+2024/25,2024,היסטוריה,History,353,273,1.293040293040293,humanities_general,University
+2024/25,2024,תולדות האמנות,History of art,216,145,1.4896551724137932,arts,University
+2024/25,2024,שפות וספרויות אחרות,Other lang.& lit.,281,150,1.8733333333333333,languages,University
+2024/25,2024,לימודים רגיונליים,Regional studies,230,171,1.345029239766082,languages,University
+2024/25,2024,ביולוגיה,Biology,984,630,1.561904761904762,biological,University
+2024/25,2024,כימיה,Chemistry,316,200,1.58,physical,University
+2024/25,2024,מדעי המחשב,Computer science,3578,2210,1.6190045248868778,math_cs,University
+2024/25,2024,מתמטיקה,Mathematics,536,372,1.4408602150537635,math_cs,University
+2024/25,2024,פיזיקה,Physics,553,424,1.304245283018868,physical,University
+2024/25,2024,סטטיסטיקה,Statistics,263,173,1.5202312138728324,math_cs,University
+2024/25,2024,רפואה כללית,General medicine,2231,753,2.9628154050464808,medicine,University
+2024/25,2024,סיעוד,Nursing,1111,597,1.8609715242881073,paramedical,University
+2024/25,2024,ריפוי בעיסוק,Occupational therapy,634,246,2.5772357723577235,paramedical,University
+2024/25,2024,רוקחות,Pharmaceutics,501,206,2.4320388349514563,paramedical,University
+2024/25,2024,פיסיותרפיה,Physiotherapy,571,238,2.399159663865546,paramedical,University
+2024/25,2024,חשבונאות,Accounting,692,483,1.4327122153209109,business,University
+2024/25,2024,מינהל עסקים,Business administration,1667,837,1.991636798088411,business,University
+2024/25,2024,תקשורת,Communication,831,522,1.5919540229885059,social,University
+2024/25,2024,כלכלה,Economics,1805,1010,1.7871287128712872,social,University
+2024/25,2024,מינהל כללי וציבורי,General & public admin.,651,451,1.4434589800443458,business,University
+2024/25,2024,גיאוגרפיה,Geography,241,162,1.4876543209876543,social,University
+2024/25,2024,משפטים,Law,2503,1439,1.739402362751911,law,University
+2024/25,2024,מדע המדינה,Political science,792,587,1.3492333901192504,social,University
+2024/25,2024,פסיכולוגיה,Psychology,2170,1400,1.55,social,University
+2024/25,2024,עבודה סוציאלית,Social work,1092,603,1.8109452736318408,social,University
+2024/25,2024,סוציולוגיה,Sociology,266,189,1.4074074074074074,social,University

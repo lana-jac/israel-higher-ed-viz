@@ -1,0 +1,349 @@
+﻿year,start_year,degree,cohort,institution_type,total_students,arab_students,arab_pct,source_table,inst_key,comparable_across_series,series,arab_students_is_derived
+1999/00,1999,Bachelor,All Students,Academic College,33250.0,1995.0,6.0,16,Academic college,True,Bachelor,True
+1999/00,1999,Bachelor,All Students,Academic Track under University Auspices,7259.0,1208.0,16.640964531052852,16,University-affiliated track,False,Bachelor,True
+1999/00,1999,Bachelor,All Students,All Institutions,127448.0,12856.0,10.087343822124565,16,All institutions,True,Bachelor,True
+1999/00,1999,Bachelor,All Students,College of Education,20004.0,4177.0,20.880441313015456,16,College of education,True,Bachelor,True
+1999/00,1999,Bachelor,All Students,University,74194.0,6661.0,8.977852302102983,16,University,True,Bachelor,True
+1999/00,1999,Bachelor,All Students,University Direct,66935.0,5441.0,8.129500869133349,16,University (direct),False,Bachelor,True
+2000/01,2000,Bachelor,All Students,Academic College,37325.0,1978.0,5.3,16,Academic college,True,Bachelor,True
+2000/01,2000,Bachelor,All Students,Academic Track under University Auspices,7357.0,1205.0,16.3815880962314,16,University-affiliated track,False,Bachelor,True
+2000/01,2000,Bachelor,All Students,All Institutions,130877.0,13494.0,10.310101087280424,16,All institutions,True,Bachelor,True
+2000/01,2000,Bachelor,All Students,College of Education,19646.0,4420.0,22.5,16,College of education,True,Bachelor,True
+2000/01,2000,Bachelor,All Students,University,73906.0,7095.0,9.6,16,University,True,Bachelor,True
+2000/01,2000,Bachelor,All Students,University Direct,66549.0,5899.0,8.86391430207898,16,University (direct),False,Bachelor,True
+2001/02,2001,Bachelor,All Students,Academic College,42371.0,2319.0,5.473058973271107,16,Academic college,True,Bachelor,True
+2001/02,2001,Bachelor,All Students,Academic Track under University Auspices,7887.0,1211.0,15.35172477793981,16,University-affiliated track,False,Bachelor,True
+2001/02,2001,Bachelor,All Students,All Institutions,137801.0,14542.0,10.553085109743916,16,All institutions,True,Bachelor,True
+2001/02,2001,Bachelor,All Students,College of Education,20000.0,4831.0,24.155634972567576,16,College of education,True,Bachelor,True
+2001/02,2001,Bachelor,All Students,University,75430.0,7392.0,9.8,16,University,True,Bachelor,True
+2001/02,2001,Bachelor,All Students,University Direct,67543.0,6181.0,9.151724777939812,16,University (direct),False,Bachelor,True
+2002/03,2002,Bachelor,All Students,Academic College,47046.0,2208.0,4.6932789185052926,16,Academic college,True,Bachelor,True
+2002/03,2002,Bachelor,All Students,Academic Track under University Auspices,8363.0,1169.0,13.981224489795911,16,University-affiliated track,False,Bachelor,True
+2002/03,2002,Bachelor,All Students,All Institutions,144441.0,15145.0,10.485336573410596,16,All institutions,True,Bachelor,True
+2002/03,2002,Bachelor,All Students,College of Education,20700.0,5651.0,27.3,16,College of education,True,Bachelor,True
+2002/03,2002,Bachelor,All Students,University,76695.0,7286.0,9.5,16,University,True,Bachelor,True
+2002/03,2002,Bachelor,All Students,University Direct,68332.0,6107.0,8.936934257373519,16,University (direct),False,Bachelor,True
+2003/04,2003,Bachelor,All Students,Academic College,51085.0,2545.0,4.981892923558775,16,Academic college,True,Bachelor,True
+2003/04,2003,Bachelor,All Students,Academic Track under University Auspices,8511.0,1286.0,15.115457115928368,16,University-affiliated track,False,Bachelor,True
+2003/04,2003,Bachelor,All Students,All Institutions,151500.0,16274.0,10.742039127316987,16,All institutions,True,Bachelor,True
+2003/04,2003,Bachelor,All Students,College of Education,21700.0,6015.0,27.71944367689049,16,College of education,True,Bachelor,True
+2003/04,2003,Bachelor,All Students,University,78715.0,7714.0,9.8,16,University,True,Bachelor,True
+2003/04,2003,Bachelor,All Students,University Direct,70204.0,6422.0,9.147603213791331,16,University (direct),False,Bachelor,True
+2004/05,2004,Bachelor,All Students,Academic College,54987.0,3079.0,5.6,16,Academic college,True,Bachelor,True
+2004/05,2004,Bachelor,All Students,Academic Track under University Auspices,8540.0,1435.0,16.8,16,University-affiliated track,False,Bachelor,True
+2004/05,2004,Bachelor,All Students,All Institutions,155895.0,17827.0,11.435082587639116,16,All institutions,True,Bachelor,True
+2004/05,2004,Bachelor,All Students,College of Education,22458.0,6824.0,30.385608691780213,16,College of education,True,Bachelor,True
+2004/05,2004,Bachelor,All Students,University,78450.0,7923.0,10.1,16,University,True,Bachelor,True
+2004/05,2004,Bachelor,All Students,University Direct,69910.0,6502.0,9.3,16,University (direct),False,Bachelor,True
+2005/06,2005,Bachelor,All Students,Academic College,60825.0,3406.0,5.6,16,Academic college,True,Bachelor,True
+2005/06,2005,Bachelor,All Students,Academic Track under University Auspices,8143.0,1572.0,19.3,16,University-affiliated track,False,Bachelor,True
+2005/06,2005,Bachelor,All Students,All Institutions,158709.0,17534.0,11.04761166663516,16,All institutions,True,Bachelor,True
+2005/06,2005,Bachelor,All Students,College of Education,21069.0,5985.0,28.406492951730023,16,College of education,True,Bachelor,True
+2005/06,2005,Bachelor,All Students,University,76815.0,8142.0,10.6,16,University,True,Bachelor,True
+2005/06,2005,Bachelor,All Students,University Direct,68672.0,6593.0,9.6,16,University (direct),False,Bachelor,True
+2006/07,2006,Bachelor,All Students,Academic College,65926.0,3758.0,5.7,16,Academic college,True,Bachelor,True
+2006/07,2006,Bachelor,All Students,Academic Track under University Auspices,8460.0,1777.0,21.0,16,University-affiliated track,False,Bachelor,True
+2006/07,2006,Bachelor,All Students,All Institutions,163296.0,17612.0,10.785387884577698,16,All institutions,True,Bachelor,True
+2006/07,2006,Bachelor,All Students,College of Education,21215.0,5325.0,25.1,16,College of education,True,Bachelor,True
+2006/07,2006,Bachelor,All Students,University,76155.0,8529.0,11.2,16,University,True,Bachelor,True
+2006/07,2006,Bachelor,All Students,University Direct,67695.0,6702.0,9.9,16,University (direct),False,Bachelor,True
+2007/08,2007,Bachelor,All Students,Academic College,71178.0,4030.0,5.661861811233808,16,Academic college,True,Bachelor,True
+2007/08,2007,Bachelor,All Students,Academic Track under University Auspices,8588.0,2116.0,24.63903120633442,16,University-affiliated track,False,Bachelor,True
+2007/08,2007,Bachelor,All Students,All Institutions,168010.0,19067.0,11.348729242307003,16,All institutions,True,Bachelor,True
+2007/08,2007,Bachelor,All Students,College of Education,20950.0,6101.0,29.121718377088307,16,College of education,True,Bachelor,True
+2007/08,2007,Bachelor,All Students,University,75882.0,8936.0,11.77617880393242,16,University,True,Bachelor,True
+2007/08,2007,Bachelor,All Students,University Direct,67294.0,6820.0,10.134633102505424,16,University (direct),False,Bachelor,True
+2008/09,2008,Bachelor,All Students,Academic College,77526.0,4245.0,5.475582385264299,16,Academic college,True,Bachelor,True
+2008/09,2008,Bachelor,All Students,Academic Track under University Auspices,8694.0,2159.0,24.83321831147918,16,University-affiliated track,False,Bachelor,True
+2008/09,2008,Bachelor,All Students,All Institutions,171861.0,18359.0,10.68247013574924,16,All institutions,True,Bachelor,True
+2008/09,2008,Bachelor,All Students,College of Education,18898.0,4887.0,25.85987935231241,16,College of education,True,Bachelor,True
+2008/09,2008,Bachelor,All Students,University,75437.0,9227.0,12.23139838540769,16,University,True,Bachelor,True
+2008/09,2008,Bachelor,All Students,University Direct,66743.0,7068.0,10.589874593590338,16,University (direct),False,Bachelor,True
+2009/10,2009,Bachelor,All Students,Academic College,83371.0,4565.0,5.475582385264299,16,Academic college,True,Bachelor,True
+2009/10,2009,Bachelor,All Students,Academic Track under University Auspices,8529.0,2299.0,26.955094383866808,16,University-affiliated track,False,Bachelor,True
+2009/10,2009,Bachelor,All Students,All Institutions,178741.0,19512.0,10.91635383040265,16,All institutions,True,Bachelor,True
+2009/10,2009,Bachelor,All Students,College of Education,20099.0,5079.0,25.26991392606597,16,College of education,True,Bachelor,True
+2009/10,2009,Bachelor,All Students,University,75271.0,9550.0,12.687489205670175,16,University,True,Bachelor,True
+2009/10,2009,Bachelor,All Students,University Direct,66742.0,7251.0,10.864223427526897,16,University (direct),False,Bachelor,True
+2009/10,2009,Bachelor,Freshman,Academic College,26384.0,1664.0,6.306852637962401,18,Academic college,True,Freshman,False
+2009/10,2009,Bachelor,Freshman,Academic College - PBC Funded,15640.0,1071.0,6.8478260869565215,18,Academic college (PBC-funded),False,Freshman,False
+2009/10,2009,Bachelor,Freshman,All Institutions,54589.0,5893.0,10.795215153236,18,All institutions,True,Freshman,False
+2009/10,2009,Bachelor,Freshman,College of Education,5084.0,1127.0,22.1675845790716,18,College of education,True,Freshman,False
+2009/10,2009,Bachelor,Freshman,Private College,10744.0,593.0,5.519359642591214,18,Private college,False,Freshman,False
+2009/10,2009,Bachelor,Freshman,University,23121.0,3102.0,13.416374724276633,18,University,True,Freshman,False
+2009/10,2009,Master,All Students,Academic College - PBC Funded,2126.0,50.0,2.351834430856068,17,Academic college (PBC-funded),False,Master,False
+2009/10,2009,Master,All Students,Academic College - Total,8198.0,309.0,3.769212002927543,17,Academic college,True,Master,False
+2009/10,2009,Master,All Students,All Institutions,47237.0,3119.0,6.602874865042234,17,All institutions,True,Master,False
+2009/10,2009,Master,All Students,College of Education,2116.0,343.0,16.20982986767486,17,College of education,True,Master,False
+2009/10,2009,Master,All Students,Private College,6072.0,259.0,4.265480895915679,17,Private college,False,Master,False
+2009/10,2009,Master,All Students,University,36923.0,2467.0,6.681472253067194,17,University,True,Master,False
+2010/11,2010,Bachelor,All Students,Academic College,87409.0,5555.0,6.355180816620715,16,Academic college,True,Bachelor,True
+2010/11,2010,Bachelor,All Students,Academic Track under University Auspices,8506.0,2470.0,29.038325887608742,16,University-affiliated track,False,Bachelor,True
+2010/11,2010,Bachelor,All Students,All Institutions,183157.0,20754.0,11.331200384367596,16,All institutions,True,Bachelor,True
+2010/11,2010,Bachelor,All Students,College of Education,20826.0,5103.0,24.50302506482282,16,College of education,True,Bachelor,True
+2010/11,2010,Bachelor,All Students,University,74922.0,10096.0,13.475167838981353,16,University,True,Bachelor,True
+2010/11,2010,Bachelor,All Students,University Direct,66416.0,7626.0,11.482000090338316,16,University (direct),False,Bachelor,True
+2010/11,2010,Bachelor,Freshman,Academic College,26646.0,1942.0,7.288148314944082,18,Academic college,True,Freshman,False
+2010/11,2010,Bachelor,Freshman,Academic College - PBC Funded,15742.0,1279.0,8.124761783763182,18,Academic college (PBC-funded),False,Freshman,False
+2010/11,2010,Bachelor,Freshman,All Institutions,55043.0,6474.0,11.761713569391205,18,All institutions,True,Freshman,False
+2010/11,2010,Bachelor,Freshman,College of Education,5337.0,1123.0,21.041783773655613,18,College of education,True,Freshman,False
+2010/11,2010,Bachelor,Freshman,Private College,10904.0,663.0,6.080337490829053,18,Private college,False,Freshman,False
+2010/11,2010,Bachelor,Freshman,University,23060.0,3409.0,14.783174327840417,18,University,True,Freshman,False
+2010/11,2010,Master,All Students,Academic College - PBC Funded,2554.0,73.0,2.8582615505090057,17,Academic college (PBC-funded),False,Master,False
+2010/11,2010,Master,All Students,Academic College - Total,9318.0,531.0,5.698647778493239,17,Academic college,True,Master,False
+2010/11,2010,Master,All Students,All Institutions,50759.0,4036.0,7.951299276975511,17,All institutions,True,Master,False
+2010/11,2010,Master,All Students,College of Education,3101.0,660.0,21.28345694937117,17,College of education,True,Master,False
+2010/11,2010,Master,All Students,Private College,6764.0,458.0,6.771141336487285,17,Private college,False,Master,False
+2010/11,2010,Master,All Students,University,38340.0,2845.0,7.420448617631716,17,University,True,Master,False
+2011/12,2011,Bachelor,All Students,Academic College,91665.0,6050.0,6.6,16,Academic college,True,Bachelor,True
+2011/12,2011,Bachelor,All Students,Academic Track under University Auspices,8292.0,2703.0,32.6,16,University-affiliated track,False,Bachelor,True
+2011/12,2011,Bachelor,All Students,All Institutions,188226.0,22155.0,11.770424914730166,16,All institutions,True,Bachelor,True
+2011/12,2011,Bachelor,All Students,College of Education,21953.0,5422.0,24.7,16,College of education,True,Bachelor,True
+2011/12,2011,Bachelor,All Students,University,74608.0,10744.0,14.4,16,University,True,Bachelor,True
+2011/12,2011,Bachelor,All Students,University Direct,66316.0,8024.0,12.1,16,University (direct),False,Bachelor,True
+2011/12,2011,Bachelor,Freshman,Academic College,28690.0,2145.0,7.4764726385500175,18,Academic college,True,Freshman,False
+2011/12,2011,Bachelor,Freshman,Academic College - PBC Funded,16300.0,1188.0,7.288343558282209,18,Academic college (PBC-funded),False,Freshman,False
+2011/12,2011,Bachelor,Freshman,All Institutions,57776.0,7098.0,12.285378011631128,18,All institutions,True,Freshman,False
+2011/12,2011,Bachelor,Freshman,College of Education,5945.0,1308.0,22.00168208578637,18,College of education,True,Freshman,False
+2011/12,2011,Bachelor,Freshman,Private College,12390.0,957.0,7.723970944309927,18,Private college,False,Freshman,False
+2011/12,2011,Bachelor,Freshman,University,23141.0,3645.0,15.751263990320211,18,University,True,Freshman,False
+2011/12,2011,Master,All Students,Academic College - PBC Funded,2634.0,100.0,3.7965072133637054,17,Academic college (PBC-funded),False,Master,False
+2011/12,2011,Master,All Students,Academic College - Total,10156.0,783.0,7.709728239464356,17,Academic college,True,Master,False
+2011/12,2011,Master,All Students,All Institutions,52668.0,4594.0,8.72256398572188,17,All institutions,True,Master,False
+2011/12,2011,Master,All Students,College of Education,3440.0,734.0,21.337209302325583,17,College of education,True,Master,False
+2011/12,2011,Master,All Students,Private College,7522.0,683.0,9.080031906407871,17,Private college,False,Master,False
+2011/12,2011,Master,All Students,University,39072.0,3077.0,7.875204750204751,17,University,True,Master,False
+2012/13,2012,Bachelor,All Students,Academic College,94515.0,6966.0,7.370258689096969,16,Academic college,True,Bachelor,True
+2012/13,2012,Bachelor,All Students,Academic Track under University Auspices,7869.0,2674.0,33.98144618121744,16,University-affiliated track,False,Bachelor,True
+2012/13,2012,Bachelor,All Students,All Institutions,190810.0,23628.0,12.382998794612442,16,All institutions,True,Bachelor,True
+2012/13,2012,Bachelor,All Students,College of Education,22295.0,5519.0,24.75442924422516,16,College of education,True,Bachelor,True
+2012/13,2012,Bachelor,All Students,University,74000.0,11121.0,15.02837837837838,16,University,True,Bachelor,True
+2012/13,2012,Bachelor,All Students,University Direct,66131.0,8447.0,12.773132116556532,16,University (direct),False,Bachelor,True
+2012/13,2012,Bachelor,Freshman,Academic College,30677.0,3084.0,10.053134269974247,18,Academic college,True,Freshman,False
+2012/13,2012,Bachelor,Freshman,Academic College - PBC Funded,17995.0,1803.0,10.019449847179771,18,Academic college (PBC-funded),False,Freshman,False
+2012/13,2012,Bachelor,Freshman,All Institutions,59288.0,8072.0,13.614896775064096,18,All institutions,True,Freshman,False
+2012/13,2012,Bachelor,Freshman,College of Education,5844.0,1383.0,23.6652977412731,18,College of education,True,Freshman,False
+2012/13,2012,Bachelor,Freshman,Private College,12682.0,1281.0,10.10093045261,18,Private college,False,Freshman,False
+2012/13,2012,Bachelor,Freshman,University,22767.0,3605.0,15.834321605833004,18,University,True,Freshman,False
+2012/13,2012,Master,All Students,Academic College - PBC Funded,3049.0,150.0,4.919645785503444,17,Academic college (PBC-funded),False,Master,False
+2012/13,2012,Master,All Students,Academic College - Total,11365.0,732.0,6.44082710074791,17,Academic college,True,Master,False
+2012/13,2012,Master,All Students,All Institutions,54466.0,4895.0,8.98725810597437,17,All institutions,True,Master,False
+2012/13,2012,Master,All Students,College of Education,4013.0,956.0,23.82257662596561,17,College of education,True,Master,False
+2012/13,2012,Master,All Students,Private College,8316.0,582.0,6.998556998556999,17,Private college,False,Master,False
+2012/13,2012,Master,All Students,University,39088.0,3207.0,8.204564060581253,17,University,True,Master,False
+2013/14,2013,Bachelor,All Students,Academic College,96245.0,8066.0,8.380695101044209,16,Academic college,True,Bachelor,True
+2013/14,2013,Bachelor,All Students,Academic Track under University Auspices,7191.0,2531.0,35.2,16,University-affiliated track,False,Bachelor,True
+2013/14,2013,Bachelor,All Students,All Institutions,192708.0,25204.0,13.07885505531685,16,All institutions,True,Bachelor,True
+2013/14,2013,Bachelor,All Students,College of Education,23812.0,5867.0,24.638837560893663,16,College of education,True,Bachelor,True
+2013/14,2013,Bachelor,All Students,University,72651.0,11261.0,15.5,16,University,True,Bachelor,True
+2013/14,2013,Bachelor,All Students,University Direct,65460.0,8772.0,13.4,16,University (direct),False,Bachelor,True
+2013/14,2013,Bachelor,Freshman,Academic College,28823.0,2837.0,9.842833847968636,18,Academic college,True,Freshman,False
+2013/14,2013,Bachelor,Freshman,Academic College - PBC Funded,17440.0,1913.0,10.969036697247708,18,Academic college (PBC-funded),False,Freshman,False
+2013/14,2013,Bachelor,Freshman,All Institutions,57007.0,7767.0,13.624642587752382,18,All institutions,True,Freshman,False
+2013/14,2013,Bachelor,Freshman,College of Education,6241.0,1424.0,22.816856273033167,18,College of education,True,Freshman,False
+2013/14,2013,Bachelor,Freshman,Private College,11383.0,924.0,8.117368004919618,18,Private college,False,Freshman,False
+2013/14,2013,Bachelor,Freshman,University,21943.0,3506.0,15.97776056145468,18,University,True,Freshman,False
+2013/14,2013,Master,All Students,Academic College - PBC Funded,3432.0,205.0,5.973193473193473,17,Academic college (PBC-funded),False,Master,False
+2013/14,2013,Master,All Students,Academic College - Total,11220.0,845.0,7.531194295900178,17,Academic college,True,Master,False
+2013/14,2013,Master,All Students,All Institutions,54738.0,5362.0,9.79575432058168,17,All institutions,True,Master,False
+2013/14,2013,Master,All Students,College of Education,4663.0,1188.0,25.477160626206302,17,College of education,True,Master,False
+2013/14,2013,Master,All Students,Private College,7788.0,640.0,8.217770929635336,17,Private college,False,Master,False
+2013/14,2013,Master,All Students,University,38855.0,3329.0,8.567751898082616,17,University,True,Master,False
+2014/15,2014,Bachelor,All Students,Academic College,96328.0,9440.0,9.8,16,Academic college,True,Bachelor,True
+2014/15,2014,Bachelor,All Students,Academic Track under University Auspices,6052.0,2233.0,36.9,16,University-affiliated track,False,Bachelor,True
+2014/15,2014,Bachelor,All Students,All Institutions,191691.0,27028.0,14.1,16,All institutions,True,Bachelor,True
+2014/15,2014,Bachelor,All Students,College of Education,24578.0,5923.0,24.1,16,College of education,True,Bachelor,True
+2014/15,2014,Bachelor,All Students,University,70785.0,11680.0,16.5,16,University,True,Bachelor,True
+2014/15,2014,Bachelor,All Students,University Direct,64733.0,9451.0,14.6,16,University (direct),False,Bachelor,True
+2014/15,2014,Bachelor,Freshman,Academic College,29951.0,3583.0,11.962872692063703,18,Academic college,True,Freshman,False
+2014/15,2014,Bachelor,Freshman,Academic College - PBC Funded,17752.0,2258.0,12.7196935556557,18,Academic college (PBC-funded),False,Freshman,False
+2014/15,2014,Bachelor,Freshman,All Institutions,57747.0,8850.0,15.325471453062498,18,All institutions,True,Freshman,False
+2014/15,2014,Bachelor,Freshman,College of Education,6596.0,1493.0,22.6349302607641,18,College of education,True,Freshman,False
+2014/15,2014,Bachelor,Freshman,Private College,12199.0,1325.0,10.861546028362982,18,Private college,False,Freshman,False
+2014/15,2014,Bachelor,Freshman,University,21200.0,3774.0,17.80188679245283,18,University,True,Freshman,False
+2014/15,2014,Master,All Students,Academic College - PBC Funded,4032.0,270.0,6.696428571428571,17,Academic college (PBC-funded),False,Master,False
+2014/15,2014,Master,All Students,Academic College - Total,12432.0,1010.0,8.124195624195623,17,Academic college,True,Master,False
+2014/15,2014,Master,All Students,All Institutions,56600.0,5824.5,10.290636042402827,17,All institutions,True,Master,False
+2014/15,2014,Master,All Students,College of Education,6077.0,1457.5,23.98387362185289,17,College of education,True,Master,False
+2014/15,2014,Master,All Students,Private College,8400.0,740.0,8.80952380952381,17,Private college,False,Master,False
+2014/15,2014,Master,All Students,University,38091.0,3357.0,8.813105457982202,17,University,True,Master,False
+2015/16,2015,Bachelor,All Students,Academic College,87944.0,10975.0,12.479987547807523,16,Academic college,True,Bachelor,True
+2015/16,2015,Bachelor,All Students,Academic Track under University Auspices,4236.0,1549.0,36.567516525023606,16,University-affiliated track,False,Bachelor,True
+2015/16,2015,Bachelor,All Students,All Institutions,191616.0,29075.0,15.173332782414676,16,All institutions,True,Bachelor,True
+2015/16,2015,Bachelor,All Students,College of Education,25062.0,6092.0,24.30771686218179,16,College of education,True,Bachelor,True
+2015/16,2015,Bachelor,All Students,University,78610.0,12061.0,15.342831700801424,16,University,True,Bachelor,True
+2015/16,2015,Bachelor,All Students,University Direct,74374.0,10512.0,14.1339715491973,16,University (direct),False,Bachelor,True
+2015/16,2015,Bachelor,Freshman,Academic College,28097.0,4446.0,15.823753425632631,18,Academic college,True,Freshman,False
+2015/16,2015,Bachelor,Freshman,Academic College - PBC Funded,16127.0,2691.0,16.686302474111738,18,Academic college (PBC-funded),False,Freshman,False
+2015/16,2015,Bachelor,Freshman,All Institutions,57507.0,9699.0,16.865772862434138,18,All institutions,True,Freshman,False
+2015/16,2015,Bachelor,Freshman,College of Education,7205.0,1751.0,24.302567661346288,18,College of education,True,Freshman,False
+2015/16,2015,Bachelor,Freshman,Private College,11970.0,1755.0,14.661654135338344,18,Private college,False,Freshman,False
+2015/16,2015,Bachelor,Freshman,University,22205.0,3502.0,15.771222697590634,18,University,True,Freshman,False
+2015/16,2015,Master,All Students,Academic College - PBC Funded,3452.0,263.0,7.618771726535342,17,Academic college (PBC-funded),False,Master,False
+2015/16,2015,Master,All Students,Academic College - Total,12977.0,1620.0,12.483624874778451,17,Academic college,True,Master,False
+2015/16,2015,Master,All Students,All Institutions,58303.0,6644.0,11.39564001852392,17,All institutions,True,Master,False
+2015/16,2015,Master,All Students,College of Education,6548.0,1529.0,23.350641417226637,17,College of education,True,Master,False
+2015/16,2015,Master,All Students,Private College,9525.0,1357.0,14.246719160104988,17,Private college,False,Master,False
+2015/16,2015,Master,All Students,University,38778.0,3495.0,9.01284233328176,17,University,True,Master,False
+2016/17,2016,Bachelor,All Students,Academic College,88918.0,12982.0,14.6,16,Academic college,True,Bachelor,True
+2016/17,2016,Bachelor,All Students,Academic Track under University Auspices,2264.0,854.0,37.7,16,University-affiliated track,False,Bachelor,True
+2016/17,2016,Bachelor,All Students,All Institutions,191241.0,30981.0,16.2,16,All institutions,True,Bachelor,True
+2016/17,2016,Bachelor,All Students,College of Education,25678.0,6111.0,23.8,16,College of education,True,Bachelor,True
+2016/17,2016,Bachelor,All Students,University,76645.0,11880.0,15.5,16,University,True,Bachelor,True
+2016/17,2016,Bachelor,All Students,University Direct,74381.0,11008.0,14.8,16,University (direct),False,Bachelor,True
+2016/17,2016,Bachelor,Freshman,Academic College,27844.0,4770.0,17.131159316190203,18,Academic college,True,Freshman,False
+2016/17,2016,Bachelor,Freshman,Academic College - PBC Funded,16928.0,3106.0,18.34829867674858,18,Academic college (PBC-funded),False,Freshman,False
+2016/17,2016,Bachelor,Freshman,All Institutions,58541.0,10281.0,17.562050528689294,18,All institutions,True,Freshman,False
+2016/17,2016,Bachelor,Freshman,College of Education,7956.0,2015.0,25.326797385620917,18,College of education,True,Freshman,False
+2016/17,2016,Bachelor,Freshman,Private College,10916.0,1664.0,15.243679003297911,18,Private college,False,Freshman,False
+2016/17,2016,Bachelor,Freshman,University,22741.0,3496.0,15.373114638758189,18,University,True,Freshman,False
+2016/17,2016,Master,All Students,Academic College - PBC Funded,3574.0,253.0,7.078903189703413,17,Academic college (PBC-funded),False,Master,False
+2016/17,2016,Master,All Students,Academic College - Total,13956.0,2502.0,17.927773000859844,17,Academic college,True,Master,False
+2016/17,2016,Master,All Students,All Institutions,60146.0,7951.0,13.219499218568153,17,All institutions,True,Master,False
+2016/17,2016,Master,All Students,College of Education,7152.0,1653.0,23.11241610738255,17,College of education,True,Master,False
+2016/17,2016,Master,All Students,Private College,10382.0,2249.0,21.662492775958388,17,Private college,False,Master,False
+2016/17,2016,Master,All Students,University,39038.0,3796.0,9.72385880424202,17,University,True,Master,False
+2017/18,2017,Bachelor,All Students,Academic College,90120.0,14599.0,16.2,16,Academic college,True,Bachelor,True
+2017/18,2017,Bachelor,All Students,Academic Track under University Auspices,602.0,188.0,31.2,16,University-affiliated track,False,Bachelor,True
+2017/18,2017,Bachelor,All Students,All Institutions,189846.0,32464.0,17.1,16,All institutions,True,Bachelor,True
+2017/18,2017,Bachelor,All Students,College of Education,24978.0,6020.0,24.1,16,College of education,True,Bachelor,True
+2017/18,2017,Bachelor,All Students,University,74748.0,11810.0,15.8,16,University,True,Bachelor,True
+2017/18,2017,Bachelor,All Students,University Direct,74146.0,11641.0,15.7,16,University (direct),False,Bachelor,True
+2017/18,2017,Bachelor,Freshman,Academic College,27998.0,5451.0,19.46924780341453,18,Academic college,True,Freshman,False
+2017/18,2017,Bachelor,Freshman,Academic College - PBC Funded,16848.0,3431.0,20.36443494776828,18,Academic college (PBC-funded),False,Freshman,False
+2017/18,2017,Bachelor,Freshman,All Institutions,57826.0,11295.0,19.53273613945284,18,All institutions,True,Freshman,False
+2017/18,2017,Bachelor,Freshman,College of Education,7628.0,2189.0,28.696906135291037,18,College of education,True,Freshman,False
+2017/18,2017,Bachelor,Freshman,Private College,11150.0,2020.0,18.11659192825112,18,Private college,False,Freshman,False
+2017/18,2017,Bachelor,Freshman,University,22200.0,3655.0,16.463963963963966,18,University,True,Freshman,False
+2017/18,2017,Master,All Students,Academic College - PBC Funded,4180.0,372.0,8.899521531100477,17,Academic college (PBC-funded),False,Master,False
+2017/18,2017,Master,All Students,Academic College - Total,14463.0,2757.0,19.06243517942336,17,Academic college,True,Master,False
+2017/18,2017,Master,All Students,All Institutions,60356.0,8561.0,14.184173901517664,17,All institutions,True,Master,False
+2017/18,2017,Master,All Students,College of Education,7625.0,1838.0,24.104918032786884,17,College of education,True,Master,False
+2017/18,2017,Master,All Students,Private College,10283.0,2385.0,23.193620538753283,17,Private college,False,Master,False
+2017/18,2017,Master,All Students,University,38268.0,3966.0,10.363750391972406,17,University,True,Master,False
+2018/19,2018,Bachelor,All Students,Academic College,92044.0,16292.0,17.7,16,Academic college,True,Bachelor,True
+2018/19,2018,Bachelor,All Students,Academic Track under University Auspices,109.0,34.0,31.2,16,University-affiliated track,False,Bachelor,True
+2018/19,2018,Bachelor,All Students,All Institutions,190648.0,34507.0,18.1,16,All institutions,True,Bachelor,True
+2018/19,2018,Bachelor,All Students,College of Education,24219.0,5958.0,24.6,16,College of education,True,Bachelor,True
+2018/19,2018,Bachelor,All Students,University,74385.0,12274.0,16.5,16,University,True,Bachelor,True
+2018/19,2018,Bachelor,All Students,University Direct,74276.0,12181.0,16.4,16,University (direct),False,Bachelor,True
+2018/19,2018,Bachelor,Freshman,Academic College,29260.0,5891.0,20.13328776486671,18,Academic college,True,Freshman,False
+2018/19,2018,Bachelor,Freshman,Academic College - PBC Funded,17121.0,3470.0,20.26750773903393,18,Academic college (PBC-funded),False,Freshman,False
+2018/19,2018,Bachelor,Freshman,All Institutions,59160.0,11922.0,20.15212981744422,18,All institutions,True,Freshman,False
+2018/19,2018,Bachelor,Freshman,College of Education,7586.0,2207.0,29.093066174532037,18,College of education,True,Freshman,False
+2018/19,2018,Bachelor,Freshman,Private College,12139.0,2421.0,19.94398220611253,18,Private college,False,Freshman,False
+2018/19,2018,Bachelor,Freshman,University,22314.0,3824.0,17.137223267903558,18,University,True,Freshman,False
+2018/19,2018,Master,All Students,Academic College - PBC Funded,4623.0,460.0,9.950248756218906,17,Academic college (PBC-funded),False,Master,False
+2018/19,2018,Master,All Students,Academic College - Total,15089.0,3095.0,20.511630989462525,17,Academic college,True,Master,False
+2018/19,2018,Master,All Students,All Institutions,61014.0,9116.0,14.940833251384928,17,All institutions,True,Master,False
+2018/19,2018,Master,All Students,College of Education,7777.0,1832.0,23.55664137842356,17,College of education,True,Master,False
+2018/19,2018,Master,All Students,Private College,10466.0,2635.0,25.176762851137013,17,Private college,False,Master,False
+2018/19,2018,Master,All Students,University,38148.0,4189.0,10.98091643074342,17,University,True,Master,False
+2019/20,2019,Bachelor,All Students,Academic College,94742.0,18285.0,19.3,16,Academic college,True,Bachelor,True
+2019/20,2019,Bachelor,All Students,Academic Track under University Auspices,48.0,25.0,52.1,16,University-affiliated track,False,Bachelor,True
+2019/20,2019,Bachelor,All Students,All Institutions,194273.0,37300.0,19.2,16,All institutions,True,Bachelor,True
+2019/20,2019,Bachelor,All Students,College of Education,23253.0,5790.0,24.9,16,College of education,True,Bachelor,True
+2019/20,2019,Bachelor,All Students,University,76278.0,13120.0,17.2,16,University,True,Bachelor,True
+2019/20,2019,Bachelor,All Students,University Direct,76230.0,13112.0,17.2,16,University (direct),False,Bachelor,True
+2019/20,2019,Bachelor,Freshman,Academic College,30673.0,6757.0,22.029146154598507,18,Academic college,True,Freshman,False
+2019/20,2019,Bachelor,Freshman,Academic College - PBC Funded,17999.0,3835.0,21.306739263292403,18,Academic college (PBC-funded),False,Freshman,False
+2019/20,2019,Bachelor,Freshman,All Institutions,62474.0,13149.0,21.047155616736564,18,All institutions,True,Freshman,False
+2019/20,2019,Bachelor,Freshman,College of Education,7767.0,2150.0,27.681215398480752,18,College of education,True,Freshman,False
+2019/20,2019,Bachelor,Freshman,Private College,12674.0,2922.0,23.055073378570302,18,Private college,False,Freshman,False
+2019/20,2019,Bachelor,Freshman,University,24034.0,4242.0,17.64999583922776,18,University,True,Freshman,False
+2019/20,2019,Master,All Students,Academic College - PBC Funded,4931.0,494.0,10.018251875887245,17,Academic college (PBC-funded),False,Master,False
+2019/20,2019,Master,All Students,Academic College - Total,14515.0,2875.0,19.807096107475022,17,Academic college,True,Master,False
+2019/20,2019,Master,All Students,All Institutions,61044.0,9108.0,14.920385295852173,17,All institutions,True,Master,False
+2019/20,2019,Master,All Students,College of Education,7926.0,1811.0,22.84885187988897,17,College of education,True,Master,False
+2019/20,2019,Master,All Students,Private College,9584.0,2381.0,24.843489148580968,17,Private college,False,Master,False
+2019/20,2019,Master,All Students,University,38603.0,4422.0,11.455068258943603,17,University,True,Master,False
+2020/21,2020,Bachelor,All Students,Academic College,104252.0,20642.0,19.8,16,Academic college,True,Bachelor,True
+2020/21,2020,Bachelor,All Students,Academic Track under University Auspices,0.0,0.0,0.0,16,University-affiliated track,False,Bachelor,True
+2020/21,2020,Bachelor,All Students,All Institutions,208461.0,40233.0,19.3,16,All institutions,True,Bachelor,True
+2020/21,2020,Bachelor,All Students,College of Education,22579.0,5532.0,24.5,16,College of education,True,Bachelor,True
+2020/21,2020,Bachelor,All Students,University,81630.0,14040.0,17.2,16,University,True,Bachelor,True
+2020/21,2020,Bachelor,All Students,University Direct,81630.0,14040.0,17.2,16,University (direct),False,Bachelor,True
+2020/21,2020,Bachelor,Freshman,Academic College,35475.0,7255.0,20.451021846370683,18,Academic college,True,Freshman,False
+2020/21,2020,Bachelor,Freshman,Academic College - PBC Funded,20484.0,3974.0,19.40050771333724,18,Academic college (PBC-funded),False,Freshman,False
+2020/21,2020,Bachelor,Freshman,All Institutions,70149.0,13411.0,19.11787766040856,18,All institutions,True,Freshman,False
+2020/21,2020,Bachelor,Freshman,College of Education,7480.0,1853.0,24.772727272727277,18,College of education,True,Freshman,False
+2020/21,2020,Bachelor,Freshman,Private College,14991.0,3281.0,21.88646521246081,18,Private college,False,Freshman,False
+2020/21,2020,Bachelor,Freshman,University,27194.0,4303.0,15.823343384570126,18,University,True,Freshman,False
+2020/21,2020,Master,All Students,Academic College - PBC Funded,5734.0,597.0,10.411580048831532,17,Academic college (PBC-funded),False,Master,False
+2020/21,2020,Master,All Students,Academic College - Total,17753.0,3921.0,22.086407931053905,17,Academic college,True,Master,False
+2020/21,2020,Master,All Students,All Institutions,66387.0,10536.0,15.870577070812056,17,All institutions,True,Master,False
+2020/21,2020,Master,All Students,College of Education,9044.0,1946.0,21.517027863777088,17,College of education,True,Master,False
+2020/21,2020,Master,All Students,Private College,12019.0,3324.0,27.656210999251183,17,Private college,False,Master,False
+2020/21,2020,Master,All Students,University,39590.0,4669.0,11.793382167213943,17,University,True,Master,False
+2021/22,2021,Bachelor,All Students,Academic College,100959.0,22615.0,22.4,16,Academic college,True,Bachelor,True
+2021/22,2021,Bachelor,All Students,Academic Track under University Auspices,0.0,0.0,0.0,16,University-affiliated track,False,Bachelor,True
+2021/22,2021,Bachelor,All Students,All Institutions,211334.0,42478.0,20.1,16,All institutions,True,Bachelor,True
+2021/22,2021,Bachelor,All Students,College of Education,21714.0,5342.0,24.6,16,College of education,True,Bachelor,True
+2021/22,2021,Bachelor,All Students,University,88661.0,14540.0,16.4,16,University,True,Bachelor,True
+2021/22,2021,Bachelor,All Students,University Direct,88661.0,14540.0,16.4,16,University (direct),False,Bachelor,True
+2021/22,2021,Bachelor,Freshman,Academic College,32414.0,8566.0,26.42685259455791,18,Academic college,True,Freshman,False
+2021/22,2021,Bachelor,Freshman,Academic College - PBC Funded,18594.0,4206.0,22.620200064536945,18,Academic college (PBC-funded),False,Freshman,False
+2021/22,2021,Bachelor,Freshman,All Institutions,63768.0,14268.0,22.37485886337975,18,All institutions,True,Freshman,False
+2021/22,2021,Bachelor,Freshman,College of Education,5586.0,1395.0,24.973147153598283,18,College of education,True,Freshman,False
+2021/22,2021,Bachelor,Freshman,Private College,13820.0,4360.0,31.54848046309696,18,Private college,False,Freshman,False
+2021/22,2021,Bachelor,Freshman,University,25768.0,4307.0,16.714529649177273,18,University,True,Freshman,False
+2021/22,2021,Master,All Students,Academic College - PBC Funded,5864.0,658.0,11.221009549795362,17,Academic college (PBC-funded),False,Master,False
+2021/22,2021,Master,All Students,Academic College - Total,17161.0,4922.0,28.68131227783929,17,Academic college,True,Master,False
+2021/22,2021,Master,All Students,All Institutions,66045.0,11424.0,17.2972972972973,17,All institutions,True,Master,False
+2021/22,2021,Master,All Students,College of Education,9302.0,1994.0,21.43625026875941,17,College of education,True,Master,False
+2021/22,2021,Master,All Students,Private College,11297.0,4264.0,37.7445339470656,17,Private college,False,Master,False
+2021/22,2021,Master,All Students,University,39582.0,4508.0,11.389015208933351,17,University,True,Master,False
+2022/23,2022,Bachelor,All Students,Academic College,101705.0,24206.0,23.8,16,Academic college,True,Bachelor,True
+2022/23,2022,Bachelor,All Students,Academic Track under University Auspices,0.0,0.0,0.0,16,University-affiliated track,False,Bachelor,True
+2022/23,2022,Bachelor,All Students,All Institutions,211201.0,44775.0,21.2,16,All institutions,True,Bachelor,True
+2022/23,2022,Bachelor,All Students,College of Education,21171.0,5208.0,24.6,16,College of education,True,Bachelor,True
+2022/23,2022,Bachelor,All Students,University,88325.0,15369.0,17.4,16,University,True,Bachelor,True
+2022/23,2022,Bachelor,All Students,University Direct,88325.0,15369.0,17.4,16,University (direct),False,Bachelor,True
+2022/23,2022,Bachelor,Freshman,Academic College,31409.0,8795.0,28.001528224394285,18,Academic college,True,Freshman,False
+2022/23,2022,Bachelor,Freshman,Academic College - PBC Funded,18416.0,4843.0,26.2977845351868,18,Academic college (PBC-funded),False,Freshman,False
+2022/23,2022,Bachelor,Freshman,All Institutions,61324.0,14758.0,24.065618681103647,18,All institutions,True,Freshman,False
+2022/23,2022,Bachelor,Freshman,College of Education,5481.0,1293.0,23.590585659551177,18,College of education,True,Freshman,False
+2022/23,2022,Bachelor,Freshman,Private College,12993.0,3952.0,30.41637804971908,18,Private college,False,Freshman,False
+2022/23,2022,Bachelor,Freshman,University,24434.0,4670.0,19.1127117950397,18,University,True,Freshman,False
+2022/23,2022,Master,All Students,Academic College - PBC Funded,5726.0,737.0,12.871114215857492,17,Academic college (PBC-funded),False,Master,False
+2022/23,2022,Master,All Students,Academic College - Total,15734.0,4144.0,26.337867039532227,17,Academic college,True,Master,False
+2022/23,2022,Master,All Students,All Institutions,62920.0,10544.0,16.757787666878578,17,All institutions,True,Master,False
+2022/23,2022,Master,All Students,College of Education,8967.0,1952.0,21.7687074829932,17,College of education,True,Master,False
+2022/23,2022,Master,All Students,Private College,10008.0,3407.0,34.04276578737011,17,Private college,False,Master,False
+2022/23,2022,Master,All Students,University,38219.0,4448.0,11.638190428844291,17,University,True,Master,False
+2023/24,2023,Bachelor,All Students,Academic College,102245.0,25085.0,24.53420705168957,16,Academic college,True,Bachelor,False
+2023/24,2023,Bachelor,All Students,Academic Track under University Auspices,0.0,,,16,University-affiliated track,False,Bachelor,False
+2023/24,2023,Bachelor,All Students,All Institutions,213216.0,47080.0,22.080894491970582,16,All institutions,True,Bachelor,False
+2023/24,2023,Bachelor,All Students,College of Education,21430.0,5253.0,24.51236584227718,16,College of education,True,Bachelor,False
+2023/24,2023,Bachelor,All Students,University,89541.0,16742.0,18.697579879608224,16,University,True,Bachelor,False
+2023/24,2023,Bachelor,All Students,University Direct,89541.0,16742.0,18.697579879608224,16,University (direct),False,Bachelor,False
+2023/24,2023,Bachelor,Freshman,Academic College,31089.0,7737.0,24.886615844832576,18,Academic college,True,Freshman,False
+2023/24,2023,Bachelor,Freshman,Academic College - PBC Funded,17858.0,4265.0,23.882853623026097,18,Academic college (PBC-funded),False,Freshman,False
+2023/24,2023,Bachelor,Freshman,All Institutions,64799.0,14506.0,22.386147934381704,18,All institutions,True,Freshman,False
+2023/24,2023,Bachelor,Freshman,College of Education,6631.0,1326.0,19.99698386367064,18,College of education,True,Freshman,False
+2023/24,2023,Bachelor,Freshman,Private College,13231.0,3472.0,26.24140276623082,18,Private college,False,Freshman,False
+2023/24,2023,Bachelor,Freshman,University,27079.0,5443.0,20.100446840725287,18,University,True,Freshman,False
+2023/24,2023,Master,All Students,Academic College - PBC Funded,6595.0,947.0,14.359363153904471,17,Academic college (PBC-funded),False,Master,False
+2023/24,2023,Master,All Students,Academic College - Total,16904.0,4465.0,26.413866540463797,17,Academic college,True,Master,False
+2023/24,2023,Master,All Students,All Institutions,64849.0,10776.0,16.61706425696618,17,All institutions,True,Master,False
+2023/24,2023,Master,All Students,College of Education,9364.0,1879.0,20.066211020931227,17,College of education,True,Master,False
+2023/24,2023,Master,All Students,Private College,10309.0,3518.0,34.125521389077505,17,Private college,False,Master,False
+2023/24,2023,Master,All Students,University,38581.0,4432.0,11.487519763614214,17,University,True,Master,False
+2024/25,2024,Bachelor,All Students,Academic College,99525.0,23956.0,24.07033408691284,16,Academic college,True,Bachelor,False
+2024/25,2024,Bachelor,All Students,Academic Track under University Auspices,0.0,,,16,University-affiliated track,False,Bachelor,False
+2024/25,2024,Bachelor,All Students,All Institutions,211884.0,47507.0,22.421230484604784,16,All institutions,True,Bachelor,False
+2024/25,2024,Bachelor,All Students,College of Education,22328.0,5384.0,24.113221067717664,16,College of education,True,Bachelor,False
+2024/25,2024,Bachelor,All Students,University,90031.0,18167.0,20.178605147115995,16,University,True,Bachelor,False
+2024/25,2024,Bachelor,All Students,University Direct,90031.0,18167.0,20.178605147115995,16,University (direct),False,Bachelor,False
+2024/25,2024,Bachelor,Freshman,Academic College,30479.0,7169.0,23.52111289740477,18,Academic college,True,Freshman,False
+2024/25,2024,Bachelor,Freshman,Academic College - PBC Funded,16175.0,3484.0,21.539412673879443,18,Academic college (PBC-funded),False,Freshman,False
+2024/25,2024,Bachelor,Freshman,All Institutions,65779.0,14245.0,21.65584761093966,18,All institutions,True,Freshman,False
+2024/25,2024,Bachelor,Freshman,College of Education,7338.0,1457.0,19.85554647042791,18,College of education,True,Freshman,False
+2024/25,2024,Bachelor,Freshman,Private College,14304.0,3685.0,25.762024608501115,18,Private college,False,Freshman,False
+2024/25,2024,Bachelor,Freshman,University,27962.0,5619.0,20.09512910378371,18,University,True,Freshman,False
+2024/25,2024,Master,All Students,Academic College - PBC Funded,7039.0,1022.0,14.519107827816452,17,Academic college (PBC-funded),False,Master,False
+2024/25,2024,Master,All Students,Academic College - Total,17176.0,4212.0,24.52258965999069,17,Academic college,True,Master,False
+2024/25,2024,Master,All Students,All Institutions,65476.0,10403.0,15.888264402223715,17,All institutions,True,Master,False
+2024/25,2024,Master,All Students,College of Education,9169.0,1788.0,19.500490784164032,17,College of education,True,Master,False
+2024/25,2024,Master,All Students,Private College,10137.0,3190.0,31.46887639341028,17,Private college,False,Master,False
+2024/25,2024,Master,All Students,University,39131.0,4403.0,11.251948582964912,17,University,True,Master,False

@@ -1,0 +1,241 @@
+﻿year,start_year,degree,institution_type,field_he,field_en,students,women,women_pct
+2024/25,2024,All,Academic College,חקלאות,Agriculture,102.0,72.0,70.58823529411765
+2024/25,2024,All,Academic College,המדעים הביולוגיים,Biological sciences,1451.0,1051.0,72.4328049620951
+2024/25,2024,All,Academic College,עסקים ומדעי הניהול,Business and management,24238.0,15297.0,63.11164287482466
+2024/25,2024,All,Academic College,חינוך,Education and teacher training,10313.0,8322.0,80.69426936875787
+2024/25,2024,All,Academic College,הנדסה ואדריכלות,Engineering and architecture,18722.0,6862.0,36.65206708684969
+2024/25,2024,All,Academic College,מדעי הרוח,Humanities,8029.0,5629.0,70.1083572051314
+2024/25,2024,All,Academic College,משפטים,Law,13306.0,7499.0,56.35803396963775
+2024/25,2024,All,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",10767.0,3998.0,37.131977338162905
+2024/25,2024,All,Academic College,רפואה,Medicine,0.0,0.0,0.0
+2024/25,2024,All,Academic College,מקצועות עזר רפואיים,Para-medical studies,8625.0,7361.0,85.34492753623188
+2024/25,2024,All,Academic College,המדעים הפיסיקליים,Physical sciences,79.0,11.0,13.924050632911392
+2024/25,2024,All,Academic College,מדעי החברה,Social sciences,21073.0,15479.0,73.45418307787216
+2024/25,2024,All,All Institutions,חקלאות,Agriculture,1906.0,1089.0,57.13536201469045
+2024/25,2024,All,All Institutions,המדעים הביולוגיים,Biological sciences,11727.0,8245.0,70.30783661635542
+2024/25,2024,All,All Institutions,עסקים ומדעי הניהול,Business and management,36189.0,21095.0,58.29119345657521
+2024/25,2024,All,All Institutions,חינוך,Education and teacher training,45224.0,35372.0,78.21510702281974
+2024/25,2024,All,All Institutions,הנדסה ואדריכלות,Engineering and architecture,46288.0,17170.0,37.09384721742136
+2024/25,2024,All,All Institutions,מדעי הרוח,Humanities,21983.0,13796.0,62.757585406905335
+2024/25,2024,All,All Institutions,משפטים,Law,19892.0,11398.0,57.29941685099538
+2024/25,2024,All,All Institutions,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",25931.0,9054.0,34.915737919864256
+2024/25,2024,All,All Institutions,רפואה,Medicine,6340.0,4069.0,64.17981072555206
+2024/25,2024,All,All Institutions,מקצועות עזר רפואיים,Para-medical studies,20155.0,17082.0,84.75316298685189
+2024/25,2024,All,All Institutions,המדעים הפיסיקליים,Physical sciences,5543.0,2145.0,38.69745625112755
+2024/25,2024,All,All Institutions,מדעי החברה,Social sciences,49061.0,34173.0,69.65410407451948
+2024/25,2024,All,College of Education,חקלאות,Agriculture,0.0,0.0,0.0
+2024/25,2024,All,College of Education,המדעים הביולוגיים,Biological sciences,0.0,0.0,0.0
+2024/25,2024,All,College of Education,עסקים ומדעי הניהול,Business and management,0.0,0.0,0.0
+2024/25,2024,All,College of Education,חינוך,Education and teacher training,30702.0,23577.0,76.79304279851476
+2024/25,2024,All,College of Education,הנדסה ואדריכלות,Engineering and architecture,0.0,0.0,0.0
+2024/25,2024,All,College of Education,מדעי הרוח,Humanities,0.0,0.0,0.0
+2024/25,2024,All,College of Education,משפטים,Law,0.0,0.0,0.0
+2024/25,2024,All,College of Education,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",0.0,0.0,0.0
+2024/25,2024,All,College of Education,רפואה,Medicine,0.0,0.0,0.0
+2024/25,2024,All,College of Education,מקצועות עזר רפואיים,Para-medical studies,783.0,735.0,93.86973180076629
+2024/25,2024,All,College of Education,המדעים הפיסיקליים,Physical sciences,0.0,0.0,0.0
+2024/25,2024,All,College of Education,מדעי החברה,Social sciences,12.0,9.0,75.0
+2024/25,2024,All,University,חקלאות,Agriculture,1804.0,1017.0,56.37472283813747
+2024/25,2024,All,University,המדעים הביולוגיים,Biological sciences,10276.0,7194.0,70.00778513040093
+2024/25,2024,All,University,עסקים ומדעי הניהול,Business and management,11951.0,5798.0,48.51476863860765
+2024/25,2024,All,University,חינוך,Education and teacher training,4209.0,3473.0,82.5136612021858
+2024/25,2024,All,University,הנדסה ואדריכלות,Engineering and architecture,27566.0,10308.0,37.39389102517594
+2024/25,2024,All,University,מדעי הרוח,Humanities,13954.0,8167.0,58.52802063924323
+2024/25,2024,All,University,משפטים,Law,6586.0,3899.0,59.201336167628305
+2024/25,2024,All,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",15164.0,5056.0,33.3421260881034
+2024/25,2024,All,University,רפואה,Medicine,6340.0,4069.0,64.17981072555206
+2024/25,2024,All,University,מקצועות עזר רפואיים,Para-medical studies,10747.0,8986.0,83.61403182283428
+2024/25,2024,All,University,המדעים הפיסיקליים,Physical sciences,5464.0,2134.0,39.05563689604685
+2024/25,2024,All,University,מדעי החברה,Social sciences,27976.0,18685.0,66.78939090649128
+2024/25,2024,Bachelor,Academic College,חקלאות,Agriculture,102.0,72.0,70.58823529411765
+2024/25,2024,Bachelor,Academic College,המדעים הביולוגיים,Biological sciences,1292.0,934.0,72.29102167182663
+2024/25,2024,Bachelor,Academic College,עסקים ומדעי הניהול,Business and management,17794.0,11295.0,63.4764527368776
+2024/25,2024,Bachelor,Academic College,חינוך,Education and teacher training,7525.0,5886.0,78.21926910299003
+2024/25,2024,Bachelor,Academic College,הנדסה ואדריכלות,Engineering and architecture,17964.0,6567.0,36.5564462257849
+2024/25,2024,Bachelor,Academic College,מדעי הרוח,Humanities,6761.0,4889.0,72.31178819701228
+2024/25,2024,Bachelor,Academic College,משפטים,Law,12107.0,6798.0,56.14933509539936
+2024/25,2024,Bachelor,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",10464.0,3875.0,37.03172782874618
+2024/25,2024,Bachelor,Academic College,רפואה,Medicine,0.0,0.0,0.0
+2024/25,2024,Bachelor,Academic College,מקצועות עזר רפואיים,Para-medical studies,7223.0,6101.0,84.46628824588122
+2024/25,2024,Bachelor,Academic College,המדעים הפיסיקליים,Physical sciences,0.0,0.0,0.0
+2024/25,2024,Bachelor,Academic College,מדעי החברה,Social sciences,18294.0,13169.0,71.98535038810539
+2024/25,2024,Bachelor,All Institutions,חקלאות,Agriculture,948.0,563.0,59.38818565400844
+2024/25,2024,Bachelor,All Institutions,המדעים הביולוגיים,Biological sciences,5847.0,4374.0,74.80759363776296
+2024/25,2024,Bachelor,All Institutions,עסקים ומדעי הניהול,Business and management,23759.0,14256.0,60.0025253588114
+2024/25,2024,Bachelor,All Institutions,חינוך,Education and teacher training,30523.0,23240.0,76.1393047865544
+2024/25,2024,Bachelor,All Institutions,הנדסה ואדריכלות,Engineering and architecture,39860.0,15121.0,37.935273457099846
+2024/25,2024,Bachelor,All Institutions,מדעי הרוח,Humanities,15171.0,9975.0,65.75044492782281
+2024/25,2024,Bachelor,All Institutions,משפטים,Law,16972.0,9723.0,57.288475135517324
+2024/25,2024,Bachelor,All Institutions,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",22203.0,8068.0,36.33743187857497
+2024/25,2024,Bachelor,All Institutions,רפואה,Medicine,2554.0,1648.0,64.52623335943618
+2024/25,2024,Bachelor,All Institutions,מקצועות עזר רפואיים,Para-medical studies,14662.0,12371.0,84.37457372800436
+2024/25,2024,Bachelor,All Institutions,המדעים הפיסיקליים,Physical sciences,2869.0,1188.0,41.40815615196933
+2024/25,2024,Bachelor,All Institutions,מדעי החברה,Social sciences,36517.0,25159.0,68.89667825944082
+2024/25,2024,Bachelor,College of Education,חקלאות,Agriculture,0.0,0.0,0.0
+2024/25,2024,Bachelor,College of Education,המדעים הביולוגיים,Biological sciences,0.0,0.0,0.0
+2024/25,2024,Bachelor,College of Education,עסקים ומדעי הניהול,Business and management,0.0,0.0,0.0
+2024/25,2024,Bachelor,College of Education,חינוך,Education and teacher training,22316.0,16752.0,75.0672163470156
+2024/25,2024,Bachelor,College of Education,הנדסה ואדריכלות,Engineering and architecture,0.0,0.0,0.0
+2024/25,2024,Bachelor,College of Education,מדעי הרוח,Humanities,0.0,0.0,0.0
+2024/25,2024,Bachelor,College of Education,משפטים,Law,0.0,0.0,0.0
+2024/25,2024,Bachelor,College of Education,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",0.0,0.0,0.0
+2024/25,2024,Bachelor,College of Education,רפואה,Medicine,0.0,0.0,0.0
+2024/25,2024,Bachelor,College of Education,מקצועות עזר רפואיים,Para-medical studies,0.0,0.0,0.0
+2024/25,2024,Bachelor,College of Education,המדעים הפיסיקליים,Physical sciences,0.0,0.0,0.0
+2024/25,2024,Bachelor,College of Education,מדעי החברה,Social sciences,12.0,9.0,75.0
+2024/25,2024,Bachelor,University,חקלאות,Agriculture,846.0,491.0,58.03782505910166
+2024/25,2024,Bachelor,University,המדעים הביולוגיים,Biological sciences,4555.0,3440.0,75.52140504939628
+2024/25,2024,Bachelor,University,עסקים ומדעי הניהול,Business and management,5965.0,2961.0,49.639564124057
+2024/25,2024,Bachelor,University,חינוך,Education and teacher training,682.0,602.0,88.26979472140762
+2024/25,2024,Bachelor,University,הנדסה ואדריכלות,Engineering and architecture,21896.0,8554.0,39.066496163682864
+2024/25,2024,Bachelor,University,מדעי הרוח,Humanities,8410.0,5086.0,60.4756242568371
+2024/25,2024,Bachelor,University,משפטים,Law,4865.0,2925.0,60.123329907502566
+2024/25,2024,Bachelor,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",11739.0,4193.0,35.7185450208706
+2024/25,2024,Bachelor,University,רפואה,Medicine,2554.0,1648.0,64.52623335943618
+2024/25,2024,Bachelor,University,מקצועות עזר רפואיים,Para-medical studies,7439.0,6270.0,84.28552224761393
+2024/25,2024,Bachelor,University,המדעים הפיסיקליים,Physical sciences,2869.0,1188.0,41.40815615196933
+2024/25,2024,Bachelor,University,מדעי החברה,Social sciences,18211.0,11981.0,65.7899071989457
+2024/25,2024,Diploma,Academic College,חקלאות,Agriculture,0.0,0.0,0.0
+2024/25,2024,Diploma,Academic College,המדעים הביולוגיים,Biological sciences,0.0,0.0,0.0
+2024/25,2024,Diploma,Academic College,עסקים ומדעי הניהול,Business and management,0.0,0.0,0.0
+2024/25,2024,Diploma,Academic College,חינוך,Education and teacher training,0.0,0.0,0.0
+2024/25,2024,Diploma,Academic College,הנדסה ואדריכלות,Engineering and architecture,0.0,0.0,0.0
+2024/25,2024,Diploma,Academic College,מדעי הרוח,Humanities,0.0,0.0,0.0
+2024/25,2024,Diploma,Academic College,משפטים,Law,0.0,0.0,0.0
+2024/25,2024,Diploma,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",0.0,0.0,0.0
+2024/25,2024,Diploma,Academic College,רפואה,Medicine,0.0,0.0,0.0
+2024/25,2024,Diploma,Academic College,מקצועות עזר רפואיים,Para-medical studies,0.0,0.0,0.0
+2024/25,2024,Diploma,Academic College,המדעים הפיסיקליים,Physical sciences,0.0,0.0,0.0
+2024/25,2024,Diploma,Academic College,מדעי החברה,Social sciences,0.0,0.0,0.0
+2024/25,2024,Diploma,All Institutions,חקלאות,Agriculture,5.0,0.0,0.0
+2024/25,2024,Diploma,All Institutions,המדעים הביולוגיים,Biological sciences,0.0,0.0,0.0
+2024/25,2024,Diploma,All Institutions,עסקים ומדעי הניהול,Business and management,,,
+2024/25,2024,Diploma,All Institutions,חינוך,Education and teacher training,597.0,418.0,70.01675041876047
+2024/25,2024,Diploma,All Institutions,הנדסה ואדריכלות,Engineering and architecture,32.0,9.0,28.125
+2024/25,2024,Diploma,All Institutions,מדעי הרוח,Humanities,51.0,37.0,72.54901960784314
+2024/25,2024,Diploma,All Institutions,משפטים,Law,0.0,0.0,0.0
+2024/25,2024,Diploma,All Institutions,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",,0.0,
+2024/25,2024,Diploma,All Institutions,רפואה,Medicine,0.0,0.0,0.0
+2024/25,2024,Diploma,All Institutions,מקצועות עזר רפואיים,Para-medical studies,,,
+2024/25,2024,Diploma,All Institutions,המדעים הפיסיקליים,Physical sciences,0.0,0.0,0.0
+2024/25,2024,Diploma,All Institutions,מדעי החברה,Social sciences,0.0,0.0,0.0
+2024/25,2024,Diploma,College of Education,חקלאות,Agriculture,0.0,0.0,0.0
+2024/25,2024,Diploma,College of Education,המדעים הביולוגיים,Biological sciences,0.0,0.0,0.0
+2024/25,2024,Diploma,College of Education,עסקים ומדעי הניהול,Business and management,0.0,0.0,0.0
+2024/25,2024,Diploma,College of Education,חינוך,Education and teacher training,0.0,0.0,0.0
+2024/25,2024,Diploma,College of Education,הנדסה ואדריכלות,Engineering and architecture,0.0,0.0,0.0
+2024/25,2024,Diploma,College of Education,מדעי הרוח,Humanities,0.0,0.0,0.0
+2024/25,2024,Diploma,College of Education,משפטים,Law,0.0,0.0,0.0
+2024/25,2024,Diploma,College of Education,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",0.0,0.0,0.0
+2024/25,2024,Diploma,College of Education,רפואה,Medicine,0.0,0.0,0.0
+2024/25,2024,Diploma,College of Education,מקצועות עזר רפואיים,Para-medical studies,0.0,0.0,0.0
+2024/25,2024,Diploma,College of Education,המדעים הפיסיקליים,Physical sciences,0.0,0.0,0.0
+2024/25,2024,Diploma,College of Education,מדעי החברה,Social sciences,0.0,0.0,0.0
+2024/25,2024,Diploma,University,חקלאות,Agriculture,5.0,0.0,0.0
+2024/25,2024,Diploma,University,המדעים הביולוגיים,Biological sciences,0.0,0.0,0.0
+2024/25,2024,Diploma,University,עסקים ומדעי הניהול,Business and management,,,
+2024/25,2024,Diploma,University,חינוך,Education and teacher training,597.0,418.0,70.01675041876047
+2024/25,2024,Diploma,University,הנדסה ואדריכלות,Engineering and architecture,32.0,9.0,28.125
+2024/25,2024,Diploma,University,מדעי הרוח,Humanities,51.0,37.0,72.54901960784314
+2024/25,2024,Diploma,University,משפטים,Law,0.0,0.0,0.0
+2024/25,2024,Diploma,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",,0.0,
+2024/25,2024,Diploma,University,רפואה,Medicine,0.0,0.0,0.0
+2024/25,2024,Diploma,University,מקצועות עזר רפואיים,Para-medical studies,,,
+2024/25,2024,Diploma,University,המדעים הפיסיקליים,Physical sciences,0.0,0.0,0.0
+2024/25,2024,Diploma,University,מדעי החברה,Social sciences,0.0,0.0,0.0
+2024/25,2024,Doctorate,Academic College,חקלאות,Agriculture,0.0,0.0,0.0
+2024/25,2024,Doctorate,Academic College,המדעים הביולוגיים,Biological sciences,0.0,0.0,0.0
+2024/25,2024,Doctorate,Academic College,עסקים ומדעי הניהול,Business and management,0.0,0.0,0.0
+2024/25,2024,Doctorate,Academic College,חינוך,Education and teacher training,0.0,0.0,0.0
+2024/25,2024,Doctorate,Academic College,הנדסה ואדריכלות,Engineering and architecture,0.0,0.0,0.0
+2024/25,2024,Doctorate,Academic College,מדעי הרוח,Humanities,0.0,0.0,0.0
+2024/25,2024,Doctorate,Academic College,משפטים,Law,0.0,0.0,0.0
+2024/25,2024,Doctorate,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",0.0,0.0,0.0
+2024/25,2024,Doctorate,Academic College,רפואה,Medicine,0.0,0.0,0.0
+2024/25,2024,Doctorate,Academic College,מקצועות עזר רפואיים,Para-medical studies,0.0,0.0,0.0
+2024/25,2024,Doctorate,Academic College,המדעים הפיסיקליים,Physical sciences,0.0,0.0,0.0
+2024/25,2024,Doctorate,Academic College,מדעי החברה,Social sciences,0.0,0.0,0.0
+2024/25,2024,Doctorate,All Institutions,חקלאות,Agriculture,292.0,145.0,49.65753424657534
+2024/25,2024,Doctorate,All Institutions,המדעים הביולוגיים,Biological sciences,3108.0,1962.0,63.12741312741312
+2024/25,2024,Doctorate,All Institutions,עסקים ומדעי הניהול,Business and management,249.0,122.0,48.99598393574297
+2024/25,2024,Doctorate,All Institutions,חינוך,Education and teacher training,711.0,591.0,83.12236286919831
+2024/25,2024,Doctorate,All Institutions,הנדסה ואדריכלות,Engineering and architecture,1554.0,546.0,35.13513513513514
+2024/25,2024,Doctorate,All Institutions,מדעי הרוח,Humanities,1855.0,976.0,52.61455525606469
+2024/25,2024,Doctorate,All Institutions,משפטים,Law,224.0,118.0,52.67857142857143
+2024/25,2024,Doctorate,All Institutions,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",801.0,175.0,21.84769038701623
+2024/25,2024,Doctorate,All Institutions,רפואה,Medicine,0.0,0.0,0.0
+2024/25,2024,Doctorate,All Institutions,מקצועות עזר רפואיים,Para-medical studies,426.0,336.0,78.87323943661971
+2024/25,2024,Doctorate,All Institutions,המדעים הפיסיקליים,Physical sciences,1418.0,521.0,36.741889985895625
+2024/25,2024,Doctorate,All Institutions,מדעי החברה,Social sciences,1546.0,1028.0,66.49417852522639
+2024/25,2024,Doctorate,College of Education,חקלאות,Agriculture,0.0,0.0,0.0
+2024/25,2024,Doctorate,College of Education,המדעים הביולוגיים,Biological sciences,0.0,0.0,0.0
+2024/25,2024,Doctorate,College of Education,עסקים ומדעי הניהול,Business and management,0.0,0.0,0.0
+2024/25,2024,Doctorate,College of Education,חינוך,Education and teacher training,0.0,0.0,0.0
+2024/25,2024,Doctorate,College of Education,הנדסה ואדריכלות,Engineering and architecture,0.0,0.0,0.0
+2024/25,2024,Doctorate,College of Education,מדעי הרוח,Humanities,0.0,0.0,0.0
+2024/25,2024,Doctorate,College of Education,משפטים,Law,0.0,0.0,0.0
+2024/25,2024,Doctorate,College of Education,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",0.0,0.0,0.0
+2024/25,2024,Doctorate,College of Education,רפואה,Medicine,0.0,0.0,0.0
+2024/25,2024,Doctorate,College of Education,מקצועות עזר רפואיים,Para-medical studies,0.0,0.0,0.0
+2024/25,2024,Doctorate,College of Education,המדעים הפיסיקליים,Physical sciences,0.0,0.0,0.0
+2024/25,2024,Doctorate,College of Education,מדעי החברה,Social sciences,0.0,0.0,0.0
+2024/25,2024,Doctorate,University,חקלאות,Agriculture,292.0,145.0,49.65753424657534
+2024/25,2024,Doctorate,University,המדעים הביולוגיים,Biological sciences,3108.0,1962.0,63.12741312741312
+2024/25,2024,Doctorate,University,עסקים ומדעי הניהול,Business and management,249.0,122.0,48.99598393574297
+2024/25,2024,Doctorate,University,חינוך,Education and teacher training,711.0,591.0,83.12236286919831
+2024/25,2024,Doctorate,University,הנדסה ואדריכלות,Engineering and architecture,1554.0,546.0,35.13513513513514
+2024/25,2024,Doctorate,University,מדעי הרוח,Humanities,1855.0,976.0,52.61455525606469
+2024/25,2024,Doctorate,University,משפטים,Law,224.0,118.0,52.67857142857143
+2024/25,2024,Doctorate,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",801.0,175.0,21.84769038701623
+2024/25,2024,Doctorate,University,רפואה,Medicine,0.0,0.0,0.0
+2024/25,2024,Doctorate,University,מקצועות עזר רפואיים,Para-medical studies,426.0,336.0,78.87323943661971
+2024/25,2024,Doctorate,University,המדעים הפיסיקליים,Physical sciences,1418.0,521.0,36.741889985895625
+2024/25,2024,Doctorate,University,מדעי החברה,Social sciences,1546.0,1028.0,66.49417852522639
+2024/25,2024,Master,Academic College,חקלאות,Agriculture,0.0,0.0,0.0
+2024/25,2024,Master,Academic College,המדעים הביולוגיים,Biological sciences,159.0,117.0,73.58490566037736
+2024/25,2024,Master,Academic College,עסקים ומדעי הניהול,Business and management,6444.0,3923.0,60.87833643699565
+2024/25,2024,Master,Academic College,חינוך,Education and teacher training,2819.0,2436.0,86.41362185172046
+2024/25,2024,Master,Academic College,הנדסה ואדריכלות,Engineering and architecture,741.0,295.0,39.8110661268556
+2024/25,2024,Master,Academic College,מדעי הרוח,Humanities,1285.0,819.0,63.73540856031128
+2024/25,2024,Master,Academic College,משפטים,Law,1199.0,701.0,58.465387823185985
+2024/25,2024,Master,Academic College,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",303.0,123.0,40.5940594059406
+2024/25,2024,Master,Academic College,רפואה,Medicine,0.0,0.0,0.0
+2024/25,2024,Master,Academic College,מקצועות עזר רפואיים,Para-medical studies,1402.0,1260.0,89.87161198288159
+2024/25,2024,Master,Academic College,המדעים הפיסיקליים,Physical sciences,79.0,11.0,13.924050632911392
+2024/25,2024,Master,Academic College,מדעי החברה,Social sciences,2748.0,2310.0,84.06113537117903
+2024/25,2024,Master,All Institutions,חקלאות,Agriculture,661.0,381.0,57.639939485627835
+2024/25,2024,Master,All Institutions,המדעים הביולוגיים,Biological sciences,2772.0,1909.0,68.86724386724387
+2024/25,2024,Master,All Institutions,עסקים ומדעי הניהול,Business and management,12179.0,6716.0,55.14410050086214
+2024/25,2024,Master,All Institutions,חינוך,Education and teacher training,13393.0,11123.0,83.05084745762711
+2024/25,2024,Master,All Institutions,הנדסה ואדריכלות,Engineering and architecture,4842.0,1494.0,30.855018587360593
+2024/25,2024,Master,All Institutions,מדעי הרוח,Humanities,4906.0,2808.0,57.23603750509581
+2024/25,2024,Master,All Institutions,משפטים,Law,2696.0,1557.0,57.75222551928783
+2024/25,2024,Master,All Institutions,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",2926.0,811.0,27.71701982228298
+2024/25,2024,Master,All Institutions,רפואה,Medicine,3786.0,2421.0,63.94611727416799
+2024/25,2024,Master,All Institutions,מקצועות עזר רפואיים,Para-medical studies,5064.0,4372.0,86.3349131121643
+2024/25,2024,Master,All Institutions,המדעים הפיסיקליים,Physical sciences,1256.0,436.0,34.71337579617834
+2024/25,2024,Master,All Institutions,מדעי החברה,Social sciences,10998.0,7986.0,72.61320240043644
+2024/25,2024,Master,College of Education,חקלאות,Agriculture,0.0,0.0,0.0
+2024/25,2024,Master,College of Education,המדעים הביולוגיים,Biological sciences,0.0,0.0,0.0
+2024/25,2024,Master,College of Education,עסקים ומדעי הניהול,Business and management,0.0,0.0,0.0
+2024/25,2024,Master,College of Education,חינוך,Education and teacher training,8386.0,6825.0,81.38564273789649
+2024/25,2024,Master,College of Education,הנדסה ואדריכלות,Engineering and architecture,0.0,0.0,0.0
+2024/25,2024,Master,College of Education,מדעי הרוח,Humanities,0.0,0.0,0.0
+2024/25,2024,Master,College of Education,משפטים,Law,0.0,0.0,0.0
+2024/25,2024,Master,College of Education,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",0.0,0.0,0.0
+2024/25,2024,Master,College of Education,רפואה,Medicine,0.0,0.0,0.0
+2024/25,2024,Master,College of Education,מקצועות עזר רפואיים,Para-medical studies,783.0,735.0,93.86973180076629
+2024/25,2024,Master,College of Education,המדעים הפיסיקליים,Physical sciences,0.0,0.0,0.0
+2024/25,2024,Master,College of Education,מדעי החברה,Social sciences,0.0,0.0,0.0
+2024/25,2024,Master,University,חקלאות,Agriculture,661.0,381.0,57.639939485627835
+2024/25,2024,Master,University,המדעים הביולוגיים,Biological sciences,2613.0,1792.0,68.5801760428626
+2024/25,2024,Master,University,עסקים ומדעי הניהול,Business and management,5735.0,2714.0,47.32345248474281
+2024/25,2024,Master,University,חינוך,Education and teacher training,2219.0,1862.0,83.91167192429022
+2024/25,2024,Master,University,הנדסה ואדריכלות,Engineering and architecture,4084.0,1199.0,29.35847208619001
+2024/25,2024,Master,University,מדעי הרוח,Humanities,3638.0,2068.0,56.84442001099506
+2024/25,2024,Master,University,משפטים,Law,1497.0,856.0,57.1810287241149
+2024/25,2024,Master,University,"מתמטיקה, סטטיסטיקה ומדעי המחשב","Mathematics, statistics and computer sciences",2623.0,688.0,26.229508196721312
+2024/25,2024,Master,University,רפואה,Medicine,3786.0,2421.0,63.94611727416799
+2024/25,2024,Master,University,מקצועות עזר רפואיים,Para-medical studies,2879.0,2377.0,82.56339006599514
+2024/25,2024,Master,University,המדעים הפיסיקליים,Physical sciences,1177.0,425.0,36.10875106202209
+2024/25,2024,Master,University,מדעי החברה,Social sciences,8219.0,5676.0,69.05949628908627
